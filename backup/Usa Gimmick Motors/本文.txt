@@ -64,17 +64,17 @@
 #table_filter(){グレード/役職=show,名前=show,誕生日(年齢)=hide,兼業=show,就職日=hide,備考=show}
 #table_style(head=#E0E0E0){名前=bold}
 |~グレード/役職|~名前|~誕生日(年齢)|~兼業|~就職日|~備考|h
-|4:Manager/社長|[[山田　パルコ]]|1997年6月10日 (&countup(1997/06/10,y)歳)||2026/03/26|元BMC|
+|4:Manager/社長|MIDDLE:[[山田　パルコ]]|MIDDLE:1997年6月10日 (&countup(1997/06/10,y)歳)|MIDDLE:[[警察>>ロスサントス警察]]&small(){(仮採用)}|MIDDLE:2026/03/26|MIDDLE:元BMC|
 |4:Manager/副社長|[[星唄　サウ汰]]|2100年4月17日 (&countup(2001/04/17,y)歳)||2026/03/26|元BMC|
 |MIDDLE:4:Manager/広報&カス&br()タムマネージャー|MIDDLE:[[青梅　つばめ]]|MIDDLE:2001年12月10日 (&COUNTUP(2001/12/10,Y)歳)|MIDDLE:[[市役所職員]]|MIDDLE:2026/03/26|MIDDLE:元BMC|
 |4:Manager/&br()メカニックマネージャー|MIDDLE:[[万十　忍]]|MIDDLE:⁇⁇年5月5日(24より上)|カジノ【[[LosVegas]]】&br()[[公認勝手にレース協会]]|MIDDLE:2026/03/26|MIDDLE:元BMC|
+|MIDDLE:1:Novice/従業員/&br()衣装マネージャー|MIDDLE:[[星乃　すみ]]|MIDDLE:2000年09月23日 (&countup(2000/09/23,y)歳)||MIDDLE:2026/03/26|MIDDLE:元BMC|
 |1:Novice/従業員|[[天ノ　ぷら子]]|2001年9月8日 (&countup(2001/09/08,y)歳)||2026/03/26|元BMC|
 |MIDDLE:1:Novice/従業員|[[太田　民子]]|1997年4月20日 (&countup(1997/04/20,y)歳)||2026/03/26|元BMC|
 |1:Novice/従業員|[[ゆた　んぽ]]|2001年12月12日 (&countup(2001/12/12,y)歳)|[[救急隊>ロスサントス救急救命隊]]|2026/03/26|元BMC|
 |1:Novice/従業員|[[御花　はな]]|2000月8月7日 (&countup(2000/08/07,y)歳)||2026/03/26|元BMC|
-|MIDDLE:1:Novice/従業員/&br()衣装マネージャー|MIDDLE:[[星乃　すみ]]|MIDDLE:2000年09月23日 (&countup(2000/09/23,y)歳)||MIDDLE:2026/03/26|MIDDLE:元BMC|
 |1:Novice/従業員|[[ジェフリー　ヒッチコック]]|1987年04月25日 (&countup(1987/04/25,y)歳)|アイリッシュPUB【[[FOWK]]】|2026/06/07|元BMC|
-|1:Novice/従業員|[[浦戸　ゼン]]|-|[[サニーケバブ]]|2026/06/19|体験を経て入社|
+|MIDDLE:1:Novice/従業員|MIDDLE:[[浦戸　ゼン]]|MIDDLE:-|MIDDLE:[[サニーケバブ]]&br()[[警察>>ロスサントス警察]]&small(){(仮採用)}|MIDDLE:2026/06/19|MIDDLE:体験を経て入社|
 //||[[名　前]]|yyyy/mm/dd|備考|
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
