@@ -12,6 +12,11 @@
 #contents(fromhere=true,level=2)
 #endregion
 *&font(25,#6495ED){基}本情報 &font(25,#6495ED){&icon_fa(fa fa-trophy)}
+//------------------------------------------------------
+//
+//　　　　　　　　　　　　基本情報
+//
+//------------------------------------------------------
 -2026年11月18日 白市民の組織としてイベント会社を立ち上げる。
 -立ち上げメンバーにギャング経験者がいるものの、全員が現時点では白市民として生活している。
 -社名は多数決で[[音姫　みつお]]考案の「&ruby(おむす){御結}び」に決定。
@@ -22,6 +27,11 @@
 
 *&font(25,#6495ED){従}業員情報 &font(25,#6495ED){&icon_fa(fa fa-id-card-clip)}
 ***&color(#3b71d3){&size(33){|}}&space()&underdot(#b7cbef,3px){&space()&size(20){社員一覧&space()}}
+//------------------------------------------------------
+//
+//　　　　　　　　　　　　社員一覧
+//
+//------------------------------------------------------
 #region(開く,open)
 #table_filter(){名前=show,役職/担当=show,加入日=show,兼業/所属=hide,備考=show,Channel=show}
 #table_style(head=center:#6495ED:#fff){名前=bold,役職/担当=center}
@@ -35,23 +45,18 @@
 #table_autoincrement(){label=#,start=1}
 #table_sorter{even=#f7f9ff,odd=#FFFFFF}
 //
+//
 //従業員の変更があれば「参加者一覧」への反映もお願いします
 //ランク：(4)Manager/(3)Advanced/(2)Experienced/(1)Novice/(0)Recruit
 #endregion(社員一覧)
-//
-#co{
-//***&color(#3b71d3){&size(33){|}}&space()&underdot(#b7cbef,3px){&space()&size(20){外部協力者&space()}}
-#region(開く)
-#size(90%){{{#table_style(head=#6495ED:#fff)
-|~名前|~体験開始日|~備考|h
-|[[名　前]]|yyyy/mm/dd||
-//|[[名　前]]|yyyy/mm/dd||
-#table_autoincrement(){label=#,start=1}
-#table_sorter{even=#FF7F7,odd=#FFFFFF}}}}
-#endregion(外部協力者)
-}
+
 #co{
 //***&color(#3b71d3){&size(33){|}}&space()&underdot(#b7cbef,3px){&space()&size(20){体験者一覧&space()}}
+//------------------------------------------------------
+//
+//　　　　　　　　　　　体験者一覧
+//
+//------------------------------------------------------
 #region(開く)
 #size(90%){{{#table_style(head=#6495ED:#fff)
 |~名前|~体験開始日|~備考|h
@@ -63,6 +68,11 @@
 }
 #co{
 //***&color(#3b71d3){&size(33){|}}&space()&underdot(#b7cbef,3px){&space()&size(20){退職者&space()}}
+//------------------------------------------------------
+//
+//　　　　　　　　　　　　　退職者
+//
+//------------------------------------------------------
 #region(開く)
 #size(90%){{{#table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
@@ -72,7 +82,52 @@
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}}}}
 #endregion(退職者)
 }
+//
+//
+//*&font(25,#6495ED){対}外関係 &font(25,#6495ED){&icon_fa(fa fa-id-card-clip)}
+//他イベント会社との関係、協力者・業務提携情報を記載
+#co{
+//***&color(#3b71d3){&size(33){|}}&space()&underdot(#b7cbef,3px){&space()&size(20){外部協力者&space()}}
+//------------------------------------------------------
+//
+//　　　　　　　　　 外部協力者（個人）
+//
+//------------------------------------------------------
+#region(開く)&small(){主に個人の協力者情報を記載}
+#size(90%){{{#table_style(head=#6495ED:#fff)
+|~名前|~備考|h
+|[[名　前]]||
+//|[[名　前]]||
+//|[[名　前]]||
+//|[[名　前]]||
+#table_autoincrement(){label=#,start=1}
+#table_sorter{even=#FF7F7,odd=#FFFFFF}}}}
+#endregion(外部協力者)
+}
+#co{
+//***&color(#3b71d3){&size(33){|}}&space()&underdot(#b7cbef,3px){&space()&size(20){協業／業務提携&space()}}
+//------------------------------------------------------
+//
+//　　　　　　　　協業／業務提携（組織単位）
+//
+//------------------------------------------------------
+#region(開く)&small(){主に組織同士の情報を記載}
+#size(90%){{{#table_style(head=#6495ED:#fff)
+|~名前|~主要関係者|~備考|h
+|[[組織]]|[[名前]]||
+//|[[組織]]|[[名前]]||
+//|[[組織]]|[[名前]]||
+//|[[組織]]|[[名前]]||
+#table_autoincrement(){label=#,start=1}
+#table_sorter{even=#FF7F7,odd=#FFFFFF}}}}
+#endregion(協業／業務提携)
+}
 *&font(25,#6495ED){企}画情報 &font(25,#6495ED){&icon_fa(fa fa-list-check)}
+//------------------------------------------------------
+//
+//　　　　　　　　　　　　企画情報
+//
+//------------------------------------------------------
 #region(開く,open)
 #size(90%){{{#table_style(head=center:#6495ED:#fff)
 #table_filter(){企画名=show,発案/担当者=hide,内容=show,実績=hide,協力者=show,備考=hide}
@@ -89,6 +144,11 @@
 #endregion
 
 *&font(25,#6495ED){開}催イベント一覧 &font(25,#6495ED){&icon_fa(fa fa-award)}
+//------------------------------------------------------
+//
+//　　　　　　　　　　開催イベント一覧
+//
+//------------------------------------------------------
 #region(目次)
 #region(yyyy年,open)&bold(){yyyy年}
 //-&link_anchor(イベント){イベント}
@@ -112,6 +172,11 @@
 #endregion(yyyy年)
 
 *&font(25,#6495ED){沿}革 &font(25,#6495ED){&icon_fa(fa fa-calendar-check)}
+//------------------------------------------------------
+//
+//　　　　　　　　　　　 　沿革
+//
+//------------------------------------------------------
 **&font(20,#6495ED){2}026年
 #region(開く,open)
 #size(90%){{{#table_style(head=#6495ED:#fff)
@@ -136,7 +201,18 @@
 #endregion(2027年)
 
 *&font(25,#6495ED){ギ}ャラリー &font(25,#6495ED){&icon_fa(fa fa-photo-film)}
+//**&font(20,#6495ED){ア}ルバム
+//------------------------------------------------------
+//
+//　　　　　　　　　　　 アルバム
+//
+//------------------------------------------------------
 **&font(20,#6495ED){関}連動画
+//------------------------------------------------------
+//
+//　　　　　　　　　　　 関連動画
+//
+//------------------------------------------------------
 #region(開く)
 #table_color(head=#f7f9ff)
 |~&youtube(https://youtu.be/Ed1Gl3HozBo,width=300,height=115)|~&youtube(https://youtu.be/V97S1Db4pMA,width=300,height=115)|

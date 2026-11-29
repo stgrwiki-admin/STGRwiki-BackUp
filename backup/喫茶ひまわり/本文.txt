@@ -87,11 +87,11 @@
 
 ***限定商品
 #region(,open)
-#table_filter(){No.=show,種類=show,価格=show,提供開始日=hide,商品説明=show}
+#table_filter(){No.=show,種類=show,画像=show,価格=show,提供開始日=hide,商品説明=show}
 #table_style(head=#F2B31C:center){No.=center,価格=right}
-|~種類|~商品名|~価格|~提供開始日|~商品説明|h
-|-&space()&color(red){&icon_fa(fa-solid fa-brain)}|メロいジョイ-昨日のしんば-|-|26/10/30|art by ほのぼの山すごす|
-|🍔💧|ハロウィンシンバーガー|￥10,000|26/10/31|喫茶ひまわりの看板犬をモチーフにしたハンバーガーセット！|
+|~種類|~画像|~商品名|~価格|~提供開始日|~商品説明|h
+|-&space()&color(red){&icon_fa(fa-solid fa-brain)}|&blankimg(メロいジョイ.jpg,x=30,y=30)|メロいジョイ-昨日のしんば-|-|26/10/30|art by ほのぼの山すごす|
+|🍔💧|&blankimg(ハロウィンシンバーガー.png,x=30,y=30)|ハロウィンシンバーガー|￥10,000|26/10/31|喫茶ひまわりの看板犬をモチーフにしたハンバーガーセット！|
 
 //|種類|商品名|価格|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd|説明|
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
