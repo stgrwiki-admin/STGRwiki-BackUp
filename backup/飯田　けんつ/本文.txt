@@ -1061,7 +1061,7 @@
 #areaedit(end)
 #endregion(8月)
 //
-#region(9月,open)&bold(){9月}
+#region(9月)&bold(){9月}
 #areaedit
 #table_style(head=center:#e6e6fa){配信日=right,#=center}
 |~配信日|~&font(##fff){&icon_fa(fa fa-youtube-play)} YouTube|~備考|h
@@ -1077,7 +1077,7 @@
 #areaedit(end)
 #endregion(9月)
 //
-#region(10月,open)&bold(){10月}
+#region(10月)&bold(){10月}
 #areaedit
 #table_style(head=center:#e6e6fa){配信日=right,#=center}
 |~配信日|~&font(##fff){&icon_fa(fa fa-youtube-play)} YouTube|~備考|h
@@ -1087,7 +1087,8 @@
 |10/25|[[184日目！救急隊名鑑発売日！>>https://youtu.be/O1BJaG9HpRs?si=laPe-EWUpoqUWvHh]]||
 #areaedit(end)
 #endregion(10月)
-
+//
+//
 #co{テンプレート
 
 #region(●月,open)&bold(){●月}

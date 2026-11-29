@@ -112,7 +112,7 @@
 #endregion(yyyy年)
 
 *&font(25,#6495ED){沿}革 &font(25,#6495ED){&icon_fa(fa fa-calendar-check)}
-***&color(#3b71d3){&size(33){|}}&space()&underdot(#b7cbef,3px){&space()&size(20){2026年&space()}}
+**&font(20,#6495ED){2}026年
 #region(開く,open)
 #size(90%){{{#table_style(head=#6495ED:#fff)
 #table_filter(){関係者=hide,エピソード・備考=show}
@@ -125,7 +125,7 @@
 //|mm/dd|出来事|関係者|エピソード・備考|
 #table_sorter{even=#f7f9ff,odd=#FFFFFF}}}}
 #endregion(2026年)
-***&color(#3b71d3){&size(33){|}}&space()&underdot(#b7cbef,3px){&space()&size(20){2027年&space()}}
+**&font(20,#6495ED){2}027年
 #region(開く,open)
 #size(90%){{{#table_style(head=#6495ED:#fff)
 #table_filter(){関係者=hide,エピソード・備考=show}
