@@ -83,8 +83,14 @@
 #region(開く,close)閉じる
 -エピソード募集中
 #endregion(21日)
+//
 ----
-#endregion(11月)
+****11/29　&font(#DA1725){&icon_fa(fa-brands fa-youtube)}[[Day.02 新たな相棒を探したい>>https://www.youtube.com/watch?v=QNuIBKIQmGs]]
+#region(開く,close)閉じる
+-エピソード募集中
+#endregion()
+//
+#endregion(---------------2026年 11月---------------)
 #co{
 ↓コピー用素材
 
@@ -97,7 +103,7 @@
 #endregion(dd日)
 ----
 
-#endregion(mm月)
+#endregion(---------------yyyy年 mm月---------------)
 
 }
 
@@ -107,10 +113,11 @@
 #table_style(head=center:#153C80:#FFFFFF){配信日=right,#=center}
 |~配信日|~#|~配信タイトル|~備考|h
 |11/21|1|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[Day.01 逃げてきたんだが……>>https://www.youtube.com/live/MdLOaADReuo]]||
+|11/29|2|&font(#DA1725){&icon_fa(fa-brands fa-youtube)}[[Day.02 新たな相棒を探したい>>https://www.youtube.com/watch?v=QNuIBKIQmGs]]||
 
 //|mm/dd|n|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[タイトル>>ＵＲＬ]]||
 #table_sorter{even=#F7F7F7,odd=fff}
-#endregion
+#endregion(-----------------2026年-----------------)
 
 #right(){&link_up(🔝ページTOPへ)}
 #co{▼非表示

@@ -1,6 +1,6 @@
 //&u(){ここに文字を入力}
 *&size(20){&color(#eaf4fc){&size(30){&color(#cccccc){プ}}ロフィール}} 
-#slide_img(auto=3,width=300,height=400){二部_S2_SWAT1.jpg,二部らるたる_SWAT3.jpg,二部らるたる_SWAT2.png,二部らるたる_SWAT.png,二部らるたる_刑事.png,二部らるたる.png
+#slide_img(auto=3,width=300,height=400){二部_S2_SWAT2-前.jpg,二部らるたる_SWAT3.jpg,二部らるたる_SWAT2.png,二部らるたる_SWAT.png,二部らるたる_刑事.png,二部らるたる.png
 }
 
 　&color(#C4C4C4){&size(26){&b(){「ﾔﾊﾞｧｧｧｧｧｧｧｧｧｲ!!!」}}}
@@ -189,19 +189,24 @@
 //関係がありそうな人でとりあえず作った感じです。詳しい方、追加・追記をお願いします。
 
 *&size(20){&color(#eaf4fc){&size(30){&color(#cccccc){服}}装一覧}}
+&small(){画像をクリックすると別タブで表示されます}
+
 #region(Season2,open)Season2
 ***&font(25px,#999) 警察服
 #region(開く,close)閉じる
-|CENTER:BGCOLOR(#666):~&blankimg(二部_S2_SWAT2.png,x=150,y=220)|
-|CENTER:BGCOLOR(#999):COLOR(#FFF):~SWAT服|
-|&font(11px){Season2初期の服}|
+|CENTER:BGCOLOR(#666):~&blankimg(二部_S2_SWAT2.png,x=150,y=220)|CENTER:BGCOLOR(#666):~&blankimg(二部_S2_SWAT3.jpg,x=150,y=220)|CENTER:BGCOLOR(#666):~&blankimg(二部_S2_SWAT2-前.jpg,x=150,y=220)|
+|CENTER:BGCOLOR(#999):COLOR(#FFF):~SWAT服1&small(){([[別画像>>https://img.atwiki.jp/streamergta5/attach/1625/25791/%E4%BA%8C%E9%83%A8_S2_SWAT1.jpg]])}|CENTER:BGCOLOR(#999):COLOR(#FFF):~SWAT服2|CENTER:BGCOLOR(#999):COLOR(#FFF):~SWAT服3&small(){([[後>>https://img.atwiki.jp/streamergta5/attach/1625/30413/%E4%BA%8C%E9%83%A8_S2_SWAT2-%E5%BE%8C.jpg]])}|
 #endregion(警察服)
 ***&font(25px,#999) 私服
 #region(開く,close)閉じる
 |CENTER:BGCOLOR(#666):~&blankimg(二部_S2_私服3.png,x=150,y=220)|CENTER:BGCOLOR(#666):~&blankimg(二部_S2_私服1.png,x=150,y=220)|CENTER:BGCOLOR(#666):~&blankimg(二部_S2_私服2-1.jpg,x=150,y=220)|CENTER:BGCOLOR(#666):~&blankimg(二部_S2_私服2-2.jpg,x=150,y=220)|CENTER:BGCOLOR(#666):~&blankimg(二部_S2_スーツ.jpg,x=150,y=220)|
 |CENTER:BGCOLOR(#999):COLOR(#FFF):~私服1|CENTER:BGCOLOR(#999):COLOR(#FFF):~私服2|>|CENTER:BGCOLOR(#999):COLOR(#FFF):~私服3|CENTER:BGCOLOR(#999):COLOR(#FFF):~スーツ|
-|>|&font(11px){}|
 #endregion(私服)
+***&font(25px,#999) たばこ屋服
+#region(開く,close)閉じる
+|CENTER:BGCOLOR(#666):~&blankimg(二部_S2_たばこ_前.jpg,x=150,y=220)|
+|CENTER:BGCOLOR(#999):COLOR(#FFF):~たばこ屋&small(){([[後>>https://img.atwiki.jp/streamergta5/attach/1625/30417/%E4%BA%8C%E9%83%A8_S2_%E3%81%9F%E3%81%B0%E3%81%93_%E5%BE%8C.jpg]])}|
+#endregion(たばこ屋服)
 #endregion(Season2)
 
 #region(Season1,close)Season1
@@ -1126,6 +1131,11 @@
 |11/19|67|[[【#ストグラS2 67日目】二部らるたる>>https://www.twitch.tv/videos/2933552279]]||
 |11/20|68|[[【#ストグラS2 68日目】二部らるたる>>https://www.twitch.tv/videos/2934793594]]||
 |MIDDLE:11/22|MIDDLE:69|[[【#ストグラS2 69日目】二部らるたる①>>https://www.twitch.tv/videos/2937168553]]&br()[[【#ストグラS2 69日目】二部らるたる②>>https://www.twitch.tv/videos/2937227688]]||
+|11/22|69|[[【#ストグラS2 69日目】二部らるたる>>https://www.twitch.tv/videos/2937227688]]||
+|11/26|70|[[【#ストグラS2 70日目】二部らるたる>>https://www.twitch.tv/videos/2941229720?t=03h13m40s]]|別ゲームコラボからストグラ(03:13:40～)|
+|11/27|71|[[【#ストグラS2 71日目】二部らるたる>>https://www.twitch.tv/videos/2942130799]]||
+|11/28|72|[[【#ストグラS2 72日目】二部らるたる>>https://www.twitch.tv/videos/2943173515]]||
+|11/29|73|[[【#ストグラS2 73日目】二部らるたる>>https://www.twitch.tv/videos/2944188954]]||
 #table_sorter{even=#F7F7F7,odd=fff}
 #endregion(11月)
 #endregion(2026年)
