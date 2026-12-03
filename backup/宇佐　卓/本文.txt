@@ -244,7 +244,7 @@
 
 #div(width=120px,bgcolor=#9b68a9)
 {&font(b,#FFFFFF,120%){　11月}}
-#region(開く,open)
+#region(開く,close)
 #table_style(head=center:#9b68a9:#FFF){配信日=right,#=center}
 |~#|~配信日|~&font(#FFF){&icon_fa(fa-brands fa-twitch)} 配信タイトル|~主な出来事|h
 |40|26/11/01(日)|&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[【ストグラ】どちゃくそ疲れてるウサタク 40日目>>https://www.twitch.tv/videos/2916711166]]|(20:00～起床)たくみさん黒堕ち報告、臨時探偵、花屋(完成品の効果、白市民との付き合い方)、不動産内見|
@@ -268,11 +268,23 @@
 |58|26/11/27(金)|&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[【ストグラ】ホストの宣伝をしていく５8日目>>https://www.twitch.tv/videos/2942113021]]|小峯さんと犯罪、花屋(釣り/客船強盗観察)、ホスト宣材写真、タトゥー、紫音さんと犯罪(ギャング作るなら…)|
 |59|26/11/28(土)|&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[【ストグラ】チルく稼ぐ５９日目>>https://www.twitch.tv/videos/2943160935]]|花屋(よすが占い)、ホスト名刺配り、404で犯罪、初ゴーカート|
 |60|26/11/29(日)|&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[【ストグラ】ホストになります６０日目>>https://www.twitch.tv/videos/2944189815]]|【ホストビジュワイプ有】花屋(プリン飲むか食べるか)、タトゥー追加、ガチ酔い新人ホスト|
+//|yy/mm/dd(aaa)|n|&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[タイトル>>ＵＲＬ]]||
+#table_sorter{even=#F7F7F7,odd=fff}
+#endregion
+
+#div(width=120px,bgcolor=#9b68a9)
+{&font(b,#FFFFFF,120%){　12月}}
+#region(開く,open)
+#table_style(head=center:#9b68a9:#FFF){配信日=right,#=center}
+|~#|~配信日|~&font(#FFF){&icon_fa(fa-brands fa-twitch)} 配信タイトル|~主な出来事|h
+|61|26/12/02(水)|&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[【ストグラ】反省から始まる６１日目>>https://www.twitch.tv/videos/2946981672]]|カイキさんEND、花屋(ダウン無線対応)、さぽと犯罪(銃撃戦逃げ切り/ぐだぐだフリーカ)、カジノでスロット、404セイジさん脱退|
 
 
 //|yy/mm/dd(aaa)|n|&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[タイトル>>ＵＲＬ]]||
 #table_sorter{even=#F7F7F7,odd=fff}
 #endregion
+
+
 
 *&size(20){&color(#eaf4fc){&size(25){&color(#a596c7){切}}り抜き動画 &icon_fa(fa fa-scissors)}}
 &size(20)&color(#9b68a9){●}&bold(){&font(#DA1725)&space()YouTube切り抜き動画はご本人が編集しています。}
@@ -334,7 +346,7 @@
 
 #div(width=120px,bgcolor=#9b68a9)
 {&font(b,#FFFFFF,120%){　11月}}
-#region(開く,open)
+#region(開く,close)閉じる
 #table_style(head=center:#9b68a9:#FFF){配信日=right,#=center}
 |~No.|~投稿日|~&font(#FFF){&icon_fa(fa-brands fa-youtube)} 動画タイトル|~備考|h
 |29|26/11/02|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[【ストグラ】初犯罪が下手すぎて警察にまで優しくされる新人犯罪者ｗｗｗ【宇佐卓、聖母れりあ、ヘルアン】>>https://youtu.be/5jolQmramfs?si=kGHlOqMjE8V8WNyu&list=PLdwCQkBe2JjU]]|#38-1️⃣|
@@ -368,6 +380,7 @@
 #table_style(head=center:#9b68a9:#FFF){配信日=right,#=center}
 |~No.|~投稿日|~&font(#FFF){&icon_fa(fa-brands fa-youtube)} 動画タイトル|~備考|h
 |51|26/12/01|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[【ストグラ】れりあの一言でタトゥーを即決するうさたく、今日も強オス発言が止まらないｗｗｗ【宇佐卓、聖母れりあ、丘猫まる、日之ぱちお、ジト村ミシロ、他】>>https://www.youtube.com/watch?v=J6jdYiNVcBI&list=PLdwCQkBe2JjU]]|#58-1️⃣|
+|52|26/12/02|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[【ストグラ】花屋3人で占いに行ったら、12月の不穏な未来を次々と告げられるｗ【宇佐卓、香月ろぎあ、丘猫まる、日之ぱちお、】>>https://youtu.be/hrpSGR1soTs?si=RqRH1ixiwFEeglkT]]|#59-1️⃣|
 
 
 //|yy/mm/dd(aaa)|n|&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[タイトル>>ＵＲＬ]]||
@@ -1431,9 +1444,31 @@
 ----
 ****11/29　&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[【ストグラ】ホストになります６０日目>>https://www.twitch.tv/videos/2944189815]]&space(2)&small(){}
 #region(開く,close)閉じる
--
+-[[ヘルアン]]と[[柳瀬　つん]]を人質にブレイン銀行強盗。
+-タトゥーショップに行く。その後、1人ブースティング。
+-花収穫。[[丘猫　まる]]が[[える P くろー]]と配達バイトをしてきたらしく、「宇佐卓の同期いいひとばっかりだね！」と言っていた。プリンを噛む派(宇佐卓、[[日之　ぱちお]])噛まない派(まるさん)で論争が始まる。
+-[[ぽっぷぽっぷもんすたー]]へ行き、[[猫ノ宮　ひな]]の誕生日をお祝い。ホスト名刺を渡し、営業をかける。誕生日ガチャを引きまくる。
+-ホスト会場へ向かい、今日の流れの説明を受ける。開店前に[[アビビービ・ビービ・コ]]、[[シュガー　ピーチ]]、[[よりどり　みどり]]に営業電話をかける。
+-ホスト開店。[[潤山　ちゃろ]]からご指名を受ける。同じ卓にいた[[カマラ・ゴールデンハンド]]にマッスルコールを学ぶ。
+-みどりさん、[[ねずみさん]]、[[町田　ジョアンナ]]からご指名。
+-フィジーク大会出場。「今日はプロテインよりあなたからの愛が欲しい」と決めゼリフをはき、肉体を披露。
+-[[脇　逢魔]]がいたので話しかける。酔っ払ってることを話した流れから飲み約束をする(魂貫)
+-ぱちおさんにぱちおさんから教わった方法で営業をかける。鉱山にいるらしく、応援してくれた。
+-[[福田　明宏]]、[[淺森　水瞳]]とお客さんが来るまでお話し。お酒トークで盛り上がる。
+-[[ユン　ユンミ]]、シュガピからご指名。写真撮影会にてシュガピからのご指名がなく、落ち込む。シュガピがプロテインを入れてくれたので、お酒の場でのエピソード暴露。
+-[[紫音　ウィスタリア]]、[[天田　さぽ]]からご指名。紫音さんがいちばん高いお酒を2本も入れてくれた。紫音さんに「さぽとはどうなんだ」と聞き、その後も詳しく聞く。[[さとう]]も合流。[[Confate]]からとさとうさんから1本ずつ高いお酒を入れてくれた。今日は来れなかった[[キーピー・ダイヤ]]からも1本いただく。
+-あびびと[[イ世回　アマネ]]からご指名。
+-[[聖母　れりあ]]からご指名。ボーイ達に応援されながら対応。その後のアフターで「酔った勢いでれりあさんに色々話そうと思ってた」といい、「れりあさんのことすきだな〜」と伝える。
 #endregion(29日)
-----
+#endregion
+
+#div(width=120px,bgcolor=#9b68a9)
+{&font(b,#FFFFFF,120%){　12月}}
+#region(開く)&bold(){閉じる}
+****12/2　&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[【ストグラ】反省から始まる６１日目>>https://www.twitch.tv/videos/2946981672]]&space(2)&small(){}
+#region(開く,close)閉じる
+-
+#endregion(2日)
 #endregion(mm月)
 
 *&size(20){&color(#eaf4fc){&size(25){&color(#a596c7){ス}}トグラ外コラボ &icon_fa(fa fa-comments)}}

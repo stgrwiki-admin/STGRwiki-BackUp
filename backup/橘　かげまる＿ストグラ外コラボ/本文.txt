@@ -1,5 +1,5 @@
 ***&size(110%){&bgcolor(#89c3eb){　&font(#fff,85%){&icon_fa(fa-solid fa-comments)}&font(#fff,85%){ コラボレーション　}}}
-****&color(#89c3eb){■} &bold(){トーク系}
+****&color(#89c3eb){■} トーク系
 #region(ラジオ・特番・特集,close)閉じる
 ・ストグラ広報室　&font(12px){(※アーカイブ・限定配信は会員限定)}
 #table_style(head=#89c3eb:#fff:center)
@@ -18,7 +18,7 @@
 #table_sorter()
 ・雑誌掲載
 #table_style(head=#89c3eb:#fff:center)
-|~発売日|~タイトル|~内容|~備考|
+|~発売日|~タイトル|~内容|~備考|h
 |2025/08/20|[[B's-LOG10月号>https://www.bs-log.com/product/bslog/322502001551.html]]|インタビュー記事・ストグラ年表企画|Wカバー・巻頭特集|
 #endregion
 #size(8){&br()}
@@ -56,9 +56,9 @@
 |2025/09/25|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[きゅきゅらいぶ2025 東京公演感想配信！>https://youtu.be/19slF7AsxSA]]||
 #table_sorter()
 #endregion
-****&color(#89c3eb){■} &bold(){ゲーム系}
-#region(ゲーム（2022～2025）,close)閉じる
-・２０２２年
+****&color(#89c3eb){■} ゲーム系
+#region(ゲーム（2022～2024）,close)閉じる
+・2022年
 #table_style(head=center:#89c3eb:#ffffff)
 |~配信日|~ゲームタイトル|~配信タイトル|~備考|h
 |2022/10/09|&small(){マリオパーティスーパースターズ}|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[ストグラで良く絡むメンツでマリパやるぞー！！>https://youtu.be/ID0hWrgb5rA]]||
@@ -68,7 +68,7 @@
 |2022/12/19|L4D2|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[ゾンビってまだ救助間に合いますか？無理？>https://youtu.be/e0d5lc7b47o]]||
 |2022/12/21|Minecraft|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[なんか今日の救急隊、四角くね？>https://youtu.be/9rHBtyR2XTs]]||
 #table_sorter()
-・２０２３年
+・2023年
 #table_style(head=center:#89c3eb:#ffffff)
 |~配信日|~ゲームタイトル|~配信タイトル|~備考|h
 |2023/01/11|Minecraft|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[さーて、ピルボックス病院は完成近づいてるのかな？>https://youtu.be/Hj7-pHQm9Vs]]||
@@ -77,7 +77,7 @@
 |2023/04/15|&small(){ポケットモンスターバイオレット}|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[ストグラ勢が集う大会に出場！一戦目から主催と当たるってマ？>https://youtu.be/EWYVutYft1k]]||
 |2023/11/14|Survival Quiz CITY|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[ストグラ勢17名がストグラ勢に関するクイズを解くストグラクイズ！>https://youtu.be/fwLjbh3Klx8]]||
 #table_sorter()
-・２０２４年
+・2024年
 #table_style(head=center:#89c3eb:#ffffff)
 |~配信日|~ゲームタイトル|~配信タイトル|~備考|h
 |2024/01/20|Minecraft|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[マイクラで忍者になってバトルする『シノビオニ』が面白そうすぎる！！>https://youtu.be/ngU1LV1KcYs]]||
@@ -95,7 +95,10 @@
 |2024/11/07|Liar's Bar|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[ストグラ勢4人で嘘つき動物になって騙しあう…ッ！>https://youtu.be/qiUpMKO3Ask]]||
 |2024/12/27|Marvel Rivals|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[仲良ﾋﾟストグラ勢ランクマッチヒーローオンラインｯ!!>https://youtu.be/4b-lGQH0i-w]]||
 #table_sorter()
-・２０２５年
+#endregion
+#size(8){&br()}
+#region(ゲーム（2025）,close)閉じる
+・2025年
 #table_style(head=center:#89c3eb:#ffffff)
 |~配信日|~ゲームタイトル|~配信タイトル|~備考|h
 |2025/01/04|Minecraft|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[まるでマダミス！？近くの人としゃべれるマイクラミステリーゲーム>https://youtu.be/sFGychYuHiE]]||
@@ -116,9 +119,9 @@
 |2025/04/18|Neighbors: Suburban Warfare|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[救急隊ご近所バトルが今度は案件になったぞ！レッツ破壊！！>https://youtu.be/8CgLSTe8o9g]]|PR|
 |2025/04/23|Darkwater|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[潜水艦で怖い思いをします>https://youtu.be/npcN2r4vBj8]]||
 |2025/04/24|パワフルプロ野球2024-2025|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[【救急ナイン①】ストグラ救急隊で春の野球対決！～チームメンバー決め～>https://youtu.be/0AtXhliNLYM]]|ゲスト出演|
-|2025/05/01|Neighbors: Suburban Warfare|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[3時から救急隊隣人バトル>https://youtu.be./JP-EkAQ2dG0?t=16070]]||
+|2025/05/01|Neighbors: Suburban Warfare|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[3時から救急隊隣人バトル>https://youtu.be/JP-EkAQ2dG0?t=16070]]||
 |2025/05/02|パワフルプロ野球2024-2025|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[【救急ナイン①】野球ミリしらでも救急隊を最強に育て上げたい！#1>https://youtu.be/Pli4ZelLE0Y]]|ソロ実況|
-|2025/05/04|R.E.P.O.|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[13人で遊べちゃうてんやわんやR.E.P.O.>https://youtu.be/JnYsvICpKT8]]|途中 [[&font(#6441A4){&icon_fa(fa fa-twitch fa-fw)} >https://www.twitch.tv/videos/2450071292]]有|
+|2025/05/04|R.E.P.O.|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[13人で遊べちゃうてんやわんやR.E.P.O.>https://youtu.be/JnYsvICpKT8]]|途中 [[&font(#6441A4){&icon_fa(fa fa-twitch fa-fw)}>https://www.twitch.tv/videos/2450071292]]有|
 |2025/05/05|パワフルプロ野球2024-2025|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[【救急ナイン①】いよいよ最初の夏が来る！どうなる俺たちの青春！？ #2>https://youtu.be/F5tCfhxpBuc]]|ソロ実況|
 |2025/05/05|&small(){桃太郎電鉄 ～昭和 平成 令和も定番！～}|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[野球ゲーム5時間半したあとの桃鉄3年決戦、短く感じる説>https://youtu.be/ZIiqeN2oVPg]]||
 |2025/05/08|パワフルプロ野球2024-2025|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[【救急ナイン①】2年目突入！ついに救急隊員がそろうぞ #3>https://youtu.be/8i68J65rcf8]]|ソロ実況|
@@ -128,7 +131,7 @@
 |2025/05/14|パワフルプロ野球2024-2025|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[【救急ナイン①】感想戦もかねて3年生の卒業を見届けよう！ #6(END)>https://youtu.be/HMs_SMyMkyc]]|ソロ実況|
 |2025/05/15|GeoGuessr|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[救急隊チームで勝ちたいジオゲッサーともだちマッチくん>https://youtu.be/do2cK5BN4-o]]|[[&font(#6441A4){&icon_fa(fa fa-twitch fa-fw)}>https://www.twitch.tv/videos/2459356207]]有、PR|
 |2025/05/15|GeoGuessr|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[救急隊ジオゲッサー>https://youtu.be/geNQwMkjWQw?t=11551]]|[[&font(#6441A4){&icon_fa(fa fa-twitch fa-fw)}>https://www.twitch.tv/videos/2459416907?t=03h12m31s]]有|
-|2025/05/18|Rocket League|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[【STGRivals】さっそく練習初日！優勝するのは俺やねん！！！！！！>https://youtu.be.com/5V8S7hsZXMg]]||
+|2025/05/18|Rocket League|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[【STGRivals】さっそく練習初日！優勝するのは俺やねん！！！！！！>https://youtu.be/5V8S7hsZXMg]]||
 |2025/05/19|PUBG|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[【ストグラ公務員PUBG】パブジの感覚は常に鋭敏です>https://youtu.be/kAPINQZI2BI]]||
 |2025/05/19|Rocket League|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[【STGRivals】ロケリ全力練習>https://youtu.be/kAPINQZI2BI?t=10293]]||
 |2025/05/23|Rocket League|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[【STGRivals】限られた時間で俺は強くなる…ッ！！！>https://youtu.be/lB9oJqiOjWA]]|途中合流|
@@ -196,7 +199,7 @@
 #endregion
 #size(8){&br()}
 #region(ゲーム（2026～）,close)閉じる
-・２０２６年
+・2026年
 #table_style(head=center:#89c3eb:#ffffff)
 |~配信日|~ゲームタイトル|~配信タイトル|~備考|h
 |2026/01/06|Minecraft|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[へくしょんが用意したいろんなマイクラ企画をやる>https://youtu.be/h2xRVD-VzMw]]||
@@ -250,6 +253,8 @@
 |2026/10/20|Pokémon Champions|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[【救ポケ王】その場で引いた6体で戦う！ポケモンバトル最強決定戦ﾚﾁｺﾞ>https://youtu.be/AYukB1wJdJE]]||
 |2026/11/02|Minecraft|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[【わちゃサバ】気づけば最終日！？ありがとう、コーポかげまる #4(END)>https://youtu.be/Dfydv1wLQuE?t=1937]]||
 |2026/11/23|Minecraft|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[スタモンHPL出演メンバーで『凸凹マイクラ』一球入魂⚾！！>https://youtu.be/OgEm60RcHLQ]]||
+|2026/12/01|R.E.P.O.|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[年末イベントメンバーでレポっちゃおうっ！>https://youtu.be/SP4iXAB9vzE]]||
+|2026/12/02|パワフルプロ野球2026-2027|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[【救急ナイン⑥】勝利に向かって、起こせハリケーン！ #1>https://youtu.be/9XezH-GidxU]]|ソロ実況|
 #table_sorter()
 #endregion
 #size(8){&br()}
@@ -291,7 +296,7 @@
 |2026/09/28|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[南極地点X【GM視点】>https://youtu.be/YwhAbyxVBtk]]||
 #table_sorter()
 #endregion
-****&color(#89c3eb){■} &bold(){イベント関連・その他}
+****&color(#89c3eb){■} イベント関連・その他
 #region(イベント関連,close)閉じる
 #size(8){&br()}
 ・イベントPPV
@@ -302,6 +307,7 @@
 |2026/03/21|2026/08/31|&font(#65A933){&icon_fa(fa-solid fa-circle-play fa-fw)}[[公務員スーパーハチャメチャバトル2026>https://www.hulu.jp/store/government-worker-2026/]]||
 |2026/05/30|2026/08/31|&font(#65A933){&icon_fa(fa-solid fa-circle-play fa-fw)}[[ストグラ救急隊特別企画 きゅきゅふぇす！MAX！！～変わらないもの、変わりゆくもの～>https://news.hulu.jp/ems-fes-max/]]||
 |2026/09/20|2026/10/31|&font(#FF5722){&icon_fa(fa-solid fa-circle-play fa-fw)}[[STGR FILM LIVE「Bond 4ward」>https://www.mellow-fan.com/ppv/stgrfilmlive]]||
+|2026/12/06|2027/03/31|&font(#65A933){&icon_fa(fa-solid fa-circle-play fa-fw)}[[STGR MYSTERY SHOW 2026>https://news.hulu.jp/stgr-mystery-show-2026/]]|出演映像の配信開始日を記載|
 #table_sorter()
 ・PPV同時視聴会 &small(){(※PPV本映像は上記参照)}
 #table_style(head=center:#89c3eb:#ffffff)
@@ -317,6 +323,7 @@
 |~配信日|~動画タイトル|~備考|h
 |2025/06/12|&font(black){&icon_fa(fa-brands fa-x-twitter fa-fw)}[[【きゅきゅふぇす】公式切り抜き①>https://x.com/kagemaru0205/status/1933101984464474382]]|X投稿|
 |2025/07/12|&font(black){&icon_fa(fa-brands fa-x-twitter fa-fw)}[[【きゅきゅふぇす】公式切り抜き②>https://x.com/hulu_japan/status/1943867918007365816]]|X投稿|
+|2026/06/10|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[【きゅきゅふぇすMAX】捏造インタビューの完成品がめちゃくちゃすぎるwwwww>https://youtu.be/p0Ob2N8xgLI]]|劇中映像|
 |2026/08/10|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[【きゅきゅふぇすMAX】オープニング特別公開!!>https://youtu.be/1Ssi3DXzRlk]]|イベント第1部OP映像|
 |2026/08/18|&font(black){&icon_fa(fa-brands fa-x-twitter fa-fw)}[[【公務員SHB】公式切り抜き①>https://x.com/kagemaru0205/status/2089638447426211840]]|X投稿、前半部分|
 |2026/08/19|&font(black){&icon_fa(fa-brands fa-x-twitter fa-fw)}[[【公務員SHB】公式切り抜き②>https://x.com/kagemaru0205/status/2090000837250535548]]|X投稿、後半部分|
@@ -334,8 +341,8 @@
 ・音楽　&font(12px){(※オリジナル楽曲については&link_anchor(オリ曲){こちら})}
 #table_style(head=center:#89c3eb:#ffffff)
 |~配信日|~カテゴリ|~タイトル|~備考|h
-|2025/09/13|歌ってみた|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[チェリーポップ>https://youtu.be/z1GDSlpPHAI]]|リレー|
 |2025/06/26|カラオケ|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[きゅきゅカラ！vol.1>https://youtu.be/4-hclF5mK_w]]||
+|2025/09/13|歌ってみた|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[チェリーポップ>https://youtu.be/z1GDSlpPHAI]]|リレー|
 |2026/04/28|歌ってみた|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[チルドレンレコード(Re:boot)>https://youtu.be/Inrg7kKkhW0]]||
 |2026/07/14|歌ってみた|&font(#DA1725){&icon_fa(fa fa-youtube-play fa-fw)}[[パーペキヒーロー>https://youtu.be/qKdIBfnfgBk]]||
 #table_sorter()
@@ -354,94 +361,92 @@
 #table_sorter()
 #endregion
 ***&size(110%){&bgcolor(#89c3eb){　&font(#fff,85%){&icon_fa(fa-solid fa-star)}&font(#fff,85%){ イベント・グッズ　}}}
-****&color(#89c3eb){■} &bold(){イベント}
+****&color(#89c3eb){■} イベント
 #region(ロールプレイイベント,close)閉じる
-****[[ストグラ救急隊特別企画 きゅきゅふぇす！～緊急救助発生中～>https://x.com/kagemaru0205/status/1891397176586088741]] &small(){（主催）}
+****[[ストグラ救急隊特別企画 きゅきゅふぇす！～緊急救助発生中～>https://x.com/kagemaru0205/status/1891397176586088741]]&small(){（主催）}
 開催：2025/04/14
-会場：[[立川ステージガーデン>https://www.t-sg.jp/]]
+会場：立川ステージガーデン
 グッズ：[[事前通販>https://x.com/kagemaru0205/status/1897180280886321475]]、[[会場販売>https://x.com/kagemaru0205/status/1910683943478886797]]、[[事後通販>https://x.com/kagemaru0205/status/1916523094690202019]]、[[ランダムブロマイド>https://x.com/kagemaru0205/status/1916525217721258132]]
-動画：[[PPV>https://x.com/kagemaru0205/status/1911751295595364664]]、[[公式切り抜き①>https://x.com/kagemaru0205/status/1933101984464474382]]、[[公式切り抜き②>https://x.com/hulu_japan/status/1943867918007365816]]
-その他：[[コンビニ店内放送>https://x.com/kagemaru0205/status/1927923433805074642]]
+その他：[[コンビニ店内放送>https://x.com/kagemaru0205/status/1927923433805074642]]、PPV・公式切り抜き有 (詳細は上記イベント関連を参照)
 ----
 ****[[ストグラフェス>https://stgrfestival.com/]]
 開催：2025/08/30～2025/08/31
-会場：[[幕張メッセ>https://www.m-messe.co.jp/]]
+会場：幕張メッセ
 グッズ：[[事前通販>https://stgrfestival.com/goods]]、[[会場販売>https://stgrfestival.com/goods]]、[[事後通販>https://x.com/STGR_Festival/status/1962108416631169150]]、[[オンラインガチャ>https://x.com/STGR_RolePlay/status/1955588298858229914]]
-パネル：[[パネル展示>https://x.com/STGR_Festival/status/1958540079334572206]]
-動画：[[PPV>https://x.com/STGR_Festival/status/1962108995927478619]]
+その他：[[パネル展示>https://x.com/STGR_Festival/status/1958540079334572206]]、PPV有(詳細は上記イベント関連を参照)
 ----
-****[[公務員スーパーハチャメチャバトル2026]] &small(){（共同主催）}
+****[[公務員スーパーハチャメチャバトル2026]]&small(){（共同主催）}
 開催：2026/02/23
-会場：[[横浜BUNTAI> https://yokohama-buntai.jp]]
+会場：横浜BUNTAI
 グッズ：[[事前通販>https://x.com/kagemaru0205/status/2005561256804303071]]、[[会場販売>https://x.com/kagemaru0205/status/2024000930178310614]]、[[事後通販>https://x.com/kagemaru0205/status/2027307733280825408]]、[[ランダムブロマイド>https://x.com/kagemaru0205/status/2029800041628471535]]
-動画：[[PPV>https://x.com/hulu_japan/status/2025903470025568548]]、[[リハ密着映像>https://youtu.be/eb1OzbWguDk]]、[[公式切り抜き①>https://x.com/kagemaru0205/status/2089638447426211840]]、[[公式切り抜き②>https://x.com/kagemaru0205/status/2090000837250535548]]
+その他：PPV・リハ密着映像・公式切り抜き有 (詳細は上記イベント関連を参照)
 ----
-****[[ストグラ救急隊特別企画 きゅきゅふぇす！MAX！！ ～変わらないもの、変わりゆくもの～>https://x.com/kagemaru0205/status/2030574711097409552]] &small(){(主催)}
+****[[ストグラ救急隊特別企画 きゅきゅふぇす！MAX！！ ～変わらないもの、変わりゆくもの～>https://x.com/kagemaru0205/status/2030574711097409552]]&small(){(主催)}
 開催：2026/05/03
-会場：[[LINE CUBE SHIBUYA（渋谷公会堂）>https://linecubeshibuya.com/]]
+会場：LINE CUBE SHIBUYA（渋谷公会堂）
 グッズ：[[事前通販>https://x.com/kagemaru0205/status/2035285284548686012]]、[[会場販売>https://x.com/kagemaru0205/status/2046103500204155035]]、[[事後通販>https://x.com/kagemaru0205/status/2053354586887594121]]、[[ランダムブロマイド>https://x.com/kagemaru0205/status/2054124168749170828]]
-動画：[[PPV>https://x.com/kagemaru0205/status/2050925439263404469]]、[[リハ密着映像>https://youtu.be/VEFEuMn7Zk4]]、[[劇中映像>https://youtu.be/p0Ob2N8xgLI]]
+その他：PPV・リハ密着映像・劇中映像有 (詳細は上記イベント関連を参照)
 ----
 ****[[STGR FILM LIVE Bond4ward>https://x.com/STGR_RolePlay/status/2059598833366249526]]
 開催：2026/08/15
-会場：[[J:COMホール八王子>https://jcom.hall-info.jp/]]
+会場：J:COMホール八王子
 グッズ：[[会場販売>https://x.com/STGR_RolePlay/status/2078069392001347859]]、[[事後通販>https://x.com/stgrfilmlive/status/2088590080701296945]]、[[コンビニブロマイド>https://x.com/STGR_RolePlay/status/2083115459721806321]]
-動画：[[PPV>https://x.com/stgrfilmlive/status/2086754435531751831]]、[[演者コメント動画>https://x.com/stgrfilmlive/status/2088098288360734858]]
+その他：PPV・演者コメント動画有 (詳細は上記イベント関連を参照)
 ----
-****[[STGR MYSTERY SHOW 2026>https://x.com/STGR_RolePlay/status/2093287722861682849]]&small(){&b(){(第二部)}}
+****[[STGR MYSTERY SHOW 2026>https://x.com/STGR_RolePlay/status/2093287722861682849]]&small(){(第二部)}
 開催：2026/11/15
-会場：[[有楽町よみうりホール>https://yomi-h.jp/]]
+会場：有楽町よみうりホール
 グッズ：[[事前販売>https://x.com/STGR_RolePlay/status/2105960987576688719]]、 [[会場販売>https://x.com/mystery_show__/status/2121605901123768762]]、[[事後通販>https://x.com/mystery_show__/status/2121921164163653771]]
-動画：[[PPV>https://x.com/mystery_show__/status/2121936266044277186]]
+その他：PPV有 (詳細は上記イベント関連を参照)
 ----
 ****[[STGR METROPOLIS -OSAKA->https://x.com/solionzi/status/2112124554663415912]]
 開催：2026/12/12
-会場：[[Zepp Namba(OSAKA)>https://www.zepp.co.jp/hall/namba/]]
+会場：Zepp Namba(OSAKA)
 グッズ：[[受注販売>https://estadium-onlineshop.stores.jp/]]
 その他：[[南海電鉄ラッピング電車運行>https://x.com/solionzi/status/2115734607098417655]]
 ----
 ****[[Dream On Live 2026-2027>https://x.com/chagenabe/status/2117206302242009176]]
 開催：2026/12/31～2027/01/01
-会場：[[KT Zepp Yokohama>https://www.zepp.co.jp/hall/yokohama/]]
+会場：KT Zepp Yokohama
 
 #endregion
 #size(8){&br()}
 #region(トークイベント,close)閉じる
 ****[[ストグラジオ特別出張版@TGS2024 powered by GALLERIA 白黒特集>https://www.dospara.co.jp/gamepc/cts-tgs2024.html]]
 開催：2024/09/28
-会場：[[幕張メッセ>https://www.m-messe.co.jp/]]
-動画：[[配信アーカイブ>https://youtu.be/NqezyZM27HY]]
+会場：幕張メッセ
+その他：配信アーカイブ有 (詳しくは上記トーク系を参照)
 ----
-****[[ストグラ救急隊トークイベント リアル上官会議>https://x.com/kagemaru0205/status/1871123357703590090]] &small(){（主催）}
+****[[ストグラ救急隊トークイベント リアル上官会議>https://x.com/kagemaru0205/status/1871123357703590090]]&small(){（主催）}
 開催：2025/01/27
-会場：[[品川ステラボール>https://www.princehotels.co.jp/shinagawa/stellarball/]]
+会場：品川ステラボール
 グッズ：[[会場販売>https://x.com/kagemaru0205/status/1876508442921468196]]、[[事後通販>https://x.com/kagemaru0205/status/1885946256029372490]]
 ----
 ****[[ストグラ救急隊特別企画 Buddy's Journey POP-UP STORE　開催記念オフラインイベント>https://x.com/solionzi/status/1924708881206542667]]
 開催：2025/06/07
-会場：[[ラフォーレミュージアム原宿>https://www.laforet.ne.jp/museum/]]
+会場：ラフォーレミュージアム原宿
 
 #endregion
 #size(8){&br()}
 #region(音楽イベント,close)閉じる
 ****[[きゅきゅらいぶ！夏の東西救助大作戦>https://x.com/kagemaru0205/status/1929467077263516139]]&small(){（主催）}
 開催：【大阪公演】2025/08/22、【東京公演】2025/09/23
-会場：【大阪公演】[[GORILLA HALL OSAKA>https://gorillahall.jp]]、【東京公演】[[GARDEN 新木場 FACTORY>https://garden-shinkiba-factory.com]]
+会場：【大阪公演】GORILLA HALL OSAKA、【東京公演】GARDEN 新木場 FACTORY
 グッズ：[[会場販売>https://x.com/kagemaru0205/status/1954479695350956086]]、[[事後販売>https://x.com/kagemaru0205/status/1971214937285591229]]
 ----
 ****[[QQ×SGPD Special Live! -CALL SIGN->https://x.com/chagenabe/status/2043644888240333068]]&small(){（共同主催）}
 開催：2026/07/20
-会場：[[品川インターシティホール>https://sic-hall.com/]]
+会場：品川インターシティホール
 グッズ：[[会場販売>https://x.com/chagenabe/status/2077032868371718259]]、[[事後通販>https://x.com/chagenabe/status/2080603852148211978]]
 ----
-****[[きゅきゅらいぶ！～Autumn Bountiful Carnival～>https://x.com/kagemaru0205/status/2080223738541600985]]&small(){(主催)}
+****[[きゅきゅらいぶ！～Autumn Bountiful Carnival～>https://x.com/kagemaru0205/status/2080223738541600985]]&small(){（主催）}
 開催：2026/09/22
-会場：[[GARDEN 新木場 FACTORY>https://garden-shinkiba-factory.com/]]
+会場：GARDEN 新木場 FACTORY
 グッズ：[[事前販売>https://x.com/kagemaru0205/status/2083477838502711780]]、[[会場販売>https://x.com/kagemaru0205/status/2102211510877802908]]、[[事後販売>https://x.com/kagemaru0205/status/2103756469019480193]]
 ----
 ****[[スターティング・モンスターズ〜HOMERUN PARTY LIVE〜>https://x.com/nobee32/status/2103412734033629270]]
 開催：2026/12/29
-会場：[[品川ステラボール>https://www.princehotels.co.jp/shinagawa/stellarball/]]
+会場：品川ステラボール
 グッズ：[[事前販売>https://x.com/nobee32/status/2116122967184716224]]
 
 #endregion
@@ -455,104 +460,108 @@
 ----
 ****[[『謎だらけのピラミッドからの脱出』ストグラ救急隊特別イベント>https://www.scrapmagazine.com/news/pyramid_specialevent/]]
 開催：【東京公演】2025/03/23・2025/04/04 、【大阪公演】2025/06/28
-会場：【東京公演】[[東京ミステリーサーカス>https://mysterycircus.jp/]]、【大阪公演】[[リアル脱出ゲーム心斎橋店>https://realdgame.jp/ajito/osaka/]]
+会場：【東京公演】東京ミステリーサーカス、【大阪公演】リアル脱出ゲーム心斎橋店
 
 #endregion
-****&size(15)&size(15){&color(#89c3eb){■} &bold(){グッズ}}
+****&color(#89c3eb){■} グッズ
 #region(ポップアップストア,close)閉じる
 ****[[ストグラ救急隊特別企画！街のお医者さんポップアップストア>https://x.com/solionzi/status/1865264907903815763]]
 開催：2024/12/27～2025/01/13
-会場：[[MAGNET by SHIBUYA 109>https://magnetbyshibuya109.jp/shop/jol-collab-store/]]
+会場：MAGNET by SHIBUYA 109
 グッズ：[[事後通販>https://x.com/solionzi/status/1880522923435520120]]、[[ランダムブロマイド>https://x.com/solionzi/status/1868959325340774631]]
 その他：[[コンビニ店内放送>https://x.com/solionzi/status/1879043079304532273]]
 ----
 ****[[ストグラ救急隊特別企画 Buddy's Journey POP-UP STORE>https://x.com/solionzi/status/1924703535331213367]]
 開催：2025/06/06～2025/06/15
-会場：[[ラフォーレ原宿>https://www.laforet.ne.jp/shop_search/shop472]]
+会場：ラフォーレ原宿
 グッズ：[[事後通販>https://x.com/solionzi/status/1935532996255170881]]
 ----
 ****[[ストグラ救急隊 HALLOWEEN POP-UP STORE ～パニック・トリック・パラメディック～>https://x.com/kagemaru0205/status/2108853261218517303]]
 開催：2026/10/23～2026/11/01
-会場：[[渋谷モディ 7F マルイノアニメ>https://www.0101.co.jp/721/]]
+会場：渋谷モディ 7F マルイノアニメ
 グッズ：[[事後通販>https://x.com/kagemaru0205/status/2121151231301410865]]
 
 #endregion
 #size(8){&br()}
-#region(企業コラボ)閉じる
-****[[ストグラ救急隊トレーディングカードウエハース>https://www.animate-onlineshop.jp/]]　(アニメイトコラボ)
+#region(企業コラボ,close)閉じる
+****[[ストグラ救急隊トレーディングカードウエハース>https://www.animate-onlineshop.jp/]](アニメイトコラボ)
 &color(#89c3eb){●}[[第一弾　ファンタジー編>https://x.com/momomi_khni/status/1923302409960370420]]
 発売：2025/05/30～（無くなり次第終了）
-会場：[[アニメイト店舗>https://www.animate.co.jp/]]、[[ECサイト>https://www.animate-onlineshop.jp/pd/3082817/]]
+販売場所：アニメイト店舗、[[アニメイトECサイト>https://www.animate-onlineshop.jp/pd/3082817/]]
 グッズ：[[ランダムブロマイド>https://x.com/momomi_khni/status/1942161680370466841]]
 パネル：[[スタンディ展示>https://x.com/momomi_khni/status/1923302654219895271]]
 
 &color(#89c3eb){●}[[第二弾　執事＆メイド編>https://x.com/momomi_khni/status/1984211181071139328]]
 発売：2025/11/14～（無くなり次第終了）
-会場：[[アニメイト店舗>https://www.animate.co.jp/]]、[[ECサイト>https://www.animate-onlineshop.jp/pd/3082817/]]
+販売場所：アニメイト店舗、[[アニメイトECサイト>https://www.animate-onlineshop.jp/pd/3082817/]]
 グッズ：[[ランダムブロマイド>https://x.com/momomi_khni/status/2008086062653190217]]
 パネル：[[スタンディ展示>https://x.com/momomi_khni/status/1984211181071139328]]
 ----
-****[[2025年B's-LOG10月号特集 ストグラ 調査キット>https://www.bs-log.com/news/20250820_83990.html]]　(B's-LOGコラボ)
+****[[2025年B's-LOG10月号特集 ストグラ 調査キット>https://www.bs-log.com/news/20250820_83990.html]](B's-LOGコラボ)
 発売：2025/08/20～（受注後在庫限り）
-会場：[[ebiten EBCCO>https://ebten.jp/ebcco/p/4570162047305]]
+販売場所：[[ebiten EBCCO>https://ebten.jp/ebcco/p/4570162047305]]
 ----
-****[[ストグラ救急隊 × 押上温泉 大黒湯>https://x.com/momomi_khni/status/2042501722300686703]]　(押上温泉大黒湯コラボ)
+****[[ストグラ救急隊 × 押上温泉 大黒湯>https://x.com/momomi_khni/status/2042501722300686703]](押上温泉大黒湯コラボ)
 開催：2026/05/01～2026/05/25
-会場：[[押上温泉 大黒湯>https://www.daikokuyu.com/]]、[[黄金湯 コガネキッチン>https://koganeyu.com/]]
+販売場所：押上温泉 大黒湯、黄金湯 コガネキッチン
 グッズ：[[会場販売>https://x.com/momomi_khni/status/2042511465723388316]]、[[オンライン販売>https://x.com/WOAT_info/status/2066792896288682392]]（[[※一部商品事後販売>https://x.com/daikoku_yu/status/2067049587836391660]]）、[[コンビニプリント>https://x.com/famimaprint/status/2066793367540036055]]
 ----
-****[[ストグラ × Elgato  Stream Deckアイコンパック・フェイスプレート>https://x.com/STGR_RolePlay/status/2093277473702302070]] 　(Elgatoコラボ)
+****[[ストグラ × Elgato  Stream Deckアイコンパック・フェイスプレート>https://x.com/STGR_RolePlay/status/2093277473702302070]](Elgatoコラボ)
 発売：2026/08/31～
-会場：[[Elgato Marketplace>https://marketplace.elgato.com/@stgr_official]]
+販売場所：[[Elgato Marketplace>https://marketplace.elgato.com/@stgr_official]]
 その他：[[プレゼントキャンペーン有>https://x.com/STGR_RolePlay/status/2094384152909099180]]
 ----
-****[[ストグラミステリー缶β & ストグラミステリーカードβ>https://x.com/TAGLIVELABEL/status/2122494937396924438]] 　(サントリーTAG-LIVE!コラボ) &small(){(Bグループ)}
+****[[ストグラミステリー缶β & ストグラミステリーカードβ>https://x.com/TAGLIVELABEL/status/2122494937396924438]](サントリーTAG-LIVE!コラボ) &small(){(Bグループ)}
 &color(#89c3eb){●}[[TAG LIVE LABEL ～ストグラミステリー缶β～>https://x.com/stgr_roleplay/status/2120474178264711361]]
 発売：2026/11/17～2026/12/10（アニメイト専用機は2026/11/25～2026/12/07）
-会場：[[全国自販機>https://t.co/nhDJvNGDoV]]、アニメイト専用自販機（[[宇都宮店>https://www.animate.co.jp/shop/utsunomiya/]]・[[郡山店>https://www.animate.co.jp/shop/koriyama/]]・[[渋谷店>https://www.animate.co.jp/shop/shibuya/]]）
+販売場所：[[全国自販機>https://t.co/nhDJvNGDoV]]、アニメイト専用自販機（宇都宮店・郡山店・渋谷店）
 
 &color(#89c3eb){●}[[TAG LIVE CARD ～ストグラミステリーカードβ～>https://x.com/stgr_roleplay/status/2120840666553184314]]
 発売：2026/11/17～2026/12/10
-会場：HMV&BOOKS（[[SHIBUYA>https://www.hmv.co.jp/store/btk/]]・[[NAMBA>https://www.hmv.co.jp/store/bsb/]]）、HMV（[[エソラ池袋>https://www.hmv.co.jp/store/ike/]]・[[札幌ステラプレイス>https://www.hmv.co.jp/store/sap/]]・[[栄>https://www.hmv.co.jp/store/sak/]]・[[仙台 E BeanS>https://www.hmv.co.jp/store/slo/]]）、[[キャッツアイ新札幌>https://www.hku.co.jp/catseye/access/shinsapporo]]、[[名古屋栄三越 7F 北エレベーター前>https://www.mitsukoshi.mistore.jp/nagoya.html]]、[[ソラリアプラザ 5F>https://www.solariaplaza.com/]]
+販売場所：HMV&BOOKS SHIBUYA、HMV&BOOKS NAMBA、HMV エソラ池袋、HMV 札幌ステラプレイス、HMV 栄、&br()&space(18)HMV 仙台 E BeanS、キャッツアイ新札幌、名古屋栄三越 7F 北エレベーター前、ソラリアプラザ 5F
+----
+****[[STGR × with mellow 橘かげまる＆科場諸朋>https://x.com/with_mellow_/status/2128066644291539217]](with mellowコラボ) 
+発売：2026/12/03～2026/12/08
+販売場所：[[with-mellow.store>https://with-mellow.store/collections/stgr-with-mellow-kagemaru-shinaba]]
 
 #endregion
 #size(8){&br()}
 #region(限定グッズ,close)閉じる
-****[[ストグラ音楽部『STGR MUSIC COLECTION』>https://x.com/teamfranktakeo/status/1821092027712598214]] &small(){（『Chill at home』収録）}
+****[[ストグラ音楽部『STGR MUSIC COLLECTION』>https://x.com/teamfranktakeo/status/1821092027712598214]] &small(){（『Chill at home』収録）}
 開催：2024/08/12
-会場：[[東京ビッグサイト>https://www.bigsight.jp/]]（C104コミケ）
+頒布会場：東京ビッグサイト（C104コミケ）
 グッズ：[[通販>https://x.com/teamfranktakeo/status/1821092027712598214]]
 ----
 ****[[ストグラ広報室会員限定グッズ>https://audee-membership.jp/stgr/]] &small(){（2025/05パーソナリティー）}
 &color(#89c3eb){●}[[スペシャルプラン特典ストグラキャラクタートレカ>https://audee-membership.jp/stgr/articles/news/arY5VyzizfUJtrhmm5XJCazw]]
 受付：2025/04/23～2025/05/31
-会場：[[Podcasts Membership>https://audee-membership.jp/stgr/articles/news/arRoyhvRa5Fzc7MJU7FtssC8]]
+応募先：Podcasts Membership
 
 &color(#89c3eb){●}[[おつかれサマーギフトキャンペーン>https://x.com/STGR_TFM/status/1959903586244268130]]
 受付：2025/08/01～2025/08/31
-会場：[[Podcasts Membership>https://audee-membership.jp/stgr/articles/news/arRoyhvRa5Fzc7MJU7FtssC8]]
+応募先：Podcasts Membership
 
 &color(#89c3eb){●}[[ストグラフェス　会場限定プレゼント>https://x.com/STGR_TFM/status/1961587170088472808]]
 受付：2025/08/30～2025/08/31
-会場：[[幕張メッセ>https://www.m-messe.co.jp/]]
+頒布会場：幕張メッセ
 
 &color(#89c3eb){●}[[春のぽかぽかデジタルカードプレゼントキャンペーン>https://x.com/STGR_TFM/status/2037439484929982615]]
 受付：2026/03/31～2026/04/02頃
-会場：[[Podcasts Membership>https://audee-membership.jp/stgr/articles/news/arRoyhvRa5Fzc7MJU7FtssC8]]
+応募先：Podcasts Membership
 
 &color(#89c3eb){●}[[STGR FILM LIVE Bond4ward　会場限定プレゼント>https://x.com/STGR_RolePlay/status/2078066625581072505]]
 受付：2026/08/15
-会場：[[J:COMホール八王子>https://jcom.hall-info.jp/]]
+頒布会場：J:COMホール八王子
 
 #endregion
 #size(8){&br()}
 #region(常設グッズ,close)閉じる
 ****[[ストグラ公式グッズ>https://store-rofl.com/?mode=cate&cbid=2880463&csid=0&sort=n]]
 発売：2023/08/28～※随時追加
-会場：[[ROFL>https://store-rofl.com/?mode=cate&cbid=2880463&csid=0&sort=n]]
+販売場所：[[ROFL>https://store-rofl.com/?mode=cate&cbid=2880463&csid=0&sort=n]]
 ----
 ****[[ストグラ公式LINEスタンプ VOL.1>https://x.com/STGR_RolePlay/status/1849853643849334855]]
 発売：2024/10/26～
-会場：[[LINE STORE>https://store.line.me/stickershop/product/28618103/ja]]
+頒布先：[[LINE STORE>https://store.line.me/stickershop/product/28618103/ja]]
 
 #endregion
