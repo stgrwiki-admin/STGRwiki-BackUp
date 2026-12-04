@@ -380,6 +380,7 @@
 独自に武器の取り扱いを行う別の武器商人組織のアジトを襲撃し、武器を強奪する。
 &openclose2(show=　▸ミッション計画の経緯){&br()2026/03/04 ：[[Back　Alley]]から[[ティエリ>ヤブ下　安理]]にメッセージで連絡が入った。}
 クラフトにあたり、街にない素材が必要な武器を現品調達できる。
+通称「恐竜仕事」。
 ***&underdot(#E0697B,3px){&icon_fa(fa-solid fa-circle-info)&nbsp(2)ミッション概要　}
 &image(listmarker.png,inline)武器屋アジト（9022拠点）のデスクの資料を読む（ギャング武器強奪計画を開始する）ことで受注可能。
 &image(listmarker.png,inline)Stab City（3034番地）にある箱を３箱開け、傭兵を倒し武器を強奪する。
@@ -574,14 +575,14 @@
 #size(90%){#table_style(head=center:#000033:#E0697B){種別=11px,価格=right,一口上限=right,備考=11px}
 #table_filter(){発売日=hide,商品画像=show,種別=hide,入手方法=hide,商品説明=show,価格=show,一口上限=hide,備考=show}
 |~発売日|~商品画像|~商品名|~種別|~入手方法|~商品説明|~価格|~&small(){一口上限}|~備考|h
-|'25/12/27|MIDDLE:&blankimg(img_pistol.png,x=70,y=70)|PISTOL&br()&font(9,gray){ピストル}|ハンドガン|クラフト|-&br()&small(){重量：1.13kg　　弾種：9mm　　装填数：12発&br()Att：-}|¥900,000|-|γ世界線初の犯罪用武器。|
+|'25/12/27|MIDDLE:&blankimg(img_pistol.png,x=70,y=70)|PISTOL&br()&font(9,gray){ピストル}|ハンドガン|クラフト|-&br()&small(){重量：1.13kg　　弾種：9mm　　装填数：12発&br()Att：-}|¥600,000|-|γ世界線初の犯罪用武器。|
 |'25/12/27|MIDDLE:&blankimg(img_9mm.png,x=70,y=70)|9MM|弾丸|クラフト|9mm|¥3,000/発|-|&openclose2(show=-価格について){&nbsp(br,2)在庫や素材費により価格変更有。&br()¥10,000→¥5,000→¥3,000}|
-|'26/03/06|MIDDLE:&blankimg(img_ceramic_pistol.png,x=70,y=70)|CERAMIC PISTOL&br()&font(9,gray){セラミック ピストル}|ハンドガン|強奪|-&br()&small(){重量：0.8kg　　弾種：9mm　　装填数：12発&br()Att：-}|¥700,000|-|近距離特化型ピストル。&br()&openclose2(show=-検証結果){&nbsp(br,2)Pistolと比較し耐久↓、精度↓、威力↑&br()コンビニのレジ破壊可。}|
+|'26/03/06|MIDDLE:&blankimg(img_ceramic_pistol.png,x=70,y=70)|CERAMIC PISTOL&br()&font(9,gray){セラミック ピストル}|ハンドガン|強奪|-&br()&small(){重量：0.8kg　　弾種：9mm　　装填数：12発&br()Att：-}|¥300,000|-|近距離特化型ピストル。&br()&openclose2(show=-検証結果){&nbsp(br,2)Pistolと比較し耐久↓、精度↓、威力↑&br()コンビニのレジ破壊可。}|
 |'26/03/06&br()&font(9,#bbb){26/05/14~&br()05/28販売中止}|MIDDLE:&blankimg(img_combat_pistol.png,x=70,y=70)|COMBAT PISTOL&br()&font(9,gray){コンバット ピストル}|ハンドガン|強奪|-&br()&small(){重量：0.785kg　　弾種：9mm　　装填数：12発&br()Att：-}&br()&font(12,red)|¥900,000|-|&del(){Pistolの上位互換}。&br()&openclose2(show=-検証結果){&nbsp(br,2)Pistolと比較し耐久↓、精度、威力は大きくは変わらない。&br()コンビニのレジ破壊は&s(){不可}→可(26/07/15~)。}&br()&openclose2(show=-販売中止、性能について){&nbsp(br,2)05/14の検証(不二子&つん)にて、距離減衰&遠距離でのダメージが&br()Pistolと変わらないこと、（長押し時の）集弾率↓(少し)を確認。&br()05/17の検証(ティエリ&つん)にて、HS距離がPistolと変わらないことを確認。&br()改造の必要があるとして、一時的に販売を停止していたが、&br()その後の在庫状況を鑑みて性能は据え置き、￥1,000,000→￥900,000で販売再開。}|
 |'26/03/06|MIDDLE:&blankimg(img_wm_29_pisitol.png,x=70,y=70)|WM 29 PISTOL&br()&font(9,gray){ダブリューエム　&br()トゥエンティナイン　ピストル}|ハンドガン|強奪|-&br()&small(){重量：0.969kg　　弾種：9mm　　装填数：12発&br()Att：-}|¥1,200,000|-|Pistolの上位互換。&br()&openclose2(show=-検証結果){&nbsp(br,2)Pistolと比較し耐久↓、精度は大きく変わらないが、威力がかなり↑&br()コンビニのレジ破壊は&s(){不可}→可(26/07/18~)。}|
 //||||||||
 //26/03/26「セラミックはコンビニレジ破壊可、コンバット・WMは破壊不可」とティエリさんつんさんの会話で明言されていましたので情報更新いたしました。
-//26/12/04 パーツクラフト開始に伴い、ハンドガンについて「武器強奪にて入手」の文言を削除しました。
+//26/12/04 パーツクラフト開始に伴い、ハンドガンについて「武器強奪にて入手」の文言を削除しました。＆01:00価格改定によりCeramic,ノーマルの金額を変更しました。変更前：Ceramic70万、ノーマル90万
 #table_sorter{even=#F7F7F7,odd=#FFF}
 }
 #endregion(商品)
