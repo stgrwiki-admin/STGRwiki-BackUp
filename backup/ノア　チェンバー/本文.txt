@@ -3,7 +3,7 @@
 *&font(23px){&font(28px,#FFD4FF){プ}ロフィール &icon_fa(fa-brands fa-heart-deploy)}
 
 //3:4画像
-#slide_img(auto=5,position=center,width=390,height=520){ノアS2-01.jpeg,ノア_ネイル.webp}
+#slide_img(auto=5,position=center,width=390,height=520){ノアS2-01.jpeg,ノア_ネイル.webp,ノアS2-02.jpg}
 
 
 //——————————————————-
@@ -116,22 +116,22 @@
 //
 #region(開く)閉じる
 #table_style(head=center:#F9C1CF:#FFF)
-|~&blankimg(S2_普段着01.jpeg,x=135,y=240)|~&size(36){&br()&space(3)&color(white){&icon_fa(fa fa-person-circle-question)}&space(3)}|
+|~&blankimg(S2_普段着01.jpeg,x=135,y=240)|~&blankimg(S2_普段着02.jpg,x=135,y=240)|
 |~転送後の服|~私服|
 #endregion(普段着ここまで)
 
 ****&font(25px,#F9C1CF){&icon_fa(fa-solid fa-heart-pulse)} 犯罪用
 #region(開く)閉じる
 #table_style(head=center:#F9C1CF:#FFF)
-|~&blankimg(S2_DEP01.jpeg,x=135,y=240)|~&size(36){&br()&space(3)&color(white){&icon_fa(fa fa-person-circle-question)}&space(3)}|~&size(36){&br()&space(3)&color(white){&icon_fa(fa fa-person-circle-question)}&space(3)}|~&blankimg(S2_犯罪01.jpeg,x=135,y=240)|~&blankimg(S2_犯罪02.jpeg,x=135,y=240) |
-|~カルテル正装|~カルテルｼﾞｬｰｼﾞ|~カルテル戦闘服|~鹿マスク|~ガスマスク|
+|~&blankimg(S2_DEP01.jpeg,x=135,y=240)|~&size(36){&br()&space(3)&color(white){&icon_fa(fa fa-person-circle-question)}&space(3)}|~&blankimg(DEP戦闘服.jpg,x=135,y=240)|~&blankimg(DEP薬売変装.jpg,x=135,y=240)|~&blankimg(S2_犯罪01.jpeg,x=135,y=240)|~&blankimg(S2_犯罪02.jpeg,x=135,y=240) |
+|~カルテル正装|~カルテルｼﾞｬｰｼﾞ|~カルテル戦闘服|~カルテル変装|~鹿マスク|~ガスマスク|
 #endregion(犯罪用ここまで)
 
 ****&font(25px,#F9C1CF){&icon_fa(fa-regular fa-heart)} 闇医者変装用
 #region(開く)閉じる
 #table_style(head=center:#F9C1CF:#FFF)
-|~&blankimg(IMG_9516.jpeg,x=135,y=240) |~&blankimg(S2_Doctor01.jpeg,x=135,y=240)|~&blankimg(S2_Doctor02.jpeg,x=135,y=240)|~&size(36){&br()&space(3)&color(white){&icon_fa(fa fa-person-circle-question)}&space(3)}|
-|~heartless(hair 01)|~heartless(hair 02) |~heartless|~heartless|
+|~&blankimg(IMG_9516.jpeg,x=135,y=240) |~&blankimg(S2_Doctor01.jpeg,x=135,y=240)|~&blankimg(S2_Doctor02.jpeg,x=135,y=240)|
+|~heartless(hair 01)|~heartless(hair 02) |~heartless|
 #endregion(？？？ここまで)
 
 #co{❤テンプレ❤

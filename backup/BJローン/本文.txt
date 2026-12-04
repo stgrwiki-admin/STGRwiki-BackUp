@@ -421,13 +421,13 @@
 
 //---<職場体験>----------------------------------------------------------------//
 ***&font(20px){&icon_fa(fas fa-user-check)}&space()&underdot(#B22222,3px){&font(20px){職場体験}}
-#region(開く,open)
+#region(開く,close)
 #size(90%){{{
 #table_style(hover=#eaf4fc,head=#000033:#fcc800:center)
-#table_filter(){名前=show,体験開始日=hide,体験終了日=hide,備考=show,配信・動画投稿場所=hide}
+#table_filter(){名前=show,体験開始日=hide,体験終了日=show,備考=show,配信・動画投稿場所=hide}
 |CENTER:~名前|CENTER:~体験開始日|CENTER:~体験終了日|CENTER:~備考|CENTER:~&small(){配信・動画投稿場所}|h
 |[[アビビービ・ビービ・コ]]|2026/11/18|2026/11/29|日本の某闇金漫画で金融に憧れがあり、刺激を求めて志望。将来的にはボイトレ/歌手活動も考えており、&br()幅広く住民と交流できる仕事を探している所にBJローンを知った。&br()若葉マークが取れて日が浅いながら初日課題で人望を魅せる。自称メスブタ。|&font(#DA1725){&icon_fa(fa fa-youtube-play)}[[&font(#DA1725){YouTube}>>https://youtube.com/@A_S_Syndrome]]&br()&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[&font(#6441A4){Twitch}>>https://twitch.tv/abyss_song_syndrome]]|
-|[[不働　めい]]|2026/11/18||転送後の住民で最もBJLを利用している一人。不働が債務を滞納する度にBJが病院へ取り立てたことで&br()救急隊をクビになった為、職を求めてBJLに志望。&br()体験初日の課題でエンタメ企画で相手も自分も楽しく金を集める企画力を魅せる。|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[&font(#DA1725){YouTube}>>https://www.youtube.com/@Kanonmei]]&br()&font(#6441A4){&icon_fa(fa fa-twitch)} [[&font(#6441A4){Twitch}>>https://www.twitch.tv/kanon_mei1221]]|
+|[[不働　めい]]|2026/11/18|2026/12/02|転送後の住民で最もBJLを利用している一人。不働が債務を滞納する度にBJが病院へ取り立てたことで&br()救急隊をクビになった為、職を求めてBJLに志望。&br()体験初日の課題でエンタメ企画で相手も自分も楽しく金を集める企画力を魅せる。|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[&font(#DA1725){YouTube}>>https://www.youtube.com/@Kanonmei]]&br()&font(#6441A4){&icon_fa(fa fa-twitch)} [[&font(#6441A4){Twitch}>>https://www.twitch.tv/kanon_mei1221]]|
 |[[大　川]]|2026/11/18|2026/11/29|不働がBJLの体験を始めたことを知り、不働ができるなら自分も体験したいと志望。&br()女性比率がが高くなりつつあった中での男性枠として体験開始。不働とは救急隊体験も同期だった。&br()LosVegasとの企画のチケット販売で白黒問わない人望と営業力を魅せる。|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[&font(#DA1725){YouTube}>>https://www.youtube.com/@bact-okw]]&br()&font(#6441A4){&icon_fa(fa fa-twitch)} [[&font(#6441A4){Twitch}>>https://www.twitch.tv/bacter1a_]]|
 //|||||
 #table_autoincrement(){label=No.}
@@ -439,7 +439,7 @@
 
 //---<広告塔、モデル>----------------------------------------------------------------//
 ***&font(20px){&icon_fa(fas fa-user-check)}&space()&underdot(#B22222,3px){&font(20px){広告塔、モデル}}
-#region(開く,open)
+#region(開く,close)
 #size(90%){{{
 #table_style(hover=#eaf4fc,head=#000033:#fcc800:center)
 #table_filter(){広告塔起用日=show,備考=show,配信・動画投稿場所=hide}

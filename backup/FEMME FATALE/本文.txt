@@ -82,8 +82,161 @@
 -無馬さんにアタッシュケースとつま先でも1発の銃を見せてもらった不二子だが、つん、ティエリに共有しても信じてもらえなかった。
 #endregion
 //
+
 //---<活動情報>----------------------------------------------------------------//
 *&icon_fa(fa fa-users-rays)&font(#E0697B){ 活}動情報
+//---<仕事概要>----------------------------------------------------------------//
+//「仕事概要」の欄はS1では雇用情報に記載されていましたが、主な活動内容が最初にきてもよいかなと思いましたのでこちらに移動させてみました。問題あれば移動してください。20261204keik
+**&font(#000000){&icon_fa(fa fa-suitcase)} 仕事概要
+#div(width=330px,bgcolor=#000033){&font(b,#E0697B,120%){　Season１}}
+#region(開く,close)
+&image(listmarker.png,inline)販売員以外は、砂漠ガンハウス内の専用設備で作業。
+&image(listmarker.png,inline)技能レベルが上がれば制作効率が上がる。
+***&underdot(#E0697B,3px){1. 分解員　}
+新入社員は、分解員から始め武器の知識を得る。
+#openclose(show=＞詳細){
+&image(listmarker.png,inline)既存武器を分解し流用パーツを抽出。
+&image(listmarker.png,inline)武器は[[ARCANA]]から卸される or 各人員による持ち込み。
+&image(listmarker.png,inline)従業員区分は「Recruit」
+&image(listmarker.png,inline)熟練度としての大まかな目安は0～1万
+//#openclose(show=▪ 分解手順){}
+}
+***&underdot(#E0697B,3px){2. 製造員　}
+武器知識を得たら武器パーツを製造し構造を理解する。
+#openclose(show=＞詳細){
+&image(listmarker.png,inline)街に流通している素材を使ったパーツ制作。
+&image(listmarker.png,inline)素材は[[ARCANA]]により支給。
+&image(listmarker.png,inline)従業員区分は「Employee」
+&image(listmarker.png,inline)熟練度としての大まかな目安は1～3万
+}
+***&underdot(#E0697B,3px){3. 専門製造員　}
+構造理解が進んだら、部品を製造し技術を身に付ける。
+#openclose(show=＞詳細){
+&image(listmarker.png,inline)街に流通している素材を使ったアタッチメント制作。
+&image(listmarker.png,inline)従業員区分は「Experienced」
+&image(listmarker.png,inline)熟練度としての大まかな目安は3～5万
+//#openclose(show=▪ 製造可能品一覧){}
+}
+***&underdot(#E0697B,3px){4. 組立員　}
+技術が身についたら専門知識を取得、本体の組立員へ。
+#openclose(show=＞詳細){
+&image(listmarker.png,inline)各パーツの組立製造による輸入武器の制作。
+&image(listmarker.png,inline)輸入武器は、各種レシピを使用し覚えた上で制作。
+&image(listmarker.png,inline)従業員区分は「Chief」
+}
+#openclose(show=＞レシピについて){
+&image(listmarker.png,inline)無馬により書き起こされる。
+&image(listmarker.png,inline)複製はBoss権限を与えられたもののみ。
+&image(listmarker.png,inline)レシピを覚えられる熟練度目安は5万と7万で段階的に存在。
+//#openclose(show=▪ レシピ一覧){}
+}
+***&underdot(#E0697B,3px){5. 販売員　}
+信頼を得られたら店を背負う販売員へ。
+#openclose(show=＞詳細){
+&image(listmarker.png,inline)各ギャングと渡り合える信頼のある人間のみ。
+&image(listmarker.png,inline)従業員が増え次第、各ギャングごとに担当分けをする予定。
+}
+#size(20%){　}
+#openclose(show=＞受注手順){
+①取り扱い商品の紹介。(メニュー掲示or口頭)
+&s(){②#Arcanaダークチャットへ案内告知。}(終了)
+③受注日に注文を受け「武器受注書」を作成しお渡し。
+④受取日で武器受注書を受け取り照会。BMと交換で納品。
+⑤受注書は帳簿記載確認後ごみ箱へ破棄。
+}
+#size(20%){　}
+#openclose(show=＞オーダーシートについて){
+&image(listmarker.png,inline)注文時に制作する武器商専用の受注書。
+&image(listmarker.png,inline)現在見易くなるように業者へ修正依頼中。
+#size(50%){　}
+&font(b,u){記載内容}
+①組織名　対応者
+②受注日
+③商品名*個数
+④支払い方法&nbsp(br,4)BM：ブラックマネー&nbsp(br,4)DP：デポジット
+⑤サービスオプション&nbsp(br,4)fast：特急券使用
+}
+#endregion(S1)
+
+#div(width=330px,bgcolor=#000033){&font(b,#E0697B,120%){　Season２}}
+***&underdot(#E0697B,3px){1. 素材入手　}
+&image(listmarker.png,inline)主に鉱山・溶鉱炉でファームを行う。
+&image(listmarker.png,inline)素材屋、個人素材販売者、[[素材仲介人>小峯　玲]]と連絡をとり、取引を行う。
+&image(listmarker.png,inline)街では手に入らない素材は、救援物資を要請し大型機から投下されたものを受け取る。
+***&underdot(#E0697B,3px){2. 製造（クラフト）　}
+&image(listmarker.png,inline)専用クラフトテーブルでクラフト作業を行う。
+&image(listmarker.png,inline)就業ランクが上がれば製作可能武器が増え、製作効率も上がる。
+***&underdot(#E0697B,3px){3. 武器強奪入手　}
+&image(listmarker.png,inline)武器強奪ミッションを受注し、別の武器商人組織のアジトを襲撃して武器を強奪入手する。
+***&underdot(#E0697B,3px){4. 販売　}
+&image(listmarker.png,inline)前世界線から取引のあるギャング関係者への販売。&openclose2(show=※例外あり){→[[ARCANA]]メンバー、新規住民であっても武器屋が取引先に値するとみなした人物}
+&image(listmarker.png,inline)各々が武器商人だと明かしている黒市民から逐一連絡や接触を受けて、手渡し販売を行う。
+#co{
+//↓↓S2でパーツや組み立てなどの過程が必要になった際、役割明確になった際に必要かと思い念のため非表示で置いております↓↓
+***&underdot(#E0697B,3px){1. 分解員　}
+新入社員は、分解員から始め武器の知識を得る。
+#openclose(show=＞詳細){
+&image(listmarker.png,inline)既存武器を分解し流用パーツを抽出。
+&image(listmarker.png,inline)武器は[[ARCANA]]から卸さる or 各人員による持ち込み。
+&image(listmarker.png,inline)従業員区分は「Recruit&image(listmarker.png,inline)熟練度としての大まかな目安は0～1万
+//#openclose(show=▪ 分解手順){}
+}
+***&underdot(#E0697B,3px){2. 製造員　}
+武器知識を得たら武器パーツを製造し構造を理解する。
+#openclose(show=＞詳細){
+&image(listmarker.png,inline)街に流通している素材を使ったパーツ制作。
+&image(listmarker.png,inline)素材は[[ARCANA]]により支給。
+&image(listmarker.png,inline)従業員区分は「Employee」
+&image(listmarker.png,inline)熟練度としての大まかな目安は1～3万
+}
+***&underdot(#E0697B,3px){3. 専門製造員　}
+構造理解が進んだら、部品を製造し技術を身に付ける。
+#openclose(show=＞詳細){
+&image(listmarker.png,inline)街に流通している素材を使ったアタッチメント制作。
+&image(listmarker.png,inline)従業員区分は「Experienced」
+&image(listmarker.png,inline)熟練度としての大まかな目安は3～5万
+//#openclose(show=▪ 製造可能品一覧){}
+}
+***&underdot(#E0697B,3px){4. 組立員　}
+技術が身についたら専門知識を取得、本体の組立員へ。
+#openclose(show=＞詳細){
+&image(listmarker.png,inline)各パーツの組立製造による輸入武器の制作。
+&image(listmarker.png,inline)輸入武器は、各種レシピを使用し覚えた上で制作。
+&image(listmarker.png,inline)従業員区分は「Chief」
+}
+#openclose(show=＞レシピについて){
+&image(listmarker.png,inline)無馬により書き起こされる。
+&image(listmarker.png,inline)複製はBoss権限を与えられたもののみ。
+&image(listmarker.png,inline)レシピを覚えられる熟練度目安は5万と7万で段階的に存在。
+//#openclose(show=▪ レシピ一覧){}
+}
+***&underdot(#E0697B,3px){5. 販売員　}
+信頼を得られたら店を背負う販売員へ。
+#openclose(show=＞詳細){
+&image(listmarker.png,inline)各ギャングと渡り合える信頼のある人間のみ。
+&image(listmarker.png,inline)従業員が増え次第、各ギャングごとに担当分けをする予定。
+}
+#size(20%){　}
+#openclose(show=＞受注手順){
+①取り扱い商品の紹介。(メニュー掲示or口頭)
+&s(){②#Arcanaダークチャットへ案内告知。}(終了)
+③受注日に注文を受け「武器受注書」を作成しお渡し。
+④受取日で武器受注書を受け取り照会。BMと交換で納品。
+⑤受注書は帳簿記載確認後ごみ箱へ破棄。
+}
+#size(20%){　}
+#openclose(show=＞オーダーシートについて){
+&image(listmarker.png,inline)注文時に制作する武器商専用の受注書。
+&image(listmarker.png,inline)現在見易くなるように業者へ修正依頼中。
+#size(50%){　}
+&font(b,u){記載内容}
+①組織名　対応者
+②受注日
+③商品名*個数
+④支払い方法&nbsp(br,4)BM：ブラックマネー&nbsp(br,4)DP：デポジット
+⑤サービスオプション&nbsp(br,4)fast：特急券使用
+}
+}
 //---<武器製造>----------------------------------------------------------------//
 **&font(#000000){&icon_fa(fa-solid fa-gears)} 武器製造　
 #div(width=330px,bgcolor=#000033){&font(b,#E0697B,120%){　Season１}}
@@ -197,21 +350,25 @@
 
 #div(width=330px,bgcolor=#000033){&font(b,#E0697B,120%){　Season２}}
 主に&openclose2(show=？？？){[[無馬かな>>無馬　かな]]}から輸入・開発された武器の製造。
-&image(listmarker.png,inline)パーツを介すことなく、素材から製造ができる。
+&image(listmarker.png,inline)素材から製造、または仕入れたパーツを使用して製造する。
 //&image(listmarker.png,inline)新武器等は時期を見ながらレシピを伝達される。
 ***&underdot(#E0697B,3px){  武器製造　}
-素材を用いた本品の製造。
+素材、パーツを用いた本品の製造。
 #openclose(show=＞詳細){
 &image(listmarker.png,inline)専用設備のみで制作可能。
-&image(listmarker.png,inline)従業員区分によりクラフト数量が異なる。&font(9,#bbb){※現在BOSS権限保持者のみが5倍数量クラフト可。}
+&image(listmarker.png,inline)従業員区分によりクラフト数量が異なる。&font(9,#bbb){※現在BOSS権限保持者のみが一部レシピを5倍数量クラフト可。}
 }
 #size(40%){　}
 #region(専用クラフトテーブル（アジト）)&b(){専用クラフトテーブル（アジト）}
 #size(90%){#table_style(head=center:11px:#000033:#E0697B){名称=b:#F7F7F7,数量=#F4FFF4,材料=#F4FFF4,労力=#F4FFF4:center,備考=11px}
 |~名称|~数量|~材料|~労力|~備考|h
 |9mm弾|30&br()&font(9,#bbb){BOSS権限のみ}&font(9,#666666){150}|Copper×20&br()Iron×10|10||
+|9mm弾|300|ピストル弾の備蓄箱×1|5||
 ||||||
 |Pistol|1&br()&font(9,#bbb){BOSS権限のみ}&font(9,#666666){5}|Iron×30&br()Plastic×5&br()Rubber×5&br()ステンレス×30&br()ネジ×10&br()バネ×5|20||
+|Ceramic Pistol|1|Iron×4&br()Plastic×2&br()Rubber×2&br()ステンレス×4&br()ネジ×3&br()バネ×2&br()ハンドガンの汎用パーツ×1|5||
+|Combat Pistol|1|Iron×4&br()Plastic×2&br()Rubber×2&br()ステンレス×4&br()ネジ×3&br()バネ×2&br()ハンドガンの汎用パーツ×1|5||
+|WM 29 Pistol|1|Iron×4&br()Plastic×2&br()Rubber×2&br()ステンレス×4&br()ネジ×3&br()バネ×2&br()ハンドガンの汎用パーツ×10|5||
 ||||||
 }
 //261001クラフト台変更。変更前：（9023、2052、アジト）
@@ -222,7 +379,7 @@
 #div(width=330px,bgcolor=#000033){&font(b,#E0697B,120%){　Season２}}
 独自に武器の取り扱いを行う別の武器商人組織のアジトを襲撃し、武器を強奪する。
 &openclose2(show=　▸ミッション計画の経緯){&br()2026/03/04 ：[[Back　Alley]]から[[ティエリ>ヤブ下　安理]]にメッセージで連絡が入った。}
-武器屋でクラフトできない武器を調達できる。
+クラフトにあたり、街にない素材が必要な武器を現品調達できる。
 ***&underdot(#E0697B,3px){&icon_fa(fa-solid fa-circle-info)&nbsp(2)ミッション概要　}
 &image(listmarker.png,inline)武器屋アジト（9022拠点）のデスクの資料を読む（ギャング武器強奪計画を開始する）ことで受注可能。
 &image(listmarker.png,inline)Stab City（3034番地）にある箱を３箱開け、傭兵を倒し武器を強奪する。
@@ -239,6 +396,22 @@
 //～26/08/02報酬・補填：傭兵には1人当たりBM100万報酬支給(治療費込み)、弾50発補填。
 //26/08/03～1週間前ほどからドロップ&心なき増加のため報酬アップ。店長の判断でダウンした協力者には別途治療費負担になることもある。
 &image(listmarker.png,inline)'26/03/13にダークチャット「恐竜仕事」を作成。傭兵募集用のチャットとして稼働。
+
+//---<救援物資投下申請>----------------------------------------------------------------//
+**&font(#000000){&icon_fa(fa-solid fa-parachute-box)} 救援物資投下申請　
+#div(width=330px,bgcolor=#000033){&font(b,#E0697B,120%){　Season２}}
+救援物資を要請し、大型機から投下された物資を受け取ることで、街にない素材を入手する。
+&openclose2(show=　▸物資要請開始の経緯){&br()2026/12/03 ：取引先(おそらく[[無馬>>無馬　かな]]あるいは無馬から言付を受けた者)からの「武器屋のみなさんへ」という手紙で、物資申請方法と新素材を使用した新レシピの追加が伝達された。}
+***&underdot(#E0697B,3px){&icon_fa(fa-solid fa-circle-info)&nbsp(2)概要　}
+&image(listmarker.png,inline)武器屋アジト（9022拠点）のデスク上の端末から「救援物資投下申請」の手配が可能。
+&image(listmarker.png,inline)街にない素材「ハンドガンの汎用パーツ」を手に入れることができる。
+&image(listmarker.png,inline)受注後、大型機が砂漠地帯頭上を飛行、赤い煙の上がった物資箱が投下される。
+&image(listmarker.png,inline)投下エリアは、砂漠に地帯を含むマップ中央付近と指示される。
+//&image(listmarker.png,inline)申請CTは60分。受注後は誰でも箱を開けられる状態となる。
+//***&underdot(#E0697B,3px){&icon_fa(fa-solid fa-circle-info)&nbsp(2)協力者　}
+//&image(listmarker.png,inline)武器商人の露見を防ぐため武器商人は現地には出向かわず、&openclose2(show=外部者){&bold(){（恐竜仕事チャット参加者＝闇医者バッジ所有者(公開名簿)から選定）}}に現地での物資の受け取りを依頼。
+//&image(listmarker.png,inline)&u(){報酬}：協力者には1人当たりBM100万報酬支給。
+//&image(listmarker.png,inline)ダークチャット「恐竜仕事」にて協力者を募集。
 
 //---<武器販売>----------------------------------------------------------------//
 **&font(#000000){&icon_fa(fa-solid fa-sack-dollar)} 武器販売
@@ -403,11 +576,12 @@
 |~発売日|~商品画像|~商品名|~種別|~入手方法|~商品説明|~価格|~&small(){一口上限}|~備考|h
 |'25/12/27|MIDDLE:&blankimg(img_pistol.png,x=70,y=70)|PISTOL&br()&font(9,gray){ピストル}|ハンドガン|クラフト|-&br()&small(){重量：1.13kg　　弾種：9mm　　装填数：12発&br()Att：-}|¥900,000|-|γ世界線初の犯罪用武器。|
 |'25/12/27|MIDDLE:&blankimg(img_9mm.png,x=70,y=70)|9MM|弾丸|クラフト|9mm|¥3,000/発|-|&openclose2(show=-価格について){&nbsp(br,2)在庫や素材費により価格変更有。&br()¥10,000→¥5,000→¥3,000}|
-|'26/03/06|MIDDLE:&blankimg(img_ceramic_pistol.png,x=70,y=70)|CERAMIC PISTOL&br()&font(9,gray){セラミック ピストル}|ハンドガン|強奪|-&br()&small(){重量：0.8kg　　弾種：9mm　　装填数：12発&br()Att：-}|¥700,000|-|武器強奪にて入手。&br()近距離特化型ピストル。&br()&openclose2(show=-検証結果){&nbsp(br,2)Pistolと比較し耐久↓、精度↓、威力↑&br()コンビニのレジ破壊可。}|
-|'26/03/06&br()&font(9,#bbb){26/05/14~&br()05/28販売中止}|MIDDLE:&blankimg(img_combat_pistol.png,x=70,y=70)|COMBAT PISTOL&br()&font(9,gray){コンバット ピストル}|ハンドガン|強奪|-&br()&small(){重量：0.785kg　　弾種：9mm　　装填数：12発&br()Att：-}&br()&font(12,red)|¥900,000|-|武器強奪にて入手。&br()&del(){Pistolの上位互換}。&br()&openclose2(show=-検証結果){&nbsp(br,2)Pistolと比較し耐久↓、精度、威力は大きくは変わらない。&br()コンビニのレジ破壊は&s(){不可}→可(26/07/15~)。}&br()&openclose2(show=-販売中止、性能について){&nbsp(br,2)05/14の検証(不二子&つん)にて、距離減衰&遠距離でのダメージが&br()Pistolと変わらないこと、（長押し時の）集弾率↓(少し)を確認。&br()05/17の検証(ティエリ&つん)にて、HS距離がPistolと変わらないことを確認。&br()改造の必要があるとして、一時的に販売を停止していたが、&br()その後の在庫状況を鑑みて性能は据え置き、￥1,000,000→￥900,000で販売再開。}|
-|'26/03/06|MIDDLE:&blankimg(img_wm_29_pisitol.png,x=70,y=70)|WM 29 PISTOL&br()&font(9,gray){ダブリューエム　&br()トゥエンティナイン　ピストル}|ハンドガン|強奪|-&br()&small(){重量：0.969kg　　弾種：9mm　　装填数：12発&br()Att：-}|¥1,200,000|-|武器強奪にて入手。&br()Pistolの上位互換。&br()&openclose2(show=-検証結果){&nbsp(br,2)Pistolと比較し耐久↓、精度は大きく変わらないが、威力がかなり↑&br()コンビニのレジ破壊は&s(){不可}→可(26/07/18~)。}|
+|'26/03/06|MIDDLE:&blankimg(img_ceramic_pistol.png,x=70,y=70)|CERAMIC PISTOL&br()&font(9,gray){セラミック ピストル}|ハンドガン|強奪|-&br()&small(){重量：0.8kg　　弾種：9mm　　装填数：12発&br()Att：-}|¥700,000|-|近距離特化型ピストル。&br()&openclose2(show=-検証結果){&nbsp(br,2)Pistolと比較し耐久↓、精度↓、威力↑&br()コンビニのレジ破壊可。}|
+|'26/03/06&br()&font(9,#bbb){26/05/14~&br()05/28販売中止}|MIDDLE:&blankimg(img_combat_pistol.png,x=70,y=70)|COMBAT PISTOL&br()&font(9,gray){コンバット ピストル}|ハンドガン|強奪|-&br()&small(){重量：0.785kg　　弾種：9mm　　装填数：12発&br()Att：-}&br()&font(12,red)|¥900,000|-|&del(){Pistolの上位互換}。&br()&openclose2(show=-検証結果){&nbsp(br,2)Pistolと比較し耐久↓、精度、威力は大きくは変わらない。&br()コンビニのレジ破壊は&s(){不可}→可(26/07/15~)。}&br()&openclose2(show=-販売中止、性能について){&nbsp(br,2)05/14の検証(不二子&つん)にて、距離減衰&遠距離でのダメージが&br()Pistolと変わらないこと、（長押し時の）集弾率↓(少し)を確認。&br()05/17の検証(ティエリ&つん)にて、HS距離がPistolと変わらないことを確認。&br()改造の必要があるとして、一時的に販売を停止していたが、&br()その後の在庫状況を鑑みて性能は据え置き、￥1,000,000→￥900,000で販売再開。}|
+|'26/03/06|MIDDLE:&blankimg(img_wm_29_pisitol.png,x=70,y=70)|WM 29 PISTOL&br()&font(9,gray){ダブリューエム　&br()トゥエンティナイン　ピストル}|ハンドガン|強奪|-&br()&small(){重量：0.969kg　　弾種：9mm　　装填数：12発&br()Att：-}|¥1,200,000|-|Pistolの上位互換。&br()&openclose2(show=-検証結果){&nbsp(br,2)Pistolと比較し耐久↓、精度は大きく変わらないが、威力がかなり↑&br()コンビニのレジ破壊は&s(){不可}→可(26/07/18~)。}|
 //||||||||
 //26/03/26「セラミックはコンビニレジ破壊可、コンバット・WMは破壊不可」とティエリさんつんさんの会話で明言されていましたので情報更新いたしました。
+//26/12/04 パーツクラフト開始に伴い、ハンドガンについて「武器強奪にて入手」の文言を削除しました。
 #table_sorter{even=#F7F7F7,odd=#FFF}
 }
 #endregion(商品)
@@ -522,155 +696,7 @@
 &image(listmarker.png,inline)素材集め、売上などの活動による歩合制。
 &image(listmarker.png,inline)[[代表>>ヤブ下　安理]]からおよそ週給500万、手渡しで支払われる。
 //
-**&font(#000000){&icon_fa(fa fa-suitcase)} 仕事概要
-#div(width=330px,bgcolor=#000033){&font(b,#E0697B,120%){　Season１}}
-#region(開く,close)
-&image(listmarker.png,inline)販売員以外は、砂漠ガンハウス内の専用設備で作業。
-&image(listmarker.png,inline)技能レベルが上がれば制作効率が上がる。
-***&underdot(#E0697B,3px){1. 分解員　}
-新入社員は、分解員から始め武器の知識を得る。
-#openclose(show=＞詳細){
-&image(listmarker.png,inline)既存武器を分解し流用パーツを抽出。
-&image(listmarker.png,inline)武器は[[ARCANA]]から卸される or 各人員による持ち込み。
-&image(listmarker.png,inline)従業員区分は「Recruit」
-&image(listmarker.png,inline)熟練度としての大まかな目安は0～1万
-//#openclose(show=▪ 分解手順){}
-}
-***&underdot(#E0697B,3px){2. 製造員　}
-武器知識を得たら武器パーツを製造し構造を理解する。
-#openclose(show=＞詳細){
-&image(listmarker.png,inline)街に流通している素材を使ったパーツ制作。
-&image(listmarker.png,inline)素材は[[ARCANA]]により支給。
-&image(listmarker.png,inline)従業員区分は「Employee」
-&image(listmarker.png,inline)熟練度としての大まかな目安は1～3万
-}
-***&underdot(#E0697B,3px){3. 専門製造員　}
-構造理解が進んだら、部品を製造し技術を身に付ける。
-#openclose(show=＞詳細){
-&image(listmarker.png,inline)街に流通している素材を使ったアタッチメント制作。
-&image(listmarker.png,inline)従業員区分は「Experienced」
-&image(listmarker.png,inline)熟練度としての大まかな目安は3～5万
-//#openclose(show=▪ 製造可能品一覧){}
-}
-***&underdot(#E0697B,3px){4. 組立員　}
-技術が身についたら専門知識を取得、本体の組立員へ。
-#openclose(show=＞詳細){
-&image(listmarker.png,inline)各パーツの組立製造による輸入武器の制作。
-&image(listmarker.png,inline)輸入武器は、各種レシピを使用し覚えた上で制作。
-&image(listmarker.png,inline)従業員区分は「Chief」
-}
-#openclose(show=＞レシピについて){
-&image(listmarker.png,inline)無馬により書き起こされる。
-&image(listmarker.png,inline)複製はBoss権限を与えられたもののみ。
-&image(listmarker.png,inline)レシピを覚えられる熟練度目安は5万と7万で段階的に存在。
-//#openclose(show=▪ レシピ一覧){}
-}
-***&underdot(#E0697B,3px){5. 販売員　}
-信頼を得られたら店を背負う販売員へ。
-#openclose(show=＞詳細){
-&image(listmarker.png,inline)各ギャングと渡り合える信頼のある人間のみ。
-&image(listmarker.png,inline)従業員が増え次第、各ギャングごとに担当分けをする予定。
-}
-#size(20%){　}
-#openclose(show=＞受注手順){
-①取り扱い商品の紹介。(メニュー掲示or口頭)
-&s(){②#Arcanaダークチャットへ案内告知。}(終了)
-③受注日に注文を受け「武器受注書」を作成しお渡し。
-④受取日で武器受注書を受け取り照会。BMと交換で納品。
-⑤受注書は帳簿記載確認後ごみ箱へ破棄。
-}
-#size(20%){　}
-#openclose(show=＞オーダーシートについて){
-&image(listmarker.png,inline)注文時に制作する武器商専用の受注書。
-&image(listmarker.png,inline)現在見易くなるように業者へ修正依頼中。
-#size(50%){　}
-&font(b,u){記載内容}
-①組織名　対応者
-②受注日
-③商品名*個数
-④支払い方法&nbsp(br,4)BM：ブラックマネー&nbsp(br,4)DP：デポジット
-⑤サービスオプション&nbsp(br,4)fast：特急券使用
-}
-#endregion(S1)
 
-#div(width=330px,bgcolor=#000033){&font(b,#E0697B,120%){　Season２}}
-***&underdot(#E0697B,3px){1. 素材入手　}
-&image(listmarker.png,inline)主に鉱山・溶鉱炉でファームを行う。
-&image(listmarker.png,inline)素材屋、個人素材販売者、[[素材仲介人>小峯　玲]]と連絡をとり、取引を行う。
-***&underdot(#E0697B,3px){2. 製造（クラフト）　}
-&image(listmarker.png,inline)専用クラフトテーブルでクラフト作業を行う。
-&image(listmarker.png,inline)就業ランクが上がれば製作可能武器が増え、製作効率も上がる。
-***&underdot(#E0697B,3px){3. 武器強奪入手　}
-&image(listmarker.png,inline)武器強奪ミッションを受注し、別の武器商人組織のアジトを襲撃して武器を強奪入手する。
-***&underdot(#E0697B,3px){4. 販売　}
-&image(listmarker.png,inline)前世界線から取引のあるギャング関係者への販売。&openclose2(show=※例外あり){→[[ARCANA]]メンバー、新規住民であっても武器屋が取引先に値するとみなした人物}
-&image(listmarker.png,inline)各々が武器商人だと明かしている黒市民から逐一連絡や接触を受けて、手渡し販売を行う。
-#co{
-//↓↓S2でパーツや組み立てなどの過程が必要になった際、役割明確になった際に必要かと思い念のため非表示で置いております↓↓
-***&underdot(#E0697B,3px){1. 分解員　}
-新入社員は、分解員から始め武器の知識を得る。
-#openclose(show=＞詳細){
-&image(listmarker.png,inline)既存武器を分解し流用パーツを抽出。
-&image(listmarker.png,inline)武器は[[ARCANA]]から卸さる or 各人員による持ち込み。
-&image(listmarker.png,inline)従業員区分は「Recruit&image(listmarker.png,inline)熟練度としての大まかな目安は0～1万
-//#openclose(show=▪ 分解手順){}
-}
-***&underdot(#E0697B,3px){2. 製造員　}
-武器知識を得たら武器パーツを製造し構造を理解する。
-#openclose(show=＞詳細){
-&image(listmarker.png,inline)街に流通している素材を使ったパーツ制作。
-&image(listmarker.png,inline)素材は[[ARCANA]]により支給。
-&image(listmarker.png,inline)従業員区分は「Employee」
-&image(listmarker.png,inline)熟練度としての大まかな目安は1～3万
-}
-***&underdot(#E0697B,3px){3. 専門製造員　}
-構造理解が進んだら、部品を製造し技術を身に付ける。
-#openclose(show=＞詳細){
-&image(listmarker.png,inline)街に流通している素材を使ったアタッチメント制作。
-&image(listmarker.png,inline)従業員区分は「Experienced」
-&image(listmarker.png,inline)熟練度としての大まかな目安は3～5万
-//#openclose(show=▪ 製造可能品一覧){}
-}
-***&underdot(#E0697B,3px){4. 組立員　}
-技術が身についたら専門知識を取得、本体の組立員へ。
-#openclose(show=＞詳細){
-&image(listmarker.png,inline)各パーツの組立製造による輸入武器の制作。
-&image(listmarker.png,inline)輸入武器は、各種レシピを使用し覚えた上で制作。
-&image(listmarker.png,inline)従業員区分は「Chief」
-}
-#openclose(show=＞レシピについて){
-&image(listmarker.png,inline)無馬により書き起こされる。
-&image(listmarker.png,inline)複製はBoss権限を与えられたもののみ。
-&image(listmarker.png,inline)レシピを覚えられる熟練度目安は5万と7万で段階的に存在。
-//#openclose(show=▪ レシピ一覧){}
-}
-***&underdot(#E0697B,3px){5. 販売員　}
-信頼を得られたら店を背負う販売員へ。
-#openclose(show=＞詳細){
-&image(listmarker.png,inline)各ギャングと渡り合える信頼のある人間のみ。
-&image(listmarker.png,inline)従業員が増え次第、各ギャングごとに担当分けをする予定。
-}
-#size(20%){　}
-#openclose(show=＞受注手順){
-①取り扱い商品の紹介。(メニュー掲示or口頭)
-&s(){②#Arcanaダークチャットへ案内告知。}(終了)
-③受注日に注文を受け「武器受注書」を作成しお渡し。
-④受取日で武器受注書を受け取り照会。BMと交換で納品。
-⑤受注書は帳簿記載確認後ごみ箱へ破棄。
-}
-#size(20%){　}
-#openclose(show=＞オーダーシートについて){
-&image(listmarker.png,inline)注文時に制作する武器商専用の受注書。
-&image(listmarker.png,inline)現在見易くなるように業者へ修正依頼中。
-#size(50%){　}
-&font(b,u){記載内容}
-①組織名　対応者
-②受注日
-③商品名*個数
-④支払い方法&nbsp(br,4)BM：ブラックマネー&nbsp(br,4)DP：デポジット
-⑤サービスオプション&nbsp(br,4)fast：特急券使用
-}
-}
 //---<従業員一覧>----------------------------------------------------------------//
 **&font(#000000){&icon_fa(fa fa-people-group)} 従業員一覧
 #div(width=330px,bgcolor=#000033){&font(b,#E0697B,120%){　Season１}}
@@ -875,7 +901,7 @@
 |~日付|~出来事|~関係者|~エピソード・備考|h
 |'26/01/21|仮アジト新設|[[ティエリ>ヤブ下　安理]]、[[バックアレイ>Back　Alley]]| [[ティエリ>ヤブ下　安理]]が[[バックアレイ>Back　Alley]]に依頼していたアジト整備完了の連絡を受け、拠点を移動。&br()依頼費用¥5000万支払い。&openclose2(show=▶︎設備内容◀︎){&nbsp(br,2)鍵付き扉、スタッシュ、専用クラフトテーブル、クローゼット、勤怠打刻PCが完備。} |
 |'26/02/05|現従業員全員集合|全従業員| [[ティエリ>ヤブ下　安理]]、[[柳瀬つん>柳瀬　つん]]、[[不二子キャスパー>不二子　キャスパー]]、[[堕夜だよ>堕夜　だよ]]、[[菖蒲光樹>菖蒲　光樹]]&font(7,#bbb){ γ世界線での偽名不明}の&br()現アクティブ従業員計５名が拠点に集合し会議&s(){と撮影}を行う。 |
-|'26/03/04～06|武器強奪ミッション開始&br()・新武器販売開始|[[ティエリ>ヤブ下　安理]]、[[つん>柳瀬　つん]]、[[バックアレイ>Back　Alley]]|9022拠点にて「ギャング武器強奪計画」が受注可能に。&br()Ceramic Pistol、Combat Pistol、WM 29 Pistolを入手し、武器検証&価格設定協議ののち販売開始する。|
+|'26/03/04～06|武器強奪ミッション開始&br()・新武器販売開始|[[ティエリ>ヤブ下　安理]]、[[つん>柳瀬　つん]]、[[バックアレイ>Back　Alley]]|9022番地仮アジトにて「ギャング武器強奪計画」が受注可能に。&br()Ceramic Pistol、Combat Pistol、WM 29 Pistolを入手し、武器検証&価格設定協議ののち販売開始する。|
 |'26/03/12|武器屋共用ハウジング物件購入|[[ティエリ>ヤブ下　安理]]、[[つん>柳瀬　つん]]、[[不二子>不二子　キャスパー]]|8172番地に武器屋共用ハウジング物件を購入。物件所有者：[[柳瀬つん>柳瀬　つん]]、費用：￥1億1300万(内装代＋土地代)|
 |'26/06/13|資金洗浄場でFF資金の盗難事件発生|[[ティエリ>ヤブ下　安理]]|資金洗浄場でFF資金BM1000万分を[[ティエリ>ヤブ下　安理]]が15%資金洗浄。洗浄中現地から離れており洗浄終了時刻から遅れて&br()到着後、洗濯機内を確認すると洗いあがりの現金がなく、盗難されたことが判明。&openclose2(show=※通称チャーハン事件){&nbsp(br,2)通称チャーハン事件…洗浄終了時刻に魂がチャーハンを作っており、洗浄終了後10分以上放置していた間にFF資金を盗まれた。}|
 |'26/06/14|資金洗浄盗難犯[[脇　逢魔]]との取引停止|[[ティエリ>ヤブ下　安理]]|前日の資金洗浄盗難の件について、その後状況精査やタレコミ情報から[[脇　逢魔]]が犯人であると判明。&br()武器屋としてのメンツを保つことを目的に、[[餡ブレラ]]の助力で脇を詰める。脇との取引停止。&br()各所犯罪者へその旨通達対応と、脇からの襲撃等を懸念し一時店舗移動を決める。|
@@ -886,9 +912,12 @@
 |'26/11/06|武器強奪ミッションでの初逮捕者|[[つん>柳瀬　つん]]|[[つん>柳瀬　つん]]、[[聖母れりあ>>聖母　れりあ]]、[[山田カイキ>>山田　カイキ]]で武器強奪ミッションWave1終了後、パトカーを視認したが、Wave3まで完遂。&br()解散後、アパート前で[[カイキ>>山田　カイキ]]が逮捕された。逮捕された経緯、罰金110万と押収されたものを聞き、対応は後日とした。|
 |'26/11/08|武器強奪ミッションで[[ティエリ>ヤブ下　安理]]初逮捕|[[ティエリ>ヤブ下　安理]]、[[つん>柳瀬　つん]]|多数協力犯罪者を集めイベント中に行った武器強奪ミッションにて、心無き傭兵殲滅中に[[ティエリ>ヤブ下　安理]]、[[つん>柳瀬　つん]]ともにダウン。&br()現地周辺に警察が集合し、協力犯罪者との間でチェイス・撃ち合いに発展。警察護送された[[ティエリ>ヤブ下　安理]]は[[クリス・リエン>ヤブ下　安理]]&br()として初逮捕となる。初犯登録、罰金160万、回収武器含む物品押収、長時間の取り調べを受け警察署に計1時間拘束された。|
 |'26/11/29|店舗前にいた[[警察>>ブロッコリー　斎藤]]を沈める|[[ティエリ>ヤブ下　安理]]|[[ティエリ>ヤブ下　安理]]、[[みこだよう>>みこだ　よう]]、[[Mon D>>Mon　D]]での武器強奪ミッション後、近場で待機しているパトカーを発見。店舗にて取引後、&br()傭兵二人が張っていた[[ブロッコリー>>ブロッコリー　斎藤]]をはじめ警察とチェイスに。前記二人と[[五十嵐えいむ>>五十嵐　えいむ]]、[[三島みつー>>三島　みつー]]に溶鉱炉行きを依頼。&br()写真での沈み確認後、手持ち資金4000万円強を報酬として手渡した。|
+|'26/12/03|救援物資投下申請が可能に&br()・クラフトレシピ追加|[[ティエリ>ヤブ下　安理]]、[[不二子>不二子　キャスパー]]|9022番地仮アジトにて「救援物資投下申請」が可能に。&br()投下された物資内の「ハンドガンの汎用パーツ」を使用したCeramic Pistol、Combat Pistol、WM 29 Pistolのレシピ、&br()また、「ピストル弾の備蓄箱」を使用した弾のレシピがクラフト台に追加。|
 //
-//書いた方がよい内容あれば加筆ください↑20261109keik
-#co{|'26/07/08|[[BJローン]]へBM資金洗浄委託開始|[[ティエリ>ヤブ下　安理]]、[[つん>柳瀬　つん]]、[[不二子>不二子　キャスパー]]||}
+#co{
+|'26/07/08|[[BJローン]]へBM資金洗浄委託開始|[[ティエリ>ヤブ下　安理]]、[[つん>柳瀬　つん]]、[[不二子>不二子　キャスパー]]||
+|'26/12/03|素材供給安定|||
+}
 //|||||
 
 #table_sorter{even=#F7F7F7,odd=#FFF}
