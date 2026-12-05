@@ -12,7 +12,7 @@
  [[魔法学校カフェ（仮）>https://w.atwiki.jp/streamergta5/pages/3708.html]]
 }
 //
-#table_style(head=#e0daec,hover=#f7f5fa:bold){}
+#table_style(head=#e0daec,hover=#0F1F31:#f9f9fe:bold){}
 |~店名|~&icon_fa(fa fa-fort-awesome)|&b(){&ruby(まほうがっこう){魔法学校} &ruby(Glimt Academy){グリントアカデミー}}|
 |~job名|~&icon_fa(fa fa-user-tag)|　|
 |~業種|~&icon_fa(fa fa-hat-wizard)|飲食店：コンセプトカフェ|
@@ -28,7 +28,7 @@
 #contents(fromhere=true,level=2)
 #endregion
 **&font(25,#927eba){&font(35,#5a4498){基}本情報 &icon_fa(fa fa-wand-sparkles fa-beat)}
--[[ToY]]・[[魔法少女カフェ>>RitUal:]]・[[犬カフェ>>Re:One's]]の元従業員が集まり、合同で経営（予定）する魔法学校をコンセプトにした飲食店。
+-[[ToY]]・[[魔法少女カフェ>>RitUal:]]・[[犬カフェ>>Re:One's]]の元従業員が集まり、合同で経営する魔法学校をコンセプトにした飲食店。
 -店舗を立ち上げた7名は[[救急隊>>ロスサントス救急救命隊]]に所属している。
 -店舗内装は建築士の[[閃光寺　亜夢]]が担当。&br()&font(11px,#bbb){関連動画：&font(10px){[[&color(#bbb){打ち合わせ}>>https://youtu.be/QEu4DZBTvlA]] / [[&color(#bbb){建築の様子①}>>https://youtu.be/8nu_hAgbN6g]] / [[&color(#bbb){②}>>https://youtu.be/mtlu9V9OioM]] / [[&color(#bbb){お披露目}>>https://youtu.be/H9Lv5EcmdE8]]}}&br()[[Dr．ギガ]]が店内BGMを制作。&br()[[Fashion MiMi]]に制服を服屋に置いてもらえるよう依頼している。
 -[[葛城　司]]がハウジングを担当。ショウナゴン横丁や大広間、VIPルームの談話室がある。
@@ -58,7 +58,8 @@
 #endregion
 
 ***&color(#927eba){&icon_fa(fa fa-paw)} 寮の特徴と組み分け方式
-#table_style(head=#e0daec){名前=bold,イメージカラー=center,詳細=90%}
+
+#table_style(head=#e0daec,hover=#0F1F31:#fcfcfe:bold){名前=bold,イメージカラー=center,詳細=90%}
 |~名前|~イメージカラー|~使い魔|~詳細|h
 |MIDDLE:CENTER:&space()&ruby(JADE RACCOON){ジェイドラクーン}&space()|MIDDLE:&font(b,#8BA453){Green}|MIDDLE:たぬき|寮長：[[ノビー　ラング]]・[[葛城　司]]&br()知恵と柔軟性があり二面性を持つ|
 |MIDDLE:CENTER:&ruby(EUCLIPSE){ユークリプス}|MIDDLE:&font(b,#55A4CA){blue}|MIDDLE:いぬ|寮長：[[加賀　イズミ]]&br()誠実で忠誠心が高く潔癖|
