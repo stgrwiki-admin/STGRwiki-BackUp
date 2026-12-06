@@ -78,7 +78,7 @@
 *エピソード
 **2026年
 ***11月
-#region(開く,open)&bold(){閉じる}
+#region(開く,close)&bold(){閉じる}
 ****11/21　&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[Day.01 逃げてきたんだが……>>https://www.youtube.com/live/MdLOaADReuo]]
 #region(開く,close)閉じる
 -エピソード募集中
@@ -89,8 +89,23 @@
 #region(開く,close)閉じる
 -エピソード募集中
 #endregion()
-//
+
 #endregion(---------------2026年 11月---------------)
+//
+***12月
+#region(開く,open)&bold(){閉じる}
+****12/04　&font(#DA1725){&icon_fa(fa-brands fa-youtube)}[[Day.03 早くも3日目か>>https://www.youtube.com/watch?v=lOYcR2CiXIo]]
+#region(開く,close)閉じる
+-エピソード募集中
+#endregion()
+//
+----
+****12/05　&font(#DA1725){&icon_fa(fa-brands fa-youtube)}[[Day.04 イベントを見たりする>>https://www.youtube.com/watch?v=7EU-U_mfiOk]]
+#region(開く,close)閉じる
+-エピソード募集中
+#endregion()
+
+#endregion(---------------2026年 12月---------------)
 #co{
 ↓コピー用素材
 
@@ -112,8 +127,10 @@
 #region(開く,open)
 #table_style(head=center:#153C80:#FFFFFF){配信日=right,#=center}
 |~配信日|~#|~配信タイトル|~備考|h
-|11/21|1|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[Day.01 逃げてきたんだが……>>https://www.youtube.com/live/MdLOaADReuo]]||
-|11/29|2|&font(#DA1725){&icon_fa(fa-brands fa-youtube)}[[Day.02 新たな相棒を探したい>>https://www.youtube.com/watch?v=QNuIBKIQmGs]]||
+|&b(){11/21}|01|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[Day.01 逃げてきたんだが……>>https://www.youtube.com/live/MdLOaADReuo]]||
+|11/29|02|&font(#DA1725){&icon_fa(fa-brands fa-youtube)}[[Day.02 新たな相棒を探したい>>https://www.youtube.com/watch?v=QNuIBKIQmGs]]||
+|&b(){12/04}|03|&font(#DA1725){&icon_fa(fa-brands fa-youtube)}[[Day.03 早くも3日目か>>https://www.youtube.com/watch?v=lOYcR2CiXIo]]||
+|12/05|04|&font(#DA1725){&icon_fa(fa-brands fa-youtube)}[[Day.04 イベントを見たりする>>https://www.youtube.com/watch?v=7EU-U_mfiOk]]||
 
 //|mm/dd|n|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[タイトル>>ＵＲＬ]]||
 #table_sorter{even=#F7F7F7,odd=fff}
