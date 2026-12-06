@@ -33,8 +33,16 @@
 #endregion
 *基本情報
 -情報を記述
-
-*エピソード
+*関係人物
+****&size(125%){&bgcolor(#AE69A9){&nbsp()&font(#ffffff,80%){&font(i,b){&space(2)▷街の住民}}&nbsp(49)}}
+#Region(開く)
+&bold(){&b(){&font(15,#666){[[精一杯　まさ子]]}}}
+-LosVegasのイベントに参加していた住民。成り行きでまさ子の賭けチケットを購入した。
+-モンプロに所属しており、モンプロが経営しているぽぷもんで働いている。
+-出会って以降、ちゃろの事を娘のように接してくれている。
+-普段の言動から、タラちゃんからはババアとツッコまれている。
+#Endregion
+*エピソード／アーカイブ
 **2026年
 ***11月
 #region(開く,open)&bold(){閉じる}
@@ -59,17 +67,16 @@
 #endregion(mm月)
 
 }
-
-*アーカイブ
-**2026年
-#region(開く,open)
-#table_style(head=center:#E6E6FA){配信日=right,#=center}
-|~配信日|~#|~配信タイトル|~備考|h
-|11/22|1|&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[タイトル>>ＵＲＬ]]||
-
+//
+//*アーカイブ
+//**2026年
+//#region(開く,open)
+//#table_style(head=center:#E6E6FA){配信日=right,#=center}
+//|~配信日|~#|~配信タイトル|~備考|h
+//|11/22|1|&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[タイトル>>ＵＲＬ]]||
 //|mm/dd|n|&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[タイトル>>ＵＲＬ]]||
-#table_sorter{even=#F7F7F7,odd=fff}
-#endregion(2026)
+//#table_sorter{even=#F7F7F7,odd=fff}
+//#endregion(2026)
 
 #right(){&link_up(🔝ページTOPへ)}
 #co{▼非表示

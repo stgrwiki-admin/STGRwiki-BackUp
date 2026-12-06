@@ -16,7 +16,7 @@
 #contents(fromhere=true,level=2)
 #endregion
 **基本情報
-***概要
+***&underdot(#ff1493,2px){&space(2)概要&space(2)}
 -さとうが新しい街でも歌を歌う人たちが気軽に披露出来る場所を作りたいと思い作り上げたライブステージ併設のバー。
 --店舗名はさとうに因んで「金平糖」の語源となったポルトガル語「&ruby(コンフェイト){Confeito}」をリスペリングしたもの。
 //イタリア語として解釈するならば「Con Fate」はWith Fairiesと読み解く事ができる。
@@ -26,15 +26,18 @@
 -制服は、上は黒い服にパスケースをぶら下げるスタイルで、下は自由。
 -社風は自由な気風で、従業員も白黒関係なく在籍。元々白の黒転向も自由。
 --自由だが無規律というほどでもなく、信頼上必要とされる程度のリスニングは要する。一般常識と同じ感覚で、責任の範囲を明確にできると尚良し。
-***サービス内容
+
+***&underdot(#ff1493,2px){&space(2)サービス内容&space(2)}
 -一般的なBARとしての喫食はもちろん、併設されたステージを使ったイベント会場としても貸し出しされている。
 --音楽イベントからファッションショー、🔰初心者マークを外すイベントなどに利用された実績がある。
 --また、雀卓(さとう私物)を備えているためそちらの遊戯も可能。
-***メニュー関連
+
+***&underdot(#ff1493,2px){&space(2)メニュー関連&space(2)}
 -メニューの価格帯に関しては、レギュラー商品とスタッフ特製商品で価格分けをしている。
 --2026/09/23投入した商品は回復種類、回復量に応じて価格を設定するようにしている。
 -メニューの考案は店員個人の思い付きもあれば、イベント限定品やキャンペーン、対応する店員からしか買えない推しショットなど、比較的自由かつ精力的に行っている。
-***立地・内装
+
+***&underdot(#ff1493,2px){&space(2)立地・内装&space(2)}
 -市役所に面した道路、バロミノ・アベニュー通り沿いの【8073】番地に店舗を構えている。
 --市役所に近いこともあり、客層は白市民、黒市民、警察、救急隊と様々な模様。
 -建物の間取り及び内装の装飾のハウジングは建築士の[[閃光寺　亜夢]]に依頼した。
@@ -48,7 +51,7 @@
 }
 
 **従業員情報
-***従業員
+***&underdot(#ff1493,2px){&space(2)従業員&space(2)}
 #region(開く,open)
 #table_style(head=#333:#ff1493){名前=bold}
 |~役職|~名前|~就職日|~備考|h
@@ -68,7 +71,7 @@
 //2026/10/02のさとうさんの衛星で役職のクラスが分かりましたので、追記しました。
 #endregion
 
-***職業体験者
+***&underdot(#ff1493,2px){&space(2)職業体験者&space(2)}
 #region(開く)
 #table_style(head=#333:#ff1493)
 |~名前|~体験開始日|~備考|h
@@ -98,16 +101,17 @@
 }
 **商品・サービス情報
 //テンプレートはレギュラー・オリジナルで用意されていますが、種類ごとやメニュー表ごとなどお店に合った見やすい形があれば変えてください。
-
+#region(開く,open)
 #table_style(head=#333:#ff1493)
-|>|>|~Regular|
+|>|>|MIDDLE:CENTER:~Regular|
 |>|&blankimg(メニュー_260923.png,x=420,y=240)|&blankimg(メニュー_スタッフオリジナル.png,x=180,y=240)|
 |CENTER:&blankimg(メニュー_260923_1.png,x=180,y=240)|CENTER:&blankimg(メニュー_260923_2.png,x=180,y=240)|&blankimg(20261025_推しショットメニュー.jpg,x=180,y=240)|
-|>|>|~Limited Time Only|
+|>|>|MIDDLE:CENTER:~Limited Time Only|
 |CENTER:&blankimg(20261018_ハロウィンメニュー.jpg,x=170,y=240)|CENTER:&blankimg(ロスコレ限定メニュー.png,x=170,y=240)|CENTER:&blankimg(YONA_1stLIVE革命_メニュー.png,x=170,y=240)|
 
-***レギュラー商品
+#endregion
 
+***&underdot(#ff1493,2px){&space(2)レギュラー商品&space(2)}
 #region(開く,open)
 #table_filter(){No.=show,種類=show,価格=show,提供開始日=hide,商品説明=hide,備考=show}
 #table_style(head=#333:#ff1493){No.=center,価格=right}
@@ -135,7 +139,7 @@
 //種類＝Food,Drink,Joint,Others など
 #endregion
 
-***限定商品
+***&underdot(#ff1493,2px){&space(2)限定商品&space(2)}
 #region(開く,open)
 #table_filter(){No.=show,種類=show,価格=show,提供開始日=hide,商品説明=hide,備考=show}
 #table_style(head=#333:#ff1493){No.=center,価格=right}
@@ -154,8 +158,8 @@
 #endregion
 
 //
-***メニュー画像
-#region(開く,close)&b(){閉じる}
+***&underdot(#ff1493,2px){&space(2)メニュー画像&space(2)}
+#region(開く,close)
 #region(2026/08/23 メニュー,close)&b(){2026/08/23 メニュー}
 &blankimg(メニュー_260823.jpeg,x=350,y=200)
 #endregion
@@ -173,7 +177,15 @@
 &blankimg(メニュー_スタッフオリジナル.png,x=180,y=240)
 #endregion
 
-***限定メニュー画像
+#co{
+#region(yyyy/mm/dd メニュー,open)&b(){yyyy/mm/dd メニュー}
+&blankimg(ここに画像のURLを入力,x=350)
+#endregion
+}
+#endregion(メニュー画像)
+
+***&underdot(#ff1493,2px){&space(2)限定メニュー画像&space(2)}
+#region(開く,close)
 #region(2026/09/27 𝐘Ø𝐍𝐀* 1st LIVE 革命 限定メニュー)&b(){2026/09/27 𝐘Ø𝐍𝐀* 1st LIVE 革命 限定メニュー}
 &blankimg(YONA_1stLIVE革命_メニュー.png,x=170,y=240)
 #endregion
@@ -189,13 +201,13 @@
 &blankimg(ここに画像のURLを入力,x=350)
 #endregion
 }
-
-#endregion(全体)
+#endregion(限定メニュー画像)
 
 //
 //
 **店内開催イベント
-#region(2026,open)&bold(){2026}
+***&underdot(#ff1493,2px){&space(2)2026年&space(2)}
+#region(開く,open)
 #table_filter(){開催場所=hide,出演者/関係者=hide,イベント内容=show,備考=hide,切り抜き動画=hide}
 #table_style(head=#333:#ff1493){イベント名/ポスター=bold}
 |~日程|~イベント名/ポスター|~開催場所|~出演者/関係者|~イベント内容|~備考|~切り抜き動画|h
@@ -219,8 +231,8 @@
 &font(#c53d43){&icon_fa(fa fa-youtube-play)}[[投稿者名>>URL]]
 }
 
-***キャンペーンイベント
-#region(開く,open)
+***&underdot(#ff1493,2px){&space(2)キャンペーンイベント&space(2)}
+#region(開く,close)
 #table_filter(){キャンペーン内容=show,備考=hide}
 #table_style(head=#333:#ff1493){キャンペーン名/ポスター=bold}
 |~開催期間|~キャンペーン名/ポスター|~キャンペーン内容|~備考|h
@@ -228,23 +240,22 @@
 
 
 //|yyyy/mm/dd|MIDDLE:CENTER:キャンペーン名&br()&blankimg(画像,x=210,y=300)|内容|備考|
-
 #table_autoincrement(){label=No.}
 #endregion
 
-***関連チラシ
-#region(開く,open)&bold(){閉じる}
-#region(2026/08/28 ライブハウスレンタル・貸切,open)&b(){2026/08/28ライブハウスレンタル・貸切}
+***&underdot(#ff1493,2px){&space(2)関連チラシ&space(2)}
+#region(開く,close)
+#region(2026/08/28 ライブハウスレンタル・貸切,close)&b(){2026/08/28ライブハウスレンタル・貸切}
 &blankimg(Confate_ライブハウス利用プラン.jpg,x=250,y=350)
 #endregion
-#region(2026/10/11 求人募集,open)&b(){2026/10/11求人募集}
+#region(2026/10/11 求人募集,close)&b(){2026/10/11求人募集}
 &blankimg(Confate_求人ポスター2.png,x=250,y=313)
 #endregion
 
-#endregion
+#endregion(関連チラシ)
 
 **沿革
-***2026年
+***&underdot(#ff1493,2px){&space(2)2026年&space(2)}
 #region(開く,open)
 #table_filter(){エピソード=show,関係者=hide,備考=hide}
 #table_style(head=#333:#ff1493){}

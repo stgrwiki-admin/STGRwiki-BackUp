@@ -80,7 +80,7 @@
 //ジョブが付与された場合は↑の従業員へ移動をお願いします
 #table_style(head=center:#0a98f0:#fff)
 |~役職|~名前|~備考|h
-|共同経営者|[[大　川]]|カメラマン・製本|
+|共同経営者|[[大　川]]|カメラマン・製本 ※ジョブは状況により就く|
 |S1店員|[[葛城　司]]|判例集・法律解説など|
 ||[[ボクジュール　すずり]]|書道家 / 体験勤務予定|
 
@@ -115,8 +115,8 @@
 
 **取扱書籍
 //テンプレートはレギュラー・オリジナルで用意されていますが、種類ごとやメニュー表ごとなどお店に合った見やすい形があれば変えてください。
-***一覧
-#region(Season1)&b(){Season1}
+***Season1
+#region(開く)
 #table_filter(){No.=show,種類=show,価格=show,関係者=show,提供開始日=hide,商品説明=show,備考=hide}
 #table_style(head=center:#0a98f0:#fff){No.=center,価格=right}
 |~種類|~商品名|~価格|~関係者|~提供開始日|~商品説明|~備考|h
@@ -131,11 +131,13 @@
 //レギュラー商品＝店舗に始めから用意されていた商品
 //種類＝food,drink,relax,others など
 #endregion
-#size(50%){　}
 //
 //
-#region(Season2,open)&b(){Season2}
-#table_filter(){No.=show,種類=show,価格=show,関係者=show,提供開始日=hide,商品説明=show,備考=hide}
+***Season2
+#region(一覧,open)
+#region(2026年,open)
+#areaedit()
+#size(90%){{{#table_filter(){No.=show,種類=show,価格=show,関係者=show,提供開始日=hide,商品説明=show,備考=hide}
 #table_style(head=center:#0a98f0:#fff){No.=center,価格=right}
 |~カテゴリー|~商品名|~価格|~関係者|~提供開始日|~商品説明|~備考|h
 |謎解き|かんたん!!ナゾ解き本|0.5LvCOIN→後日40万円|著者：[[閃光寺　亜夢]]|2026/03/04|ナゾ解きの問題集|[[チンピラ>>Lv〇　チンピラ]]が運営する仮想通貨での売買|
@@ -168,10 +170,12 @@
 
 //|種類|商品名|価格|関係者|yyyy/mm/dd|説明|備考|
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
-#table_autoincrement(){label=No.}
+#table_autoincrement(){label=No.,start=1}}}}
 //レギュラー商品＝店舗に始めから用意されていた商品
 //種類＝food,drink,relax,others など
-#endregion
+#areaedit(end)
+#endregion(2026年)
+#endregion(Season2)
 //
 //
 #co(){

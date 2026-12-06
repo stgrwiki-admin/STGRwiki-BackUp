@@ -679,7 +679,7 @@
 #endregion(2026年10月)
 
 ***&font(b,#88B17B,110%){🌟💚 2026年11月(#105-112)}
-#region(開く,open)✖️閉じる
+#region(開く)✖️閉じる
 #table_style(head=center:#E0F0D3){配信日=right,No=center,配信タイトル=left:#fff:#999}
 |配信日|No|配信タイトル|備考|h
 |2026/11/01|#105|&font(#999){&icon_fa(fa-brands fa-twitch)} [[103日目 しんじーん！>>https://www.twitch.tv/videos/2916574512]]||
@@ -692,14 +692,16 @@
 |11/25|#112|&font(#999){&icon_fa(fa-brands fa-twitch)} [[110日目 ちょい早番>>https://www.twitch.tv/videos/2940219528]]||
 #table_sorter{even=#f7f7f7,odd=#fff}
 #endregion(2026年11月)
-//
-//***&font(b,#88B17B,110%){🌟💚 2026年12月(#113-)}
-//#region(開く,open)✖️閉じる
-//#table_style(head=center:#E0F0D3){配信日=right,No=center,配信タイトル=left:#fff:#999}
-//|配信日|No|配信タイトル|備考|h
-//|2026/12/dd|#113|&font(#999){&icon_fa(fa-brands fa-twitch)} [[title>>URL]]||
-//#table_sorter{even=#f7f7f7,odd=#fff}
-//#endregion(2026年12月)
+
+***&font(b,#88B17B,110%){🌟💚 2026年12月(#113-)}
+#region(開く,open)✖️閉じる
+#table_style(head=center:#E0F0D3){配信日=right,No=center,配信タイトル=left:#fff:#999}
+|配信日|No|配信タイトル|備考|h
+|2026/12/02|#113|&font(#999){&icon_fa(fa-brands fa-twitch)} [[111日目 クリスマス会の事を考えよう>>https://www.twitch.tv/videos/2946966667]]||
+|12/03|#114|&font(#999){&icon_fa(fa-brands fa-twitch)} [[112日目 今日のお供はミルクコーヒー>>https://www.twitch.tv/videos/2947881062]]||
+|12/06|#115|&font(#999){&icon_fa(fa-brands fa-twitch)} [[113日目 伝えなきゃ！>>https://www.twitch.tv/videos/2950941853]]||
+#table_sorter{even=#f7f7f7,odd=#fff}
+#endregion(2026年12月)
 #endregion(2026年のアーカイブ)
 #endregion(season2)
 

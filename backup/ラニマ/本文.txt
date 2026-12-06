@@ -78,9 +78,10 @@
 }
 //
 **楽曲
-//作詞・作曲が夢の世界などの事情があるときは空欄表記。
 『ラニマ』として発表した楽曲の一覧。
-
+***2026年
+#region(開く,open)
+//作詞・作曲が夢の世界などの事情があるときは空欄表記。
 #table_style(head=#696969:#F9FCFF)
 #table_filter(){発表日=hide,楽曲名=show,アーティスト=show,作詞=show,作曲=show,編曲=show,動画・切り抜き=show,備考=hide}
 |~発表日|~楽曲名|~アーティスト|~作詞|~作曲|~編曲|~動画・切り抜き|~備考|h
@@ -98,6 +99,7 @@
 
 //|yyyy/mm/dd|楽曲名|[[アーティスト]]|[[作詞者]]|[[作曲者]]|[[編曲者]]|備考|
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#endregion(2026年発表楽曲)
 
 **イベント
 『ラニマ』として出演などを行ったイベント。
@@ -109,7 +111,7 @@
 |26/11/05|秋の収穫祭|[[トウ　ユン]]、[[日々]]、[[沖原　たくみ]]、[[灰部理　秀人]]、[[罰　下リ]]|[[イチカ　ウィルキンズ]]主催|
 
 ***主催・共催イベント
-#region(Lanima Showcase Vol.1,open)&b(){Lanima Showcase Vol.1}
+#region(Lanima Showcase Vol.1,close)&b(){Lanima Showcase Vol.1}
 |>|&image(LANIMAshowcasevol1.png,y=450)|
 |~開催日時|2026年5月7日23時|
 |~開催場所|6185番地 LIVE House|
@@ -136,7 +138,6 @@
 &youtube(https://youtu.be/vsvYcAI7pJc){320,180}
 
 #endregion()
-
 
 **年表
 ***2026年

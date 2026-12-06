@@ -8,7 +8,7 @@
 //
 //ここからプロフィール
 
-#table_style(head=#E6E6FA:#666666){}
+#table_style(head=#bbb:#555){}
 |~名前|~&icon_fa(fa fa-user)|&ruby(せらじま){世良島}　&ruby(みかたろう){三日太郎}|
 |~出身地|~&icon_fa(fa fa-location-dot)|修羅の街サガミ|
 |~誕生日|~&icon_fa(fa fa-cake-candles)|1986年03月28日 (&countup(1986/03/28,y)歳)|
@@ -41,6 +41,7 @@
 #endregion
 *基本情報
 #region(プレイヤーによるキャラ情報,open)&bold(){プレイヤーによるキャラ情報}
+
 #div(width=360px,bgcolor=#666666){&font(16px,b,#ffffff){&space()&space()性格}}
 ・マイペースで内向的だが、興味を持ったものには積極的
 #div(width=360px,bgcolor=#666666){&font(16px,b,#ffffff){&space()&space()生まれ}}
@@ -51,31 +52,47 @@
 
 #div(width=360px,bgcolor=#666666){&font(16px,b,#ffffff){&space()&space()恋愛観}}
 ・過去にいい感じになった女性に包丁を突き付けられてから若干女性恐怖症ぎみ。
+
 #div(width=360px,bgcolor=#666666){&font(16px,b,#ffffff){&space()&space()好きな食べ物}}
-肉全般、魚全般、甘いもの（ケーキ、和菓子など）
+・肉全般、魚全般、甘いもの（ケーキ、和菓子など）
 
 #div(width=360px,bgcolor=#666666){&font(16px,b,#ffffff){&space()&space()苦手な食べ物}}
-貝類、にがいもの（お茶とかコーヒーなどの飲み物は大丈夫）
+・貝類、にがいもの（お茶とかコーヒーなどの飲み物は大丈夫）
 
 #div(width=360px,bgcolor=#666666){&font(16px,b,#ffffff){&space()&space()趣味}}
 ・オリジナルのすごろくを作って一人であそぶこと
 ・オリジナルの迷路を作って一人であそぶこと
 ・存在しないゲームの攻略本を描いて妄想すること
+
 #div(width=360px,bgcolor=#666666){&font(16px,b,#ffffff){&space()&space()意気込み}}
-絵描きとして、ロスサントスで飯が食えるように頑張ります。
+・絵描きとして、ロスサントスで飯が食えるように頑張ります。
 
 #endregion()
 
-*イベント
+*企画／イベント
 ***一覧
-#region(開く,open)
+#region(🔰初心者卒業 ライブペイント,open)&bold(){🔰初心者卒業 ライブペイント}
 #table_style(head=#666666:#FFFFFF){}
 |~日時|~イベント名|~詳細|~備考|h
 |2026/12/05&br()20:00~26:00|&bold(){🔰初心者卒業 ライブペイント}&br()&blankimg(イベント_261205.jpeg,x=200)|||
+|>|>|>|BGCOLOR(#666):COLOR(#FFF):&bold(){2026/12/05 完成作品}|
+|>|>|>|&blankimg(三日太郎_初心者イベント完成品.png,x=640,y=360)|
 
-#endregion(イベント一覧)
+#endregion(🔰初心者卒業 ライブペイント)
+#size(50%){　}
 
 *エピソード
+**年表
+***2026年
+#region(開く,open)
+#table_style(head=#666666:#FFFFFF){}
+|~日付|~出来事|~詳細エピソード|~備考|h
+|09/20|入国|ロスサントスに降り立つ||
+|10/18|就職|メカニック[[LUNA Garage]]に就職||
+|11/06|就職|総合商社[[モンスターハウスプロダクション]]に就職||
+|12/05|&b(){主催イベント}|🔰初心者卒業ライブペイントを開催||
+
+#endregion(-----------------年表 2026----------------)
 **2026年
 ***9月
 #region(開く,close)&bold(){閉じる}
@@ -128,9 +145,32 @@
 }
 
 *アーカイブ
+**ストグラおえかき
+#region(2026年,open)
+#areaedit()
+#size(90%){{{#table_style(head=center:#E6E6FA){配信日=right,#=center}
+|~配信日|~配信タイトル|~備考|h
+|2026/10/24|[[ストグラおえかき>>https://www.youtube.com/watch?v=1LOoftKli10]]| |
+|2026/11/11|[[ストグラおえかき その２>>https://www.youtube.com/watch?v=4sk1Th1gpR4]]| |
+|2026/11/18|[[ストグラおえかき その３>>https://www.youtube.com/watch?v=_JxY8X0MlhQ]]| |
+|2026/11/20|[[ストグラおえかき その４>>https://www.youtube.com/watch?v=ZUBffNAzEUM]]| |
+|2026/11/22|[[ストグラおえかき その５>>https://www.youtube.com/watch?v=07cXW8iIogY]]| |
+|2026/11/25|[[ストグラおえかき その６>>https://www.youtube.com/watch?v=4JvbG-Y7wnw]]| |
+|2026/11/26|[[ストグラおえかき その７>>https://www.youtube.com/watch?v=IKkFg0CWWCE]]| |
+|2026/12/01|[[ストグラおえかき その８>>https://www.youtube.com/watch?v=SEvH8Rg7dQk]]| |
+|2026/12/02|[[ストグラおえかき その９>>https://www.youtube.com/watch?v=BAAoycim1DI]]| |
+|2026/12/06|[[ストグラおえかき その１０>>https://www.youtube.com/watch?v=A8DFtzjqVWs]]| |
+
+//|mm/dd|n|[[タイトル>>ＵＲＬ]]||
+#table_sorter{even=#F7F7F7,odd=fff}}}}
+#areaedit(end)
+#endregion(2026年)
+//
 **2026年
 #region(開く,open)
-#table_style(head=center:#E6E6FA){配信日=right,#=center}
+#region(10月)
+#areaedit()
+#size(90%){{{#table_style(head=center:#E6E6FA){配信日=right,#=center}
 |~配信日|~#|~配信タイトル|~備考|h
 |09/20|1|[[【１日目】ストグラ、やる>>https://www.youtube.com/watch?v=YNzD6lNw9zA]]||
 |09/24|2|[[【２日目】世良島 三日太郎のストグラ>>https://www.youtube.com/watch?v=ojqlmFgIveY]]||
@@ -139,8 +179,53 @@
 |10/01|5|[[【５日目】似顔絵に続く商売かんがえた【世良島 三日太郎】>>https://www.youtube.com/watch?v=109zzVsnvLM]]||
 |10/03|6|[[【６日目】人が一人前になる瞬間を見にゆく【世良島 三日太郎】>>https://www.youtube.com/watch?v=4bbmP5zWFws]]||
 |10/04|7|[[【７日目】今日もイベントがありそうな予感【世良島 三日太郎】>>https://www.youtube.com/watch?v=KQzlUG1Eg7w]]||
+|10/09|8|[[【８日目】サニーケバブに行こう【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=IRKn5l67hQQ]]| |
+|10/12|9|[[【９日目】絵を描いたり、サッカーしたり、音を出したり【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=29FGFYtl5n4]]| |
+|10/15|10|[[【10日目】タラちゃん「私ギャングのボスなんですよ」【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=wCvM-F5Tthc]]| |
+|10/16|11|[[【11日目】良い似顔絵 描けました。【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=uQ_lX9fSSZY]]| |
+|10/18|12|[[【１２日目】Confateで、ざわ…　ざわ…【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=AL62MKG2Ycg]]| |
+|10/19|13|[[【１３日目】ルナガレの社員に僕はなる！【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=a4m5OmNZlNI]]| |
+|10/22|14|[[【１４日目】ルナガレ社員 壁画計画【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=dCqzAWQzuU8]]| |
+|10/24|15|[[【１５日目】「あなた… 狙われてますよ。」【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=iwv6I4FbTlg]]| |
+|10/25|16|[[【１６日目】謎の男「真実は待っていても… 見えては来ません」【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=Y0IhVz48Vl4]]| |
 //|mm/dd|n|[[タイトル>>ＵＲＬ]]||
-#table_sorter{even=#F7F7F7,odd=fff}
-#endregion
+#table_sorter{even=#F7F7F7,odd=fff}}}}
+#areaedit(end)
+#endregion(10月)
+#region(11月)
+#areaedit()
+#size(90%){{{#table_style(head=center:#E6E6FA){配信日=right,#=center}
+|~配信日|~#|~配信タイトル|~備考|h
+|11/06|17|[[【１７日目】収穫祭で平井のおっちゃんの素性に触れてピンチ【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=p0K6C554WnU]]| |
+|11/07|18|[[【１８日目】面接にいこう【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=wR2Klp7ScmQ]]| |
+|11/08|19|[[【１９日目】裁判があるらしい【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=iqeDV8YSjhw]]| |
+|11/12|20|[[【２０日目】イラストを納品しまくる日【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=kb684FAhh8c]]| |
+|11/15|21|[[【２１日目】シリアス講習会に行くはずが…【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=P548555iiXY]]| |
+|11/19|22|[[【２２日目】イベントリハーサルで車が…【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=xa4RGdsrT0g]]| |
+|11/21|23|[[【２３日目】なにやらお店がプレオープンするぽい(仮)【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=ivKFnwGwacc]]| |
+|11/23|24|[[【２４日目】はじめてのBJローン【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=iRZ6PqjdTeQ]]| |
+|11/26|25|[[【２５日目】だいたい同期の会【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=UzTP4E7nIMU]]| |
+|11/27|26|[[【２６日目】ハンバーガーとケバブ【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=9V9dexE4p5E]]| |
+|11/29|27|[[【２７日目】初心者卒業イベントの営業で飛び回る日【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=E2x07h9HRKo]]| |
+|11/30|28|[[【２８日目】ガチャ沼にハマる三日太郎【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=sxX4BBsvb4c]]| |
+//|mm/dd|n|[[タイトル>>ＵＲＬ]]||
+#table_sorter{even=#F7F7F7,odd=fff}}}}
+#areaedit(end)
+#endregion(11月)
+#region(12月,open)
+#areaedit()
+#size(90%){{{#table_style(head=center:#E6E6FA){配信日=right,#=center}
+|~配信日|~#|~配信タイトル|~備考|h
+|12/03|29|[[【２９日目】ドット絵を納品する三日太郎【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=FTtJSlwktmw]]| |
+|12/03|30|[[【３０日目】漫画の製本に感動する三日太郎【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=e6XGLG4TuD4]]| |
+|12/05|31|[[【３１日目】ライブペイントのリハーサル【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=k1mLnUOqYeI]]| |
+|12/05|32|[[【３２日目】初心者卒業の日【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=CU5l-kpk6lg]]| |
+|12/06|33|[[【３３日目】もう初心者ではない！【世良島 三日太郎】#ストグラ>>https://www.youtube.com/watch?v=nsVjGBH_Gq4]]| |
+
+//|mm/dd|n|[[タイトル>>ＵＲＬ]]||
+#table_sorter{even=#F7F7F7,odd=fff}}}}
+#areaedit(end)
+#endregion(12月)
+#endregion(------------------2026年-----------------)
 
 #right(){&link_up(🔝ページTOPへ)}

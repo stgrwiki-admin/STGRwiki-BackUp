@@ -176,7 +176,7 @@
 //|JOINT|🐱|だすグミ|-|-|26/08/26|たくさんのご注文のお礼に。爽やかなオレンジ味のグミをプレゼント。|※猫又ぴぴが10個買うごとに1個配布～だすグミキャンペーン～|
 
 ***期間限定/シーズンメニュー
-#region(,open)
+#region(開く,open)
 #table_filter(){提供時期=show,種別=hide,種類=show,商品名=show,イートイン価格=hide,テイクアウト価格=hide,提供開始日=hide,商品説明=show,備考=show}
 #table_style(head=#7953b5:#FFFFFF){No.=center,種別=center,種類=center,イートイン価格=center,テイクアウト価格=center,提供開始日=center}
 |~提供時期|~種別|~種類|~商品名|~イートイン価格|~テイクアウト価格|~提供開始日|~商品説明|~備考|h
