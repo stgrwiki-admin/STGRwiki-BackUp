@@ -499,8 +499,8 @@
 |~&font(8pt){ヴァルピナス 戦闘服}|~変装用 正装|~冬服|~&font(7pt){ヴァルピナス 作業(戦闘)}|~&font(8pt){ヴァルピナス 正装2}|
 //
 #table_style(head=center:#88ccff)
-|&blankimg(S2_ねまき.png,y=200,x=100)|&blankimg(S2_かばちゃマン.png,y=200,x=100)|&blankimg(S2_炭鉱.png,y=200,x=100)|
-|~ねまき|~かばちゃマン&co(){原文ママ}|~炭鉱|
+|&blankimg(S2_ねまき.png,y=200,x=100)|&blankimg(S2_かばちゃマン.png,y=200,x=100)|&blankimg(S2_炭鉱.png,y=200,x=100)|&blankimg(S2_喪服 冬.png,y=200,x=100)|
+|~ねまき|~かばちゃマン&co(){原文ママ}|~炭鉱|~喪服 冬|
 //
 //&blankimg(S2_.png,y=200,x=100)|
 &small(){クリック・タップで拡大}
@@ -1359,7 +1359,7 @@
 |12/03|150|[[150日目 花屋『ヴァルピナス』 46日目 なんか素材が必要みたいだね…>>https://www.twitch.tv/videos/2947877671]]|[[&font(#DA1725){&icon_fa(fa fa-youtube-play)}>>https://www.youtube.com/watch?v=cKH7hKe4hNA]]|花屋全員起床、素材アプデ|
 |12/04|151|[[151日目 花屋『ヴァルピナス』 47日目 花屋なのか炭鉱夫なのか探偵なのか…>>https://www.twitch.tv/videos/2948781443]]|[[&font(#DA1725){&icon_fa(fa fa-youtube-play)}>>https://www.youtube.com/watch?v=MPhqpwjLFoI]]|砂金洗い、故カイキの話（NOVA、餡、NOLIMIT）￤後半別ゲーム|
 |12/05|152|[[152日目 花屋『ヴァルピナス』 48日目 世はまさに金鉱時代>>https://www.twitch.tv/videos/2949760044]]|[[&font(#DA1725){&icon_fa(fa fa-youtube-play)}>>https://www.youtube.com/watch?v=v5GSjM3DWic]]|宇佐卓に共有、ジト村と砂金|
-|12/06|153|[[153日目 花屋『ヴァルピナス』 49日目 カイキの葬式>>https://www.twitch.tv/videos/2950895786]]|[[&font(#DA1725){&icon_fa(fa fa-youtube-play)}>>https://www.youtube.com/watch?v=3dRlLLKlMf0]]|カイキ葬儀、まる救出|
+|12/06|153|[[153日目 花屋『ヴァルピナス』 49日目 カイキの葬式>>https://www.twitch.tv/videos/2950895786]]|[[&font(#DA1725){&icon_fa(fa fa-youtube-play)}>>https://www.youtube.com/watch?v=3dRlLLKlMf0]]|まるﾉｰﾘﾐ無線、ﾀﾞｲﾋﾞﾝｸﾞ、砂金、ジト村の恋愛模試、カイキ葬儀、まる救出|
 
 #table_sorter{even=#f7f7f7,odd=fff}}
 #endregion(12月)
@@ -1413,8 +1413,8 @@
 #table_autoincrement(){start=1,label=#}
 #endregion
 //
-***2026年11月～
-#region(開く,open)閉じる
+***2026年11月
+#region(開く)閉じる
 #table_style(head=center:#88ccff){投稿日=right,#=center}
 |~投稿日|~動画タイトル|~配信日|~備考|h
 |11/02|[[『DEPにうさたくを紹介』した結果…また不和が生まれそうになってしまう>>https://www.youtube.com/watch?v=Bxrl4rQIh4s]]|26/10/29||
@@ -1433,15 +1433,24 @@
 |11/29|[[『久々の小峯さん』新しい客船強盗を小峯さんに聞いて気になってしまうぱちまる>>https://www.youtube.com/watch?v=CxB2db5qAlU]]|26/11/27||
 |11/29|[[『ろぎあの占い』当たりすぎて占いにドパるヴァルピナス(花屋)>>https://www.youtube.com/watch?v=HWUy9V2uFCs]]|26/11/28||
 |11/30|[[『山田カイキ死亡？』まるになんと声をかけていいかわからないぱちお…>>https://www.youtube.com/watch?v=2FNoWUzVlbU]]|26/11/29||
+#table_sorter{even=#F7F7F7,odd=fff}
+#table_autoincrement(){start=24,label=#}
+#endregion
+//
+***2026年12月
+#region(開く,open)閉じる
+#table_style(head=center:#88ccff){投稿日=right,#=center}
+|~投稿日|~動画タイトル|~配信日|~備考|h
 |12/03|[[『爆速アキネーター』元警察と元ギャングの本領が発揮された場面>>https://www.youtube.com/watch?v=Vr4CfEb5EAQ]]|26/12/02||
 |12/03|[[『ノヴァに復讐？』山田カイキの件でまるをメンケアするぱちお>>https://www.youtube.com/watch?v=BgqMuqsZb9o]]|26/12/02||
 |12/04|[[『最高の空気感』ヴァルピナス全体会議で近況報告をしあったらとんでもない事実が発覚した！？>>https://www.youtube.com/watch?v=I1V-DBE4OuI]]|26/12/03||
 |12/05|[[『れりあがお疲れモード』ノアチェンが帰国して大変そうなDEPをなんとか支えたいヴァルピナス>>https://www.youtube.com/watch?v=_W-iTJPYU80]]|26/12/03||
 |12/06|[[『セイジを止める』鉄砲玉になろうとしていたセイジにたまたま声をかけるぱちお>>https://www.youtube.com/watch?v=NcEQ8ItiUyk]]|26/12/04||
 |12/06|[[『カイキがムカつく』怒りをどこに向けていいかわからないまる>>https://www.youtube.com/watch?v=FvCYsUp61P0]]|26/12/05||
+|12/07|[[『全てはまるの為』まるを奪還するためノーリミと共闘するヴァルピナス>>https://www.youtube.com/watch?v=9G-adx-GbO0]]|26/12/06||
 
 #table_sorter{even=#F7F7F7,odd=fff}
-#table_autoincrement(){start=24,label=#}
+#table_autoincrement(){start=40,label=#}
 #endregion
 //
 //|2026/05/23|[[エスタークと泥酔大事件を起こした赤城煉にぱちおから大説教するの巻>>https://www.youtube.com/watch?v=6IFn0_TTfkc]]||非公開
