@@ -27,4 +27,13 @@
 
 //|mm/dd|n|[[配信タイトル>ここに配信URLを入力]]||
 #table_sorter{even=#fff5fb,odd=fff}
+#endregion
+
+#region(12月,open)12月
+#table_style(head=center:#ffcfe4){配信日=right,day=right}
+|~月日|~day|~アーカイブ|~備考|h
+|12/5|5|&icon_fa(fa-brands fa-twitch)[[自分の数字見られたら死ぬゲーム w/色んな人>https://www.twitch.tv/videos/2949793675?t=5h27m44s]]||
+
+//|mm/dd|n|[[配信タイトル>ここに配信URLを入力]]||
+#table_sorter{even=#fff5fb,odd=fff}
 #endregion
