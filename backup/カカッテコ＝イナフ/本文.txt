@@ -1,7 +1,6 @@
 *&font(25,#dda0dd){&font(30,#da70d6){プ}ロフィール &icon_fa(fa fa-user)}
 #slide_img(auto=5,position=left,width=290,height=516)
-{カカッテコ＝イナフマスクなし.png,カカッテコ＝イナフマスクなし上半身.png,カカッテコ＝イナフ_初期.jpeg,}
-|&image(漆黒の両翼.jpg,y=400,x=533)|
+{カカッテコ＝イナフマスクなし.png,カカッテコ＝イナフマスクなし上半身.png,カカッテコ＝イナフ_初期2.jpeg,}|&image(漆黒の両翼.jpg,y=400,x=533)|
 
 //ここからプロフィール
 #table_style(head=#da70d6:#fffafa){}
@@ -175,8 +174,24 @@
 #endregion
 }
 //交友関係作成中。(2026-07-17-tama31)
+
 *&font(25,#dda0dd){&font(30,#da70d6){ギ}ャラリー &icon_fa(fa fa-camera)}
+#include(カカッテコ＝イナフ/ギャラリー1)
+#co(){
 **アルバム
+#region(玖雲,open)玖雲
+#table_style(head=#da70d6:#FFF:center){}
+|&blankimg(玖雲新アジトにて集合写真20261107.png,y=250,x=444)|
+|~玖雲新アジトにて集合写真20261107&br()&size(11)|
+#table_style(head=#da70d6:#FFF:center){}
+|&blankimg(玖雲集合写真20260731-1.jpg,y=250,x=444)|&blankimg(玖雲集合写真20260731-2.jpg,y=250,x=444)|
+|~玖雲集合写真20260731-①&br()&size(11)|~玖雲集合写真20260731-②&br()&size(11)|
+#table_style(head=#da70d6:#FFF:center){}
+|&blankimg(玖雲初集合写真202604.png,y=250,x=375)|
+|~玖雲初めての集合写真&br()&size(11)|
+#endregion(玖雲)
+
+#region(イベント等,close)イベント等
 #table_style(head=#da70d6:#FFF:center){}
 |&blankimg(VHOTEL_OPEN記念写真.png,y=250,x=444)|&blankimg(V HOTEL、VERTEX懇親会.jpg,y=250,x=444)|
 |~VHOTEL　OPEN記念集合写真&br()&size(11)|~V HOTEL / VERTEX懇親会&br()&size(11)|
@@ -186,17 +201,9 @@
 #table_style(head=#da70d6:#FFF:center){}
 |&blankimg(M-1GP_MBMチーム.jpg,y=250,x=444)|&blankimg(M-1GP_MBMチーム打ち上げ.jpg,y=250,x=440)|
 |~M-1GP MBMチーム&br()&size(11)|~M-1GP MBMチーム打ち上げ&br()&size(11)|
+#endregion(イベント等)
 
-
-#region(玖雲,close)玖雲
-#table_style(head=#da70d6:#FFF:center){}
-|&blankimg(玖雲集合写真20260731-1.jpg,y=250,x=444)|&blankimg(玖雲集合写真20260731-2.jpg,y=250,x=444)|
-|~玖雲集合写真20260731-①&br()&size(11)|~玖雲集合写真20260731-②&br()&size(11)|
-|&blankimg(玖雲初集合写真202604.png,y=250,x=375)|
-|~玖雲初めての集合写真&br()&size(11)|
-#endregion(玖雲)
-
-#region(ペット,open)ペット
+#region(ペット,close)ペット
 #table_style(head=#da70d6:#FFF:center){}
 |&blankimg(【じぇぺ】カカッテコ＝イナフ画じぇぺ.png,y=250,x=444)|&blankimg(【じぇぺ】アクキー.png,y=250,x=250)|
 |~【じぇぺ】カカッテコ＝イナフ画じぇぺ&br()&size(11)|~【じぇぺ】アクキー&br()&size(11)|
@@ -217,8 +224,11 @@
 
 #region(変装　※ネタバレ注意,close)変装
 #table_style(head=#da70d6:#FFF:center){}
-|&blankimg(プリ宮ズン太郎.png,y=356,x=200)|&blankimg(ハンター漆黒の両翼あり.png,y=356,x=200)|
-|~プリ宮ズン太郎&br()&size(11)|~ハンター&br()&size(11)|
+|&blankimg(NOVA禊体験中スーツ.png,y=356,x=200)|
+|~NOVA禊体験中スーツ&br()&size(11)|
+#table_style(head=#da70d6:#FFF:center){}
+|&blankimg(紫スーツ.png,y=356,x=200)|&blankimg(正装紫202609.png,y=356,x=200)|&blankimg(プリ宮ズン太郎.png,y=356,x=200)|&blankimg(ハンター漆黒の両翼あり.png,y=356,x=200)|
+|~紫スーツ&br()&size(11)|~正装紫&br()&size(11)|~プリ宮ズン太郎&br()&size(11)|~ハンター&br()&size(11)|
 #table_style(head=#da70d6:#FFF:center){}
 |&blankimg(yakuza.png,y=356,x=200)|&blankimg(9C.jpg,y=356,x=200)|&blankimg(チョコミント伯爵.png,y=356,x=200)|&blankimg(バケモノ.png,y=356,x=200)|
 |~ヤクザ&br()&size(11)|~玖雲戦闘服&br()&size(11)|~チョコミント伯爵&br()&size(11)|~バケモノ&br()&size(11)|
@@ -230,9 +240,12 @@
 |~&br()&size(11)|~ドラゴン仙人&br()&size(11)|~犯罪服えいむくん&br()&size(11)|~初指名手配逃走用くまさん&br()&size(11)|
 #endregion(変装)
 
-
+#region(タトゥー,open)タトゥー
+（準備中）
+#endregion(タトゥー)
 //#table_style(head=#da70d6:#FFF:center){}|&blankimg(ここに画像ファイル,y=250,x=444)|~ここにタイトル&br()&size(11)|
 //基本16:9を使用
+}
 *&font(25,#dda0dd){&font(30,#da70d6){エ}ピソード &icon_fa(fa fa-book-open-reader)}
 &color(#da70d6){&bold(){一行からでもエピソード募集中です！}}
 
