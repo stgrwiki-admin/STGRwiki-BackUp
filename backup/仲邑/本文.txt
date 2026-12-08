@@ -1,15 +1,14 @@
 *プロフィール
-//&image(ここに画像のURLを入力,y=400)
+&image(仲邑_初期服.jpeg,y=400)
 
-//ここからプロフィール
-#table_style(head=#E6E6FA:#666666){}
+#table_style(head=#A61C1D:#fff){}
 |~名前|~&icon_fa(fa fa-user)|&ruby(なかむら){仲邑}|
 |~出身地|~&icon_fa(fa fa-location-dot)|　|
 |~誕生日|~&icon_fa(fa fa-cake-candles)|&co(){yyyy年mm月dd日 (&countup(yyyy/mm/dd,y)歳)}|
 |~転入日|~&icon_fa(fa fa-plane-arrival)|2026年10月22日 (&countup(2026/10/22,yd)経過)|
 |~職業|~&icon_fa(fa-solid fa-building-columns)|&co(){▶︎非表示　&small(){職種}【[[職業]]】&small(yyyy/mm/dd〜)　◀}|
 |~所属|~&icon_fa(fa fa-users)|　|
-|~TwiX|~&icon_fa(fa fa-twitter fa-flip-horizontal fa-fw)|@　|
+|~TwiX|~&icon_fa(fa fa-twitter fa-flip-horizontal fa-fw)|@nakamura|
 |~レーサー名|~&icon_fa(fa fa-car)|　|
 |~電話番号|~&icon_fa(fa fa-phone)|(999)999-9999|
 |BGCOLOR(#f299c5):~プレイヤー|BGCOLOR(#f299c5):~&icon_fa(fa fa-microphone-lines)|ちゃげぽよ。|
@@ -38,7 +37,7 @@
 **2026年
 ***10月
 #region(開く,open)&bold(){閉じる}
-****10/22 [[タイトル>>ＵＲＬ]]
+****10/22 [[DAY1 ？？？>>https://www.youtube.com/live/Qc14I4VmXbw?si=Az_MqrsCCC4dkksk]]
 #region(開く,close)閉じる
 -エピソード募集中
 #endregion(21日)
@@ -65,7 +64,8 @@
 #region(開く,open)
 #table_style(head=center:#E6E6FA){配信日=right,#=center}
 |~配信日|~#|~配信タイトル|~備考|h
-|mm/dd|1|[[タイトル>>ＵＲＬ]]||
+|10/22|1|[[DAY1 ？？？>>https://www.youtube.com/live/Qc14I4VmXbw?si=Az_MqrsCCC4dkksk]]||
+|11/18|1|[[DAY2 地獄の沙汰も金次第>>https://www.youtube.com/live/VKV-25yrBBk?si=Hc6HJkCD3JLQfsDf]]||
 //|mm/dd|n|[[タイトル>>ＵＲＬ]]||
 #table_sorter{even=#F7F7F7,odd=fff}
 #endregion
