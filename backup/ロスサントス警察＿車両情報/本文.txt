@@ -504,6 +504,7 @@
 #size(90%){{{#table_style(head=#4169e1:#ffffff){名称=b,車種=right,特徴=right,#=center}
 #table_filter(){名称=show,車種=hide,実装日=show,価格=show,特徴=show,備考=hide}
 |~名称|~車種|~実装日|~価格|~特徴|~備考|h
+|Police Maverick NC|ヘリコプター|2026/12/09|-|サーマル無し||
 
 //|名称|車種|yyyy/mm/dd|価格|特徴||
 #table_sorter(){even=#F7F7F7,odd=#FFFFFF}

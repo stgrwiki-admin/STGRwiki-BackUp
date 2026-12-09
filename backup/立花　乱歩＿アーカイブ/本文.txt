@@ -344,7 +344,7 @@
 #table_sorter{even=#FFF7EB,odd=#FFF}
 #table_autoincrement(){label=Day,start=8}
 #endregion
-***&color(#8d6449){●}5月〜(Day11〜)
+***&color(#8d6449){●}5月〜12月(Day11〜)
 #region(開く)
 #table_style(head=center:#8d6449:#fff)
 |~配信日|~配信タイトル|~関連動画|~累計|~備考|h
@@ -354,17 +354,18 @@
 |07/22|[[&font(#DA1725){&icon_fa(fa-brands fa-youtube)YouTube}>>https://www.youtube.com/live/atxhoTYHdUE]]「また歳を取るらしいSWATﾒｰﾝ」||159日目||
 |11/06|[[&font(#DA1725){&icon_fa(fa-brands fa-youtube)YouTube}>>https://www.youtube.com/live/oM8fDg3Nlv4]]「本当に何も知らないSWATﾒｰﾝ」||160日目||
 |11/27|[[&font(#DA1725){&icon_fa(fa-brands fa-youtube)YouTube}>>https://www.youtube.com/live/iBL-f_Ay540]]「ふらっと出勤SWATﾒｰﾝ」||161日目||
+|12/09|[[&font(#DA1725){&icon_fa(fa-brands fa-youtube)YouTube}>>https://www.youtube.com/live/_jog6-kI1rQ]]「ご機嫌いかがですかSWATﾒｰﾝ」||162日目||
 
 #table_sorter{even=#FFF7EB,odd=#FFF}
 #table_autoincrement(){label=Day,start=11}
 #endregion
 //
 #co{
-***&color(#8d6449){●}8月(Day●〜)
+//***&color(#8d6449){●}8月(Day●〜)
 #region(開く,open)
 #table_style(head=center:#8d6449:#fff)
 |~配信日|~配信タイトル|~関連動画|~累計|~備考|h
-//|mm/dd|[[&font(#DA1725){&icon_fa(fa-brands fa-youtube)YouTube}>>URL]]「タイトルSWATﾒｰﾝ」||dd日目||
+|mm/dd|[[&font(#DA1725){&icon_fa(fa-brands fa-youtube)YouTube}>>URL]]「タイトルSWATﾒｰﾝ」||dd日目||
 #table_sorter{even=#FFF7EB,odd=#FFF}
 #table_autoincrement(){label=Day,start=●}
 #endregion

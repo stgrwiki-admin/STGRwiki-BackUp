@@ -40,7 +40,9 @@
 -ロスサントスに来る前、アルバイトで自動販売機補充用トラックにドリンクを補充するバイトをしたことがある
 -2026/03/11 [[Wizardry Works]]の建築士に就職。天職としてどハマリ。
 --建物の間取り制作のほかハウジングでの装飾依頼も受け付けている。
-***建築・内装依頼一覧
+
+&font(b,16px,#444){建築・内装依頼一覧}
+***2026年
 #region(開く)
 #size(90%){{{#table_filter(){番地=show,備考=show,施工料金=hide}
 #table_style(head=#EDD5BE){建築士=b:center,ハウジング=b:center,進捗状況=center,番地=center,依頼者/所有者=b,完成画像=center}
@@ -93,8 +95,28 @@
 完成画像 ▶︎ &image(画像名,x=200)
 }
 #endregion
-#size(50%){　}
-#region(建築物件画像)建築物件画像
+***2027年
+#region(開く)
+#size(90%){{{#table_filter(){番地=show,備考=show,施工料金=hide}
+#table_style(head=#EDD5BE){建築士=b:center,ハウジング=b:center,進捗状況=center,番地=center,依頼者/所有者=b,完成画像=center}
+|~依頼者/所有者|~建築士|~ハウジング|~進捗状況|~番地|~建物種別|~備考|~施工料金|CENTER:~完成画像|MIDDLE:CENTER:~&font(#DA1725){&icon_fa(fa-brands fa-youtube)}|
+
+#table_autoincrement(){label=No,start=1}}}}
+
+//
+#co{
+|[[名前or組織代表者]]|　|-|施工中|-|種別|備考|-|||
+
+|[[名前]]|〇|-|施工済|-|種別|備考|-||[[&font(#DA1725){YouTube}>>リンク]]|
+
+[[&font(#DA1725){YouTube}>>URL]]
+
+完成画像 ▶︎ &image(画像名,x=200)
+}
+#endregion
+
+***建築物件画像
+#region(一覧)
 |&image(https://img.atwiki.jp/streamergta5/attach/3486/26363/%E9%96%83%E5%85%89%E5%AF%BA_%E3%83%86%E3%83%A9%E3%82%B9%E4%BB%98%E3%81%8D%E3%83%AF%E3%83%B3%E3%83%AB%E3%83%BC%E3%83%A0.jpg,x=300)|&image(https://img.atwiki.jp/streamergta5/attach/3486/26364/%E9%96%83%E5%85%89%E5%AF%BA_%E3%83%A9%E3%82%A4%E3%83%96%E3%83%8F%E3%82%A6%E3%82%B9.jpg,x=300)|
 |テラス付きワンルーム|ライブハウス|
 |&image(https://img.atwiki.jp/streamergta5/attach/3486/26365/%E9%96%83%E5%85%89%E5%AF%BA_%E3%82%AB%E3%83%95%E3%82%A7.jpg,x=300)|&image(https://img.atwiki.jp/streamergta5/attach/3486/26366/%E9%96%83%E5%85%89%E5%AF%BA_2LDK.jpg,x=300)|

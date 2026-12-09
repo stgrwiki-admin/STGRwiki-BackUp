@@ -958,6 +958,7 @@
 ----
 //------------------------------------------------------------------------------------------
 #areaedit()
+//2026/12/09 23:56:21変更点差分が全行差分表示になっていますが、7001のみ編集しました。
 ***&aname(7001,option=nolink){7001}
 #region(詳細,open)
 #table_filter(){オーナー=show,グループ経営=show,購入方法=hide,経営権購入日=hide,経営権失効日=hide,備考=hide}
@@ -973,22 +974,19 @@
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[星ノ　みこ]]|2026/07/30|yyyy/mm/dd||
 |[[grow]]|2026/07/30|yyyy/mm/dd||
-|[[時不知　鮭雄]]|2026/07/30|yyyy/mm/dd|アルバイト|
-|[[小此木　ナカバ]]|2026/08/19|yyyy/mm/dd||
-|[[呂色　いろ]]|2026/08/19|yyyy/mm/dd|アルバイト|
 |[[毒多　博士]]|2026/09/06|yyyy/mm/dd||
-|[[さとう]]|2026/09/12|yyyy/mm/dd|アルバイト|
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -998,7 +996,20 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
-//***退職者
+***退職者
+#region(開く)閉じる
+#table_filter(){就職日=hide,最終出勤日=hide,備考=show}
+#table_style(head=#E0E0E0)
+|~名前|~就職日|~最終出勤日|~備考|h
+|[[時不知　鮭雄]]|2026/07/30|yyyy/mm/dd|アルバイト|
+|[[小此木　ナカバ]]|2026/08/19|yyyy/mm/dd||
+|[[呂色　いろ]]|2026/08/19|yyyy/mm/dd|アルバイト|
+|[[さとう]]|2026/09/12|yyyy/mm/dd|アルバイト|
+//|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#table_autoincrement(){label=No.}
+//26/12/05 人員整理
+#endregion
 #co{
 //***商品情報
 //****商品一覧
