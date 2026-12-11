@@ -1,7 +1,6 @@
 *プロフィール
-//&image(ここに画像のURLを入力,y=400)
+&image(明内　あける_初期服.jpeg,y=400)
 
-//ここからプロフィール
 #table_style(head=#E6E6FA:#666666){}
 |~名前|~&icon_fa(fa fa-user)|&ruby(あけない){明内}　&ruby(あける){あける}|
 |~出身地|~&icon_fa(fa fa-location-dot)|日本|
@@ -11,7 +10,7 @@
 |~所属|~&icon_fa(fa fa-users)||
 |~TwiX|~&icon_fa(fa fa-twitter fa-flip-horizontal fa-fw)||
 |~レーサー名|~&icon_fa(fa fa-car)||
-|~電話番号|~&icon_fa(fa fa-phone)|(999)999-9999|
+|~電話番号|~&icon_fa(fa fa-phone)|(907)142-4857|
 |BGCOLOR(#eee):~プレイヤー|BGCOLOR(#eee):~&icon_fa(fa fa-address-card-o fa-fw)|宵吸あけル|
 |BGCOLOR(#eee):~告知等|BGCOLOR(#eee):~&icon_fa(fa fa-bullhorn)|&font(#000){&icon_fa(fa-brands fa-square-x-twitter fa-fw)} [[&font(#000){X (旧Twitter)}>>https://x.com/YokyuAkeru?s=20]]|
 |BGCOLOR(#eee):~配信場所|BGCOLOR(#eee):~&icon_fa(fa fa-gamepad)|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[&font(#DA1725){YouTube}>>https://www.youtube.com/@YokyuAkeru]]|
@@ -53,6 +52,7 @@
 #table_style(head=center:#E6E6FA){配信日=right,#=center}
 |~配信日|~#|~配信タイトル|~備考|h
 |12/09|1|[[DAY1 はじめまして、明内(あけない)あけるです。>>https://www.youtube.com/live/AM6RlLzlWJg?si=EBa8Xg9KVIaaLx5k]]||
+|12/10|2|[[DAY2 生きるためには仕事をしなくちゃ>>https://www.youtube.com/live/lK1nyS94LTs?si=HF35EYHF-19oPid9]]||
 //|mm/dd|n|[[タイトル>>ＵＲＬ]]||
 #table_sorter{even=#F7F7F7,odd=fff}
 #endregion

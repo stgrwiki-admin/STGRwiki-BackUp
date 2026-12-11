@@ -1,12 +1,11 @@
-#slide_img(auto=4,position=left,width=640,height=480){わざとじゃないもん_アーティスト写真1.png,わざとじゃないもん_アーティスト写真2.png}
+#slide_img(auto=4,position=left,width=450,height=300){わざとじゃないもん_アーティスト写真1.png,わざとじゃないもん_アーティスト写真2.png}
 
 #marquee(⋆⑅˚₊𓆩　もし生まれ変わったって 私が良いもん .ᐟ　𓆪⋆⑅˚₊,size=26,alternate,color=#ff66a3,bgcolor=#fff,right)
 
 #table_style(head=#111:#fff){}
-
 |~グループ名|~&space()&icon_fa(fa fa-music)&space()|&font(b,#444){&ruby(){わざとじゃないもん！}}|
 |~業種|~&space()&icon_fa(fa fa-tag)&space()|アイドルグループ|
-|~デビュー日|~&space()&icon_fa(fa fa-flag)&space()|2026年08月09日&space()&small(){（&countup(2026/08/09,yd)経過）}&co(){※countupは設立日の1日前に設定}&br()夏フェス|
+|~デビュー日|~&space()&icon_fa(fa fa-flag)&space()|2026年08月09日(夏フェスデビュー)&space()&small(){(&countup(2026/08/09,yd)経過)}&co(){※countupは設立日の1日前に設定}|
 |~メンバー|~&icon_fa(fa fa-solid fa-users)|3名|
 |~プロデューサー|~&icon_fa(fa fa-user)|[[灰部理　秀人]]|
 |~TwiX|~&icon_fa(fa fa-mobile)|@wazamon|
@@ -21,11 +20,8 @@
 
 #region(目次を開く,open)目次
 #contents(fromhere=true,level=2)
-
 #endregion
-
-&image(monster.png)
-
+&image(monster.png,width=450,height=300)
 *&font(#FFFFFF){⊹ ࣪ ˖ ꒰ঌ} &font(#ccf8ff){基}本情報
 -[[灰部理　秀人]]プロデュースの破天荒でクセのある女の子住民で結成されたロックアイドルグループ。『てんし』ちゃん、『あくま』ちゃん、『もんすたあ』ちゃんの三人組。
 -略称は「わざもん」
@@ -46,7 +42,6 @@
 -灰部理P曰く、わざもんの第一章はメンバー集めからデビューまで。第二章はデビュー以降目標にしていた11/20のワンマンライブまで。きっとまだ誰も予想できていない第三章が始まる･･･！？
 |メンバーが口にした次の目標･･･ 『目指すは武道館！！』 &br()もんすたあちゃんの野望はさらに"TIF（TOKYO IDLE FESTIVAL）" "THE 1ST TAKE"出演･･･??!|
 -Pが経理担当をして細かく収支を残している。スタートから３ヶ月ずっと赤字が続いていたが、ワンマンライブを経てついに黒字になった。
-
 ***What's Next？【今後の予定】
 |11/21新曲『未完成のお話』ライブバージョン公開。後日MVも製作、発表予定|
 |クリスマスに向けたシーズン曲『そろそろクリスマス』完成。ライブに向けて準備中|
@@ -54,8 +49,6 @@
 |【夢の世界：12月30日】冬コミにてわざもんCD発売決定！&br()12月30日東地区 “Ｈ”ブロック－03ab (東７ホール)「桃＋出張所」&br()Pともんすたあちゃんがいます！|
 |あくまちゃん提案の市民共感ソングが次に来る予感|
 |まだまだ構想段階：タレントとしてバラエティ番組出演できたらいいな？！&br()Pが精一杯まさこちゃんと企画の話をしている|
-
-
 
 #right(){&link_up(🔝ページTOPへ)}
 *&font(#FFFFFF){⊹ ࣪ ˖ ꒰ঌ} &font(#ccf8ff){関}係者・組織
@@ -71,7 +64,6 @@
 //
 //備考の補足：2026年8月7日のロスラジで灰部理プロデューサーがメンバー紹介をした時のコメントより引用
 #endregion
-
 ***スタッフ
 #region(開く,open)
 #table_style(head=center:#111:#FFF){名前=bold}
@@ -80,16 +72,15 @@
 #table_sorter{head=#bbc8e6,even=#f7f7f7,odd=#fff}
 #table_autoincrement(){label=No.}
 #endregion
-
 ***協力者
 #region(開く,open)
 #table_style(head=center:#111:#FFF)
 |~名前|~関係|~備考|h
 |[[ボクジュール　すずり]]|ロゴ作成||
 |[[町田　ジョアンナ]]|振付|わざとじゃないもん！／いぎありっ!!（あくま・ねずみさんと共作）／未完成のお話|
+|[[ねずみさん]]|振付|結婚の賛否歌／いぎありっ!!（あくま・町田ジョアンナと共作）|
 |[[ダミ　アン]]|グッズ作成||
 |[[大　川]]|アーティスト写真撮影||
-|[[ねずみさん]]|振付|結婚の賛否歌／いぎありっ!!（あくま・町田ジョアンナと共作）|
 |[[B　ルモッチェ]]|マネージャー|営業担当：チケット販売の手伝いで機動力の高さと営業能力を見せ、&br()チームわざもんに必要な人材だとPからも能力を評価された。&br()どれだけ参加できるか未知数だが事実上のマネージャー位置に。&br()ルモッチェ本人は"非公式マネージャー"を名乗っている。|
 #table_sorter{head=#bbc8e6,even=#f7f7f7,odd=#fff}
 #table_autoincrement(){label=No.}
@@ -106,9 +97,6 @@
 #table_autoincrement(){label=No.}
 #endregion
 }
-
-
-
 *&font(#FFFFFF){⊹ ࣪ ˖ ꒰ঌ} &font(#ccf8ff){楽}曲
 #region(開く,open)
 #table_filter(){No.=show,曲名=show,リリース日=show,備考=show}
@@ -131,8 +119,6 @@
 //
 #endregion
 
-
-
 #right(){&link_up(🔝ページTOPへ)}
 *&font(#FFFFFF){⊹ ࣪ ˖ ꒰ঌ} &font(#ccf8ff){イ}ベント
 ***2026年
@@ -146,6 +132,7 @@
 |2026/10/30(金)23:30～|[[わざとじゃないもん！>https://w.atwiki.jp/streamergta5/pages/3782.html]]|市役所前でゲリラライブ|デビュー曲「わざとじゃないもん！」、3曲目「いぎありっ！」を披露|　|
 |2026/11/08(日)23:00～|[[モンスターハウスプロダクション]]|モンプロ主催『L!F』|デビュー曲「わざとじゃないもん！」、3曲目「いぎありっ！」を披露|　|
 |2026/11/20(金)23:00〜|[[わざとじゃないもん！>https://w.atwiki.jp/streamergta5/pages/3782.html]]|1st One-man live「未完成のお話」|デビュー曲「わざとじゃないもん！」、2曲目「結婚の賛否歌」、3曲目「いぎありっ！」、4曲目「未完成のお話」を披露|※当日スタッフ&openclose2(show=8名){&br()&small(){[[トウユン>>トウ　ユン]]、[[豆やん>>豆　やん]]、[[ダミアン>>ダミ　アン]]、[[日々]]、[[イチカ>>イチカ　ウィルキンズ]]、[[じぇいのすけ>>神田　じぇいのすけ]]、[[銭形>>銭形　やいち郎]]、[[さぽ>>天田　さぽ]]}}|
+|2026/12/11(金)24:00〜|[[わざとじゃないもん！>https://w.atwiki.jp/streamergta5/pages/3782.html]]|わざもんMVお披露目会|4曲目「未完成のお話」MV披露、5曲目「そろそろクリスマス」、デビュー曲「わざとじゃないもん！」を披露||
 //|MIDDLE:mm/dd|MIDDLE:イベント名|出演者|エピソード・備考|
 //|MIDDLE:mm/dd|MIDDLE:イベント名|出演者|エピソード・備考|
 //|MIDDLE:mm/dd|MIDDLE:イベント名|出演者|エピソード・備考|
@@ -154,9 +141,6 @@
 //
 //
 #endregion
-
-
-
 *&font(#FFFFFF){⊹ ࣪ ˖ ꒰ঌ} &font(#ccf8ff){グ}ッズ
 ***商品情報
 #Region(▶開く,open)▼閉じる
@@ -181,8 +165,6 @@
 |drink|&image(わざもんドリンク_あくま.png,y=50)|わざもんドリンク/あくま|ガチャ商品|2026/11/20|わざとじゃないもん！あくまのオリジナルドリンク||
 |drink|&image(わざもんドリンク_てんし.png,y=50)|わざもんドリンク/てんし|ガチャ商品|2026/11/20|わざとじゃないもん！てんしのオリジナルドリンク||
 |drink|&image(わざもんドリンク_もんすたぁ.png,y=50)|わざもんドリンク/もんすたあ|ガチャ商品|2026/11/20|わざとじゃないもん！もんすたあのオリジナルドリンク||
-
-
 #table_sorter{head=#bbc8e6,even=#f7f7f7,odd=#fff}
 #table_autoincrement(){label=No.}
 #EndRegion
@@ -197,15 +179,11 @@
 &icon_fa(fa-solid fa-gift) = Random
 }
 
-#region(☆各グッズ画像☆,open)&bold(){☆各グッズ画像☆}
+#region(☆各グッズ画像☆,open)&bold(){☆各グッズ画像☆}  ※クリックで拡大
 |&blankimg(わざもんアクキー1.png,y=150)|&blankimg(わざもんキメラぬい1.png,y=150)|&blankimg(わざもんペンラてんしvr1.png,y=150)|
 |わざもんアクキー|わざもんキメラぬい|わざもんペンライト|
 
-※クリックで拡大
 #endregion
-
-
-
 #right(){&link_up(🔝ページTOPへ)}
 *&font(#FFFFFF){⊹ ࣪ ˖ ꒰ঌ} &font(#ccf8ff){歴}史
 ***2026年
@@ -230,9 +208,6 @@
 
 #table_sorter{head=#bbc8e6,even=#f7f7f7,odd=#fff}
 #endregion
-
-
-
 *&font(#FFFFFF){⊹ ࣪ ˖ ꒰ঌ} &font(#ccf8ff){わ}ざもんコラボ
 #region(開く,open)
 #table_style(head=center:#111:#FFF)
@@ -247,6 +222,5 @@
 //
 //
 //間違っていたり、加筆が必要であればお願いいたします
-
 
 #right(){&link_up(🔝ページTOPへ)}

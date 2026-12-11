@@ -18,11 +18,10 @@
 -ロスサントスで『１番かわいいアイドル🎤✨』を目指す。
 -ユニット名の由来は、「め」い、「れ」ん、「に」と、「く」しゅり、「す」てやま、と各メンバーの名前の一文字目を取っている。
 
-**&font(30px,#ff1493){関}係者・組織
+*&font(30px,#ff1493){関}係者・組織
 //最初期の加入日についてはTwiXで正式に稼働を発表した日を基準にしています
 ***メンバー
 #region(開く,open)
-#table_filter(){加入日=hide}
 #table_style(head=#ffebf1){名前=bold,担当カラー=center}
 |~名前|~加入日|~担当カラー|~備考|h
 |[[萌愛　くしゅり]]|2026/03/26|ピンク|リーダー|
@@ -34,16 +33,15 @@
 #table_autoincrement(){label=No.}
 #endregion
 
-***スタッフ
+#co{
+//***スタッフ
 #region(開く,open)
-#table_filter(){加入日=hide}
 #table_style(head=#ffebf1)
 |~名前|~加入日|~役職・関係|~備考|h
-|[[ジョーカー]]|2026/03/26|プロデューサー・演出||
 #table_sorter{even=#fffff5,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
 #endregion
-
+}
 ***協力者
 #region(開く,open)
 #table_style(head=#ffebf1)
@@ -61,6 +59,16 @@
 #table_style(head=#ffebf1)
 |~名前|~関係|~備考|h
 |[[Fashion MiMi]]|アイドル雑誌製作||
+#table_sorter{even=#fffff5,odd=#FFFFFF}
+#table_autoincrement(){label=No.}
+#endregion
+
+***元メンバー・元スタッフ
+#region(開く,open)
+#table_filter(){加入日=hide,脱退日=hide}
+#table_style(head=#ffebf1)
+|~名前|~加入日|~脱退日|~役職・関係|~備考|h
+|[[ジョーカー]]|2026/03/26|2026/12/11|プロデューサー・演出|メンバーとの方向性の違いにより、プロデューサーから退いた|
 #table_sorter{even=#fffff5,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
 #endregion
