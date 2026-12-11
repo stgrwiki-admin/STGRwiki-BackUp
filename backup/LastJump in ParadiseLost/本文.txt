@@ -1,8 +1,8 @@
 //&image(ここに画像のURLを入力,y=300)
-#slide_img(auto=5,width=400,height=300){20251227_twix.jpg,20260105_twix.jpg}
+#slide_img(auto=2,position=left,height=280,width=450){20251227_twix.jpg,20260105_twix.jpg}
 
 //❗️不要な行は削除して使用してください
-#table_style(head=#E0E0E0){}
+#table_style(head=center:#D44C4C:#FFF){名前=bold}
 |~店名|~&icon_fa(fa fa-store)|&color(#6BBFC0){&icon_fa(fa fa-crown)}&ruby( ラストジャンプ){ LastJump} &ruby(イン){in} &ruby(パラダイスロスト){ParadiseLost}（らすぱら）|
 |~業種|~&icon_fa(fa fa-heart fa-flip)|メイドカフェ|
 |~開業日|~&icon_fa(fa fa-flag)|2025年12月27日&space()&small(){（&countup(2025/12/27,yd)経過）}|
@@ -13,22 +13,20 @@
 //|~副社長(副店長)|~&space()&icon_fa(fa-solid fa-user)&space()|&bold(){[[名　前]]}|
 //開業日は正式なものを、市長から店舗を購入した日は基本情報へお願いします
 
-&font(20,#D44C4C){「おかえるなさいませ！お嬢様、ご主人様！」}
+&font(b,20,#D44C4C){「おかえるなさいませ！お嬢様、ご主人様！」}
 
 #region(目次を開く,open)目次
 #contents(fromhere=true,level=2)
 #endregion
 **基本情報
-season1の世界線で[[PARADISE LOST]]を経営していた[[豆乳　ちゃんもも]]がseason2でカエルカフェを居抜きで利用したメイドカフェ「LastJump in ParadiseLost」略して「らすぱら」をオープンした。
-おまじないのカロリーが高いのでスタッフになるべく多く還元する方針（請求割合は店3：スタッフ7）で経営。バレンタインなどの季節限定特別メニュー、おむらいちゅやチェキなどのサービスメニューで経営の安定化を図っている。
+-season1の世界線で[[PARADISE LOST]]を経営していた[[豆乳　ちゃんもも]]がseason2でカエルカフェを居抜きで利用したメイドカフェ「LastJump in ParadiseLost」略して「らすぱら」をオープンした。
+-おまじないのカロリーが高いのでスタッフになるべく多く還元する方針（請求割合は店3：スタッフ7）で経営。バレンタインなどの季節限定特別メニュー、おむらいちゅやチェキなどのサービスメニューで経営の安定化を図っている。
 **従業員情報
 ***従業員
 #region(開く,open)
-#table_style(head=center:#E0E0E0)
+#table_style(head=center:#D44C4C:#FFF){名前=bold}
 |~役職|~名前|~就職日|~備考|h
 |初代メイド長|[[豆乳　ちゃんもも]]|2025/12/27||
-|執事|[[トウ　ユン]]|2025/12/27||
-|メイド|[[日々]]|2025/12/27||
 |執事|[[寝千代　りお]]|2025/12/27||
 |メイド|[[パキ　ち]]|2025/12/27||
 |メイド|[[鳳華　マア]]|2025/12/27||
@@ -37,8 +35,6 @@ season1の世界線で[[PARADISE LOST]]を経営していた[[豆乳　ちゃん
 |メイド|[[チン ソリーヌ>えだまめもん]]|2026/01/31||
 |執事|[[ライジングサン　宗介]]|2026/02/09|メイドは封印|
 |執事|[[福田　明宏]]|2026/06/07||
-
-&image(20260328.png,x=400)
 //|役職|[[名　前]]|yyyy/mm/dd|備考|
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
@@ -46,9 +42,8 @@ season1の世界線で[[PARADISE LOST]]を経営していた[[豆乳　ちゃん
 //
 //従業員の変更があれば「参加者一覧」への反映もお願いします
 //就職日はボスメニューで雇用された日を記入
-
 ***体験
-#region(開く,open)
+#region(開く,close)
 #table_style(head=center:#E0E0E0)
 |~名前|~体験開始日|~備考|h
 |[[ミルキー・ピンク]]|2026/01/04|メイド|
@@ -83,13 +78,14 @@ season1の世界線で[[PARADISE LOST]]を経営していた[[豆乳　ちゃん
 #table_autoincrement(){label=No.}
 #table_sorter{even=#FF7F7,odd=#FFFFFF}
 #endregion
-
 ***退職者
 #region(開く)
 #table_style(head=center:#E0E0E0)
 |~名前|~就職日|~退職日|~備考|h
 |[[平井　善之]]|2025/12/27|2026/01/29|退職後も、おまじないのために出勤している|
 |[[アルタ・スカイブルー]]|2026/01/02|2026/04/26|ルナガレージに就職するために退職|
+|[[トウ　ユン]]|2025/12/27|2026/11/19|[[ラニマ]]で飲食店を開業するために退職|
+|[[日々]]|2025/12/27|2026/12/04|[[ラニマ]]で飲食店を開業するために退職|
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
@@ -100,7 +96,7 @@ season1の世界線で[[PARADISE LOST]]を経営していた[[豆乳　ちゃん
 ***商品一覧
 #region(,open)
 #table_filter(){No.=show,種類=show,価格=show,提供開始日=hide,商品説明=show}
-#table_style(head=center:#E0E0E0){No.=center,価格=right}
+#table_style(head=center:#D44C4C:#FFF){No.=center,価格=right}
 |~種類|~商品名|~価格|~提供開始日|~商品説明|h
 |food|愛が溢れちゃったパンケーキ|3,000|2025年12月27日|あなたへの溢れた愛を、召し上がれ♡|
 |food|にゃんにゃんぱふぇ|3,000|2026年01月09日|一緒ににゃんにゃんしよ…♡|
@@ -119,11 +115,10 @@ season1の世界線で[[PARADISE LOST]]を経営していた[[豆乳　ちゃん
 //レギュラー商品＝店舗に始めから用意されていた商品
 //種類＝food,drink,relax,others など
 #endregion
-
 ***限定商品
 #region(,open)
 #table_filter(){No.=show,種類=show,価格=show,登録者=hide,登録日=hide,提供開始日=hide,商品説明=show}
-#table_style(head=center:#E0E0E0){No.=center,価格=right}
+#table_style(head=center:#D44C4C:#FFF){No.=center,価格=right}
 |~種類|~商品名|~価格|~登録者|~登録日|~提供開始日|~商品説明|h
 |food|らすぱらValentine's day chocolate 2026|5000|[[豆乳　ちゃんもも]]|2026/02/05|2026/02/05|ご主人様、お嬢様に愛をこめて…♡|
 |food|カスタムチョコ|50000|[[豆乳　ちゃんもも]]|-|-|①箱の色②リボンの色③チョコ文字が選べます！|
@@ -131,14 +126,13 @@ season1の世界線で[[PARADISE LOST]]を経営していた[[豆乳　ちゃん
 |food|カスタムマカロン|50000|[[豆乳　ちゃんもも]]|-|-|①マカロンの色②パッケージの文字が選べます！|
 |特殊|イースターチケットどーなちゅセット|0|[[豆乳　ちゃんもも]]|26/04/09|26/04/10|イースターエッグ柄のどーなちゅセットです。豆乳ラテと共にどうぞ♡|
 |food+drink|イースター限定どーなちゅセット|6000|[[豆乳　ちゃんもも]]|26/04/09|26/04/10|イースターエッグ柄のどーなちゅセットです。豆乳ラテと共にどうぞ♡|
-
 //|種類|商品名|価格|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd|説明|
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
 //オリジナル商品＝ボスメニューから登録した商品
 //種類＝food,drink,relax,others など
 #endregion
-//
+
 **メニュー画像
 ***2026年
 #region(開く,open)閉じる
@@ -191,6 +185,7 @@ season1の世界線で[[PARADISE LOST]]を経営していた[[豆乳　ちゃん
 #endregion(2026年 画像一覧)
 
 **沿革／雇用情報
+&image(20260328.png,x=400)
 ***2025年
 #region(開く)
 #table_filter(){関係者・エピソード・備考=show}
@@ -247,8 +242,7 @@ season1の世界線で[[PARADISE LOST]]を経営していた[[豆乳　ちゃん
 //|mm/dd|出来事|関係者|エピソード・備考|
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion(上半期)
-#co{
-//****下半期
+****下半期
 #region(開く,open)
 #table_filter(){関係者・エピソード・備考=show}
 #table_style(head=center:#E0E0E0)
@@ -257,7 +251,6 @@ season1の世界線で[[PARADISE LOST]]を経営していた[[豆乳　ちゃん
 //|mm/dd|出来事|関係者|エピソード・備考|
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
-}
 
 **関連情報
 ***イベント

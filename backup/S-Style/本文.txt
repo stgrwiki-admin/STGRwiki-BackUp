@@ -1,0 +1,87 @@
+//&image(ここに画像のURLを入力,y=300)
+//名称変更等ありましたら編集をお願いいたします。
+
+#table_color(head=#443653:#FFF)
+|~店名|~&icon_fa(fa fa-tag)|&bold(){&ruby(　){S-Style}}|
+|~事業内容|~&icon_fa(fa-solid fa-wrench)|整備工場|
+|~開業日|~&icon_fa(fa fa-flag)|2026年12月dd日&br()&small(){（&countup(2026/12/dd,yd)経過）}|
+|~所在地|~&icon_fa(fa fa-map-marker)|9255番地|
+|~ツナギ|~&icon_fa(fa-solid fa-shirt)||
+|~社長|~&icon_fa(fa-solid fa-user-gear)|[[猪狩　翔太]]|
+|~従業員数|~&icon_fa(fa-solid fa-users)|-名（2026年12月10日付）|
+|~無線番号|~&icon_fa(fa-solid fa-walkie-talkie)|　|
+
+#region(目次を開く,open)目次
+#contents(fromhere=true,level=2)
+#endregion
+
+//■■■■■■■■■■■■■■■■■■■■■■■■■■
+*&font(23px){&font(30px,#BAA4C4){基}本情報 &icon_fa(fa-solid fa-car)}
+-
+
+//■■■■■■■■■■■■■■■■■■■■■■■■■■
+*&font(23px){&font(30px,#BAA4C4){従}業員情報 &icon_fa(fa-solid fa-users)}
+**従業員
+#region(開く,open)
+#table_style(head=center:#443653:#FFF){名前=bold}
+#table_filter(){役職=show,Rank=hide,名前=show,就職日=hide,兼業=show,備考=show}
+|~役職|~Rank|~名前|~就職日|~兼業|~備考|h
+|社長|　|[[猪狩　翔太]]|2026/12/10|||
+//|社員|　|[[羽山　ペティ]]|yyyy/mm/dd|||
+//|社員|　|[[よすみの　かど]]|yyyy/mm/dd|||
+//|社員|　|[[イナ　イロハ]]|yyyy/mm/dd|||
+
+#table_autoincrement(){label=No.,start=1}
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+//従業員の変更があれば「参加者一覧」への反映もお願いします
+#endregion(従業員)
+***退職者
+#region(一覧,close)
+#table_style(head=center:#E0E0E0)
+|~役職|~名前|~就職日|~最終出勤日|~備考|h
+
+#table_autoincrement(){label=#,start=1}
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#endregion
+//
+***職業体験者
+#region(一覧,close)
+#table_style(head=center:#E0E0E0)
+|~名前|~体験開始日|~備考|h
+
+#table_autoincrement(){label=#,start=1}
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#endregion
+
+//■■■■■■■■■■■■■■■■■■■■■■■■■■
+#co{▼▼▼ 非表示 ▼▼▼
+//*&font(23px){&font(30px,#BAA4C4){オ}リジナル商品 &icon_fa(fa-solid fa-burger)}
+//***&underdot(#443653,3px){&size(18){&color(#443653){■} &bold(){販売商品}&space(2)}}
+#region(一覧)
+#table_filter(){説明=show,備考=hide}
+#table_style(head=center:#4C444D:#fff){}
+|~商品名|~説明|~備考|h
+
+#endregion(販売商品)
+▲▲▲ 非表示 ▲▲▲}
+//■■■■■■■■■■■■■■■■■■■■■■■■■■
+//*&font(23px){&font(30px,#BAA4C4){ギ}ャラリー &icon_fa(fa-solid fa-photo-film)}
+//■■■■■■■■■■■■■■■■■■■■■■■■■■
+*&font(23px){&font(30px,#BAA4C4){沿}革 &icon_fa(fa fa-book)}
+***&underdot(#443653,3px){&size(18){&color(#443653){■} &bold(){2026年}&space(2)}}
+#region(開く,open)
+#table_filter(){備考=show}
+#table_style(head=#443653:#FFFFFF:center)
+|~日付|~エピソード|~備考|h
+
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+
+・エピソード募集中
+#endregion(エピソードを閉じる)
+//
+//■■■■■■■■■■■■■■■■■■■■■■■■■■
+//*&font(23px){&font(30px,#BAA4C4){関}連アーカイブ &icon_fa(fa fa-film)}
+//
+//***&underdot(#443653,3px){&size(18){&color(#443653){■} &bold(){ストグラ外 SKE コラボ}&space(2)}}
+
+#right(){&link_up(🔝ページTOPへ)}
