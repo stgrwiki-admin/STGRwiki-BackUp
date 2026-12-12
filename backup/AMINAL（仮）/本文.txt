@@ -1,0 +1,141 @@
+//&image(画像)
+&bold(){◆ 編集者様へ}
+//店舗名が確定次第ページ名の編集を行います。
+（仮）ページのリンク切れを防ぐため、URLリンク( https://w.atwiki.jp/streamergta5/pages/3945.html )の使用をお願いします。
+ [[AMINAL（仮）>https://w.atwiki.jp/streamergta5/pages/3945.html]]
+
+#table_style(head=#C0C0C0){}
+|~店舗名|~&space()&icon_fa(fa fa-utensils)&space()|&bold(){&ruby(アミナル){AMINAL}（仮）}|
+|~開店日|~&space()&icon_fa(fa fa-flag)|&space()yyyyy年mm月dd日&br()&small(){（&countup(yyyy/mm/dd,yd)経過）}&co(){※countupは設立日の1日前に設定}|
+|~業種|~&space()&icon_fa(fa-solid fa-music fa-shake)&space()|ライブステージ併設 飲食店|
+|~所属|~&space()&icon_fa(fa fa-sitemap fa-fw)&space()|[[Lanima>>ラニマ]]／[[玖雲]]|
+|~所在地|~&space()&icon_fa(fa fa-map-marker)&space()|7079番地|
+|~店長|~&space()&icon_fa(fa-solid fa-user-tie)&space()|[[名前]]|
+
+#region(目次を開く,open)目次
+#contents(fromhere=true,level=2)
+#endregion
+//
+*&color(#fff){&icon_fa(fa fa-clipboard-check)} 基本情報
+-
+
+*&color(#fff){&icon_fa(fa fa-group)} 従業員情報
+//━━━━━━━━━━━━━━━━━━━━━━━━━━━
+//
+//　　　　　　　従業員情報
+//
+//━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#table_style(head=#696969:#F9FCFF)
+#table_filter(){就職日=hide,役職=show,備考=show,兼任=hide,配信=show}
+|~名前|~就職日|~役職|~備考|~兼任|~配信|h
+|[[日々]]|yyyy/mm/dd|　||[[玖雲]]／[[Lanima>>ラニマ]]&br()[[渡戸林業]]／[[素材屋連盟]]|&font(#DA1725){&icon_fa(fa fa-youtube-play)}[[&font(#DA1725){YouTube}>>https://www.youtube.com/channel/UC4wkAf2pIPIoO-SmikQHN2A]]&br()&font(#6441A4){&icon_fa(fa fa-twitch)} [[&font(#6441A4){Twitch}>>https://www.twitch.tv/daily009]]|
+//|[[トウ　ユン]]|yyyy/mm/dd|　||[[玖雲]]／[[Lanima>>ラニマ]]|&font(#DA1725){&icon_fa(fa-brands fa-youtube)}[[&font(#DA1725){YouTube}>>https://www.youtube.com/@touyukann]]&br()&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[&font(#6441A4){Twitch} >>https://twitch.tv/touyukan]]|
+//|[[名前]]|yyyy/mm/dd|役職|備考|配信|
+//|[[名前]]|yyyy/mm/dd|役職|備考|配信|
+//|[[名前]]|yyyy/mm/dd|役職|備考|配信|
+#table_autoincrement(){label=No.}
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+//従業員の変更があれば「参加者一覧」への反映もお願いします
+
+//***協力関係
+//
+#co{
+//***職業体験
+#region(開く)
+#size(90%){{{#table_style(head=#696969:#F9FCFF)
+|~名前|~体験開始日|~備考|h
+//|名前|yyyy/mm/dd|備考|
+//|名前|yyyy/mm/dd|備考|
+//|名前|yyyy/mm/dd|備考|
+#table_autoincrement(){label=No.}
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}}}}
+#endregion
+}
+#co{
+//***退職者
+#region(開く)
+#size(90%){{{#table_style(head=#696969:#F9FCFF)
+|~名前|~加入日|~脱退日|~備考|h
+//|名前|yyyy/mm/dd|yyyy/mm/dd|備考|
+//|名前|yyyy/mm/dd|yyyy/mm/dd|備考|
+//|名前|yyyy/mm/dd|yyyy/mm/dd|備考|
+#table_autoincrement(){label=No.}
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}}}}
+#endregion
+}
+
+*&color(#fff){&icon_fa(fa-solid fa-list)} 商品情報
+//━━━━━━━━━━━━━━━━━━━━━━━━━━━
+//
+//　　　　　　　商品情報
+//
+//━━━━━━━━━━━━━━━━━━━━━━━━━━━
+***常設メニュー
+#region(開く,open)&icon_fa(fa-solid fa-utensils)&space()= food / &icon_fa(fa-solid fa-glass-water)&space()= drink / &icon_fa(fa-solid fa-cloud)&space()= relax / &icon_fa(fa-solid fa-ribbon)&space()= otners
+#table_filter(){種類=show,価格=show,提供開始日=hide,商品説明=show}
+#table_style(head=#696969:#F9FCFF){No.=center,価格=right,種類=center}
+|~種類|~商品名|~価格|~提供開始日|~商品説明|h
+
+#table_autoincrement(){label=No.}
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+//
+//
+#co{
+▼ 食事
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-utensils)|商品名|00,000|yyyy/mm/dd|　|
+▼ 飲み物
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-glass-water)|商品名|00,000|yyyy/mm/dd|　|
+▼ リラックス
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-cloud)|商品名|00,000|yyyy/mm/dd|　|
+
+&icon_fa(fa-solid fa-award)&space()= Special
+&icon_fa(fa-solid fa-gift)&space()= Random
+}
+#endregion(常設メニュー)
+//
+//
+#co{▼▼▼ 非表示 ▼▼▼
+//***期間限定・シーズン商品
+#region(開く,open)&icon_fa(fa-solid fa-utensils)&space()= food / &icon_fa(fa-solid fa-glass-water)&space()= drink / &icon_fa(fa-solid fa-cloud)&space()= relax / &icon_fa(fa-solid fa-ribbon)&space()= otners / &icon_fa(fa-solid fa-award)&space()= Special / &icon_fa(fa-solid fa-gift)&space()= Random
+#table_filter(){種類=show,価格=show,提供期間=hide,商品説明=show}
+#table_style(head=#696969:#F9FCFF){No.=center,価格=right,種類=center}
+|~種類|~商品名|~価格|~提供期間|~商品説明|h
+
+#table_autoincrement(){label=No.}
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+▲▲▲ 非表示 ▲▲▲}
+//
+//
+#co{
+▼ 食事
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-utensils)|商品名|00,000|yyyy/mm/dd|　|
+▼ 飲み物
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-glass-water)|商品名|00,000|yyyy/mm/dd|　|
+▼ リラックス
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-cloud)|商品名|00,000|yyyy/mm/dd|　|
+
+&icon_fa(fa-solid fa-award)&space()= Special
+&icon_fa(fa-solid fa-gift)&space()= Random
+}
+#endregion(期間限定・シーズン商品)
+
+***メニュー画像
+//#region(yyyy/mm/dd タイトル,open)yyyy/mm/dd タイトル
+//&blankimg(画像名.png,x=350,y=220)
+//#endregion(yyyy/mm/dd タイトル)
+//
+//
+//↑画像サイズはxyの数字を調整してください
+
+*&color(#fff){&icon_fa(fa fa-calendar-week)} 年表
+***&font(18px){2026年}
+#region(開く,open)
+#table_style(head=#696969:#F9FCFF)
+#table_filter(){関係者=hide,備考=show}
+|~日付|~出来事|~関係者|~備考|h
+|12/11|[[不動産>>Wizardry Works]]の[[パン　チャン]]と[[閃光寺　亜夢]]に店舗内装の建築を依頼|[[日々]]、[[閃光寺　亜夢]]、[[パン　チャン]]||
+//|mm/dd|出来事|関係者|備考|
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#endregion(2026年)
+
+#right(){&link_up(🔝ページTOPへ)}

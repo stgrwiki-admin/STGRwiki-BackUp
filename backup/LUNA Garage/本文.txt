@@ -1,6 +1,7 @@
 &bold(){観測前に&font(15pt,u,#1F79E0){[[観測者の心得]]}をご確認ください。}
 ----
-#slide_img(auto=3,width=480,height=270,position=center){LunaGarage logo.jpg,260701_LunaGarage.jpg}
+#slide_img(auto=3,width=370,height=215)
+{LunaGarage logo.jpg,260701_LunaGarage.jpg,壁画.jpg}
 
 //高画質画像に置き換えました
 
@@ -73,13 +74,17 @@
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
 //従業員の変更があれば「参加者一覧」への反映もお願いします
-//仮採用から本採用までがかなり曖昧なので仮採用欄は削除し、備考へきさいしました
+//仮採用から本採用までがかなり曖昧なので仮採用欄は削除し、備考へ記載しました。
 
 #endregion
 
 &bold(){従業員たちの禊}
+#region(開く)
 ・[[パン　チャン]]
 #region(開く)
+警察修理ごまかし完全犯罪
+・一日5善。善行を行う。就寝前に善行発表を行う。
+
 #endregion
 
 ・[[アルタ・スカイブルー]]
@@ -98,10 +103,11 @@
 
 ・[[大阪　ボスナ]]
 #region(開く)
+警察と模擬チェイスを行ったのちギャングと事故
+・事故の相手ギルベルトに謝罪をし、禊はチェイスをした警察の赤城、ヒロヤマモトが毎日髪型を変える禊を行った。
 #endregion
 
-・[[ホシ・バミオ]]
-#region(開く)
+
 #endregion
 
 //#region(開く)
@@ -164,6 +170,7 @@
 |[[高橋　ハシゴ]]|10/24〜||
 |[[ボクジュール　すずり]]|11/06|2度目|
 |[[帆立　ほたる]]|11/06||
+|[[不働　めい]]|12/5||
 //|[[名前]]|mm/dd|備考|
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}

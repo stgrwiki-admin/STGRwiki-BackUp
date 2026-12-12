@@ -740,8 +740,35 @@
 |11/20|&font(#ff8673){&icon_fa(fa fa-youtube-play)}&space(2)&u(){[[&font(#404040){100日目}>>https://www.youtube.com/live/3jXf4W0BTqs?si=ulPaAZXf1Oum1q_D]]}||
 |11/21|&font(#ff8673){&icon_fa(fa fa-youtube-play)}&space(2)&u(){[[&font(#404040){101日目}>>https://www.youtube.com/live/nznevwlEvDE?si=2nVDgc-NJ2zh3PuO]]}||
 |11/22|&font(#ff8673){&icon_fa(fa fa-youtube-play)}&space(2)&u(){[[&font(#404040){102日目}>>https://www.youtube.com/live/BXZkJj4X8NI?si=ZJWq9wlKsF0x9LPA]]}||
+|11/25|&font(#ff8673){&icon_fa(fa fa-youtube-play)}&space(2)&u(){[[&font(#404040){103日目}>>https://www.youtube.com/watch?v=lOa6PvcEMGg]]}||
+|11/26|&font(#ff8673){&icon_fa(fa fa-youtube-play)}&space(2)&u(){[[&font(#404040){104日目}>>https://www.youtube.com/watch?v=82cYY6algEA]]}||
+|11/27|&font(#ff8673){&icon_fa(fa fa-youtube-play)}&space(2)&u(){[[&font(#404040){105日目}>>https://www.youtube.com/watch?v=2BXtznWyM8I]]}||
+|11/28|&font(#ff8673){&icon_fa(fa fa-youtube-play)}&space(2)&u(){[[&font(#404040){106日目}>>https://www.youtube.com/watch?v=eY3z2M-FL5w]]}||
+|12/03|&font(#ff8673){&icon_fa(fa fa-youtube-play)}&space(2)&u(){[[&font(#404040){107日目}>>https://www.youtube.com/watch?v=x4GD_cW5Npo]]}||
+|12/04|&font(#ff8673){&icon_fa(fa fa-youtube-play)}&space(2)&u(){[[&font(#404040){108日目}>>https://www.youtube.com/watch?v=LJC65Q-rPWk]]}||
+|12/05|&font(#ff8673){&icon_fa(fa fa-youtube-play)}&space(2)&u(){[[&font(#404040){109日目}>>https://www.youtube.com/watch?v=vefk4fLoctY]]}||
+|12/06|&font(#ff8673){&icon_fa(fa fa-youtube-play)}&space(2)&u(){[[&font(#404040){110日目}>>https://www.youtube.com/watch?v=bL79tI30P5k]]}||
+|12/11|&font(#ff8673){&icon_fa(fa fa-youtube-play)}&space(2)&u(){[[&font(#404040){111日目}>>https://www.youtube.com/watch?v=CwaFFNpLW3o]]}||
 #table_sorter{even=#fff,odd=#f7f7f7}
 #table_autoincrement(){label=#,start=94}
+}
+#endregion
+//
+//
+
+#region(12月,open)
+***&bgcolor(#ffa98d){&sizex(3){&space(1)12月&space(1)}}
+#size(90%){#table_color(#ffa98d)
+#table_style(head=left,hover=#ffeff1){配信日=left}
+#table_filter(){配信日=show,主なエピソード=show}
+|~配信日|~タイトル|~主なエピソード| 
+|12/03|&font(#ff8673){&icon_fa(fa fa-youtube-play)}&space(2)&u(){[[&font(#404040){107日目}>>https://www.youtube.com/watch?v=x4GD_cW5Npo]]}||
+|12/04|&font(#ff8673){&icon_fa(fa fa-youtube-play)}&space(2)&u(){[[&font(#404040){108日目}>>https://www.youtube.com/watch?v=LJC65Q-rPWk]]}||
+|12/05|&font(#ff8673){&icon_fa(fa fa-youtube-play)}&space(2)&u(){[[&font(#404040){109日目}>>https://www.youtube.com/watch?v=vefk4fLoctY]]}||
+|12/06|&font(#ff8673){&icon_fa(fa fa-youtube-play)}&space(2)&u(){[[&font(#404040){110日目}>>https://www.youtube.com/watch?v=bL79tI30P5k]]}||
+|12/11|&font(#ff8673){&icon_fa(fa fa-youtube-play)}&space(2)&u(){[[&font(#404040){111日目}>>https://www.youtube.com/watch?v=CwaFFNpLW3o]]}||
+#table_sorter{even=#fff,odd=#f7f7f7}
+#table_autoincrement(){label=#,start=115}
 }
 #endregion
 //
