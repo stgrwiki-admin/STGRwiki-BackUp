@@ -374,6 +374,37 @@
 #areaedit(end)
 #endregion
 ----
+・&b(){12月13日　新人歓迎レクリエーション会}
+#region(開く)
+#areaedit()
+・&b(){参加した隊員一覧}
+#region(開く)
+#size(90%){{{|[[橘　かげまる]]|[[天羽　よつは]]|[[神崎　治]]|[[カテジ]]|
+|[[雷堂　ましろ]]|[[ももみ]]|[[鳥野　ぎん]]|[[ノビー　ラング]]|
+|[[サンクチュアリ　たえこ]]|[[箱根　しおん]]|[[星野　ももあ]]|[[葛城　司]]|
+|[[はが　かける]]|[[猿飛　サンタロー]]|[[ホシ・バミオ]]|[[小茶林　はたぴ]]|
+|[[grow]]|　|　|　|
+}}}
+#endregion
+#size(50%){　}
+・&b(){レクリエーション内容}
+
+・&b(){各視点一覧}
+&b(){【YouTube 視聴可能なライブ配信アーカイブ】}
+#openclose(show=▼一覧){{{
+//&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[名前>>URL]]
+//&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[名前>>URL]]
+//&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[名前>>URL]]
+//&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[名前>>URL]]
+//&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[名前>>URL]]
+//&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[名前>>URL]]
+}}}
+#size(50%){　}
+&b(){【切り抜き動画】}
+//|&font(#DA1725){&icon_fa(fa-brands fa-youtube)}[[キャラクター名視点>>動画リンク]]|
+#areaedit(end)
+#endregion
+----
 #co{
 テンプレート
 ・&b(){●月●日　タイトル}
