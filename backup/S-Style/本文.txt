@@ -3,12 +3,14 @@
 
 #table_color(head=#443653:#FFF)
 |~店名|~&icon_fa(fa fa-tag)|&bold(){&ruby(　){S-Style}}|
+|~STATE表示|~&icon_fa(fa fa-mobile)|　|
 |~事業内容|~&icon_fa(fa-solid fa-wrench)|整備工場|
 |~開業日|~&icon_fa(fa fa-flag)|2026年12月dd日&br()&small(){（&countup(2026/12/dd,yd)経過）}|
 |~所在地|~&icon_fa(fa fa-map-marker)|9255番地|
 |~ツナギ|~&icon_fa(fa-solid fa-shirt)||
 |~社長|~&icon_fa(fa-solid fa-user-gear)|[[猪狩　翔太]]|
 |~従業員数|~&icon_fa(fa-solid fa-users)|-名（2026年12月10日付）|
+|~TwiX|~&icon_fa(fa fa-dove)|@　|
 |~無線番号|~&icon_fa(fa-solid fa-walkie-talkie)|　|
 
 #region(目次を開く,open)目次
@@ -17,10 +19,10 @@
 
 //■■■■■■■■■■■■■■■■■■■■■■■■■■
 *&font(23px){&font(30px,#BAA4C4){基}本情報 &icon_fa(fa-solid fa-car)}
--
+-元[[SKE>>菖光エンジニア]]のスタッフで経営するメカニック。
 
 //■■■■■■■■■■■■■■■■■■■■■■■■■■
-*&font(23px){&font(30px,#BAA4C4){従}業員情報 &icon_fa(fa-solid fa-users)}
+*&font(23px){&font(30px,#BAA4C4){従}業員情報 &icon_fa(fa-solid fa-users-gear)}
 **従業員
 #region(開く,open)
 #table_style(head=center:#443653:#FFF){名前=bold}
@@ -55,14 +57,59 @@
 
 //■■■■■■■■■■■■■■■■■■■■■■■■■■
 #co{▼▼▼ 非表示 ▼▼▼
-//*&font(23px){&font(30px,#BAA4C4){オ}リジナル商品 &icon_fa(fa-solid fa-burger)}
-//***&underdot(#443653,3px){&size(18){&color(#443653){■} &bold(){販売商品}&space(2)}}
-#region(一覧)
-#table_filter(){説明=show,備考=hide}
+//*&font(23px){&font(30px,#BAA4C4){商}品情報&icon_fa(fa-solid fa-burger)}
+//***&underdot(#443653,3px){&size(18){&color(#443653){■} &bold(){販売商品一覧}&space(2)}}
+#region(一覧)&icon_fa(fa-solid fa-hamburger)&space()= food / &icon_fa(fa-solid fa-droplet)&space()= drink / &icon_fa(fa-solid fa-leaf)&space()= relax / &icon_fa(fa-solid fa-ribbon)&space()= otners
+#table_filter(){種類=show,価格=show,提供開始日=hide,商品説明=show}
 #table_style(head=center:#4C444D:#fff){}
-|~商品名|~説明|~備考|h
+|~種類|~商品名|~価格|~提供開始日|~商品説明|h
 
 #endregion(販売商品)
+//|MIDDLE:CENTER:&icon_fa(fa-solid fa-hamburger)|食べ物|00,000|yyyy/mm/dd|　|
+//|MIDDLE:CENTER:&icon_fa(fa-solid fa-droplet)|飲み物|00,000|yyyy/mm/dd|　|
+//|MIDDLE:CENTER:&icon_fa(fa-solid fa-leaf)|リラックス|00,000|yyyy/mm/dd|　|
+//|MIDDLE:CENTER:&icon_fa(fa-solid fa-ribbon)|その他|00,000|yyyy/mm/dd|　|
+▲▲▲ 非表示 ▲▲▲}
+//
+//
+#co{▼▼▼ 非表示 ▼▼▼
+//*&font(23px){&font(30px,#BAA4C4){商}品情報&icon_fa(fa-solid fa-burger)}
+//***&underdot(#443653,3px){&size(18){&color(#443653){■} &bold(){期間限定商品}&space(2)}}
+#region(一覧)&icon_fa(fa-solid fa-hamburger)&space()= food / &icon_fa(fa-solid fa-droplet)&space()= drink / &icon_fa(fa-solid fa-leaf)&space()= relax / &icon_fa(fa-solid fa-ribbon)&space()= otners
+#table_filter(){種類=show,価格=show,提供期間=hide,商品説明=show}
+#table_style(head=center:#4C444D:#fff){}
+|~種類|~商品名|~価格|~提供期間|~商品説明|h
+
+#endregion(期間限定商品)
+//|MIDDLE:CENTER:&icon_fa(fa-solid fa-hamburger)|食べ物|00,000|yyyy/mm/dd|　|
+//|MIDDLE:CENTER:&icon_fa(fa-solid fa-droplet)|飲み物|00,000|yyyy/mm/dd|　|
+//|MIDDLE:CENTER:&icon_fa(fa-solid fa-leaf)|リラックス|00,000|yyyy/mm/dd|　|
+//|MIDDLE:CENTER:&icon_fa(fa-solid fa-ribbon)|その他|00,000|yyyy/mm/dd|　|
+▲▲▲ 非表示 ▲▲▲}
+//
+//
+#co{▼▼▼ 非表示 ▼▼▼
+//***&underdot(#443653,3px){&size(18){&color(#443653){■} &bold(){ガチャ商品}&space(2)}}
+#region(開く,open)&icon_fa(fa-solid fa-gift)&space()= Random
+#table_filter(){種類=show,内容=show,価格=show,提供開始日=hide,商品説明=show}
+#table_style(head=#696969:#F9FCFF){No.=center,価格=right,種類=center}
+|~種類|~内容|~商品名|~価格|~提供開始日|~商品説明|h
+
+#endregion
+//|MIDDLE:CENTER:&icon_fa(fa fa-gift)|MIDDLE:CENTER:&icon_fa(fa-solid fa-hamburger)|食べ物|00,000|yyyy/mm/dd|　|
+//|MIDDLE:CENTER:&icon_fa(fa fa-gift)|MIDDLE:CENTER:&icon_fa(fa-solid fa-droplet)|飲み物|00,000|yyyy/mm/dd|　|
+//|MIDDLE:CENTER:&icon_fa(fa fa-gift)|MIDDLE:CENTER:&icon_fa(fa-solid fa-leaf)|リラックス|00,000|yyyy/mm/dd|　|
+//|MIDDLE:CENTER:&icon_fa(fa fa-gift)|MIDDLE:CENTER:&icon_fa(fa-solid fa-ribbon)|その他|00,000|yyyy/mm/dd|　|
+▲▲▲ 非表示 ▲▲▲}
+#co{▼▼▼ 非表示 ▼▼▼
+//***メニュー画像
+//#region(yyyy/mm/dd タイトル,open)yyyy/mm/dd タイトル
+//&blankimg(画像名.png,x=350,y=220)
+//#endregion(yyyy/mm/dd タイトル)
+//
+//↑画像サイズはxyの数字を調整してください
+//
+//
 ▲▲▲ 非表示 ▲▲▲}
 //■■■■■■■■■■■■■■■■■■■■■■■■■■
 //*&font(23px){&font(30px,#BAA4C4){ギ}ャラリー &icon_fa(fa-solid fa-photo-film)}
@@ -73,7 +120,7 @@
 #table_filter(){備考=show}
 #table_style(head=#443653:#FFFFFF:center)
 |~日付|~エピソード|~備考|h
-
+|12/10|開業手続き|市役所にて[[町田　ジョアンナ]]と開業手続きを行う&br()マップに店舗アイコンが表示される|
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 
 ・エピソード募集中
@@ -81,7 +128,6 @@
 //
 //■■■■■■■■■■■■■■■■■■■■■■■■■■
 //*&font(23px){&font(30px,#BAA4C4){関}連アーカイブ &icon_fa(fa fa-film)}
-//
-//***&underdot(#443653,3px){&size(18){&color(#443653){■} &bold(){ストグラ外 SKE コラボ}&space(2)}}
+//***&underdot(#443653,3px){&size(18){&color(#443653){■} &bold(){ストグラ外コラボ}&space(2)}}
 
 #right(){&link_up(🔝ページTOPへ)}

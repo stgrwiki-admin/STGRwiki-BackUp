@@ -16,10 +16,10 @@
 #contents(fromhere=true,level=2)
 #endregion
 //
-*&color(#fff){&icon_fa(fa fa-clipboard-check)} 基本情報
+*&font(25px,#fff){&icon_fa(fa fa-clipboard-check)} 基本情報
 -
 
-*&color(#fff){&icon_fa(fa fa-group)} 従業員情報
+*&font(25px,#fff){&icon_fa(fa fa-group)} 従業員情報
 //━━━━━━━━━━━━━━━━━━━━━━━━━━━
 //
 //　　　　　　　従業員情報
@@ -64,13 +64,16 @@
 #endregion
 }
 
-*&color(#fff){&icon_fa(fa-solid fa-list)} 商品情報
+*&font(25px,#fff){&icon_fa(fa-solid fa-list)} 商品情報
 //━━━━━━━━━━━━━━━━━━━━━━━━━━━
 //
 //　　　　　　　商品情報
 //
 //━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ***常設メニュー
+//┏━━━━━━━━━━━━━━━━━━━━━━━━━┓
+//　常設メニュー
+//┗━━━━━━━━━━━━━━━━━━━━━━━━━┛
 #region(開く,open)&icon_fa(fa-solid fa-utensils)&space()= food / &icon_fa(fa-solid fa-glass-water)&space()= drink / &icon_fa(fa-solid fa-cloud)&space()= relax / &icon_fa(fa-solid fa-ribbon)&space()= otners
 #table_filter(){種類=show,価格=show,提供開始日=hide,商品説明=show}
 #table_style(head=#696969:#F9FCFF){No.=center,価格=right,種類=center}
@@ -87,6 +90,8 @@
 |MIDDLE:CENTER:&icon_fa(fa-solid fa-glass-water)|商品名|00,000|yyyy/mm/dd|　|
 ▼ リラックス
 |MIDDLE:CENTER:&icon_fa(fa-solid fa-cloud)|商品名|00,000|yyyy/mm/dd|　|
+▼ その他
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-ribbon)|商品名|00,000|yyyy/mm/dd|　|
 
 &icon_fa(fa-solid fa-award)&space()= Special
 &icon_fa(fa-solid fa-gift)&space()= Random
@@ -96,6 +101,9 @@
 //
 #co{▼▼▼ 非表示 ▼▼▼
 //***期間限定・シーズン商品
+//┏━━━━━━━━━━━━━━━━━━━━━━━━━┓
+//　期間限定・シーズン商品
+//┗━━━━━━━━━━━━━━━━━━━━━━━━━┛
 #region(開く,open)&icon_fa(fa-solid fa-utensils)&space()= food / &icon_fa(fa-solid fa-glass-water)&space()= drink / &icon_fa(fa-solid fa-cloud)&space()= relax / &icon_fa(fa-solid fa-ribbon)&space()= otners / &icon_fa(fa-solid fa-award)&space()= Special / &icon_fa(fa-solid fa-gift)&space()= Random
 #table_filter(){種類=show,価格=show,提供期間=hide,商品説明=show}
 #table_style(head=#696969:#F9FCFF){No.=center,価格=right,種類=center}
@@ -103,9 +111,8 @@
 
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#endregion(期間限定・シーズン商品)
 ▲▲▲ 非表示 ▲▲▲}
-//
-//
 #co{
 ▼ 食事
 |MIDDLE:CENTER:&icon_fa(fa-solid fa-utensils)|商品名|00,000|yyyy/mm/dd|　|
@@ -117,9 +124,42 @@
 &icon_fa(fa-solid fa-award)&space()= Special
 &icon_fa(fa-solid fa-gift)&space()= Random
 }
-#endregion(期間限定・シーズン商品)
+//
+//
+#co{▼▼▼ 非表示 ▼▼▼
+//***ガチャ商品
+//┏━━━━━━━━━━━━━━━━━━━━━━━━━┓
+//　ガチャ商品
+//┗━━━━━━━━━━━━━━━━━━━━━━━━━┛
+#region(開く,open)&icon_fa(fa-solid fa-utensils)&space()= food / &icon_fa(fa-solid fa-glass-water)&space()= drink / &icon_fa(fa-solid fa-cloud)&space()= relax / &icon_fa(fa-solid fa-ribbon)&space()= otners
+#table_filter(){種類=show,内容=show,価格=show,提供期間=hide,商品説明=show}
+#table_style(head=#696969:#F9FCFF){No.=center,価格=right,種類=center}
+|~種類|~内容|~商品名|~価格|~提供期間|~商品説明|h
+
+#table_autoincrement(){label=No.}
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#endregion(ガチャ商品)
+▲▲▲ 非表示 ▲▲▲}
+#co{
+▼ 食事
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-gift)|MIDDLE:CENTER:&icon_fa(fa-solid fa-utensils)|商品名|00,000|yyyy/mm/dd|　|
+▼ 飲み物
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-gift)|MIDDLE:CENTER:&icon_fa(fa-solid fa-glass-water)|商品名|00,000|yyyy/mm/dd|　|
+▼ リラックス
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-gift)|MIDDLE:CENTER:&icon_fa(fa-solid fa-cloud)|商品名|00,000|yyyy/mm/dd|　|
+▼ その他
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-gift)|MIDDLE:CENTER:&icon_fa(fa-solid fa-ribbon)|商品名|00,000|yyyy/mm/dd|　|
+
+&icon_fa(fa-solid fa-award)&space()= Special
+&icon_fa(fa-solid fa-gift)&space()= Random
+}
+//
+//
 
 ***メニュー画像
+//┏━━━━━━━━━━━━━━━━━━━━━━━━━┓
+//　メニュー画像
+//┗━━━━━━━━━━━━━━━━━━━━━━━━━┛
 //#region(yyyy/mm/dd タイトル,open)yyyy/mm/dd タイトル
 //&blankimg(画像名.png,x=350,y=220)
 //#endregion(yyyy/mm/dd タイトル)
@@ -127,7 +167,7 @@
 //
 //↑画像サイズはxyの数字を調整してください
 
-*&color(#fff){&icon_fa(fa fa-calendar-week)} 年表
+*&font(25px,#fff){&icon_fa(fa fa-calendar-week)} 年表
 ***&font(18px){2026年}
 #region(開く,open)
 #table_style(head=#696969:#F9FCFF)
