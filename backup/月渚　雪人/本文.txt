@@ -613,6 +613,15 @@
 #endregion()
 //---------------------------------------------------------------------------------
 *&font(25px,#FFF){&font(30px,#DA4650){ス}トグラ外コラボ等 &icon_fa(fa-solid fa-gamepad)}
+***&size(110%){&bgcolor(#DA4650){&nbsp()&font(#ffffff,90%){　&icon_fa(fas fa-comments)&space()トーク系コラボ}&nbsp(7)}}
+&size(20){&color(#EB7474){●}} &font(15px){&bold(){トーク}}
+#region(開く,open)閉じる
+#table_style(head=center:#DA4650:#fff){配信日=right,#=center}
+|~配信日|~タイトル|~共演のパーソナリティー|~備考|h
+|26/12/14|[[【実写ストグラ】前編。ストグラ裏話を本音で対談！皇帝キャラエンド話の裏話や種物語の本音！第13回ゲストはるなりあ/皇帝/ルナホークアイ>>https://www.youtube.com/watch?v=iisIQckc5xs]]|けんつめし|実写|
+#table_sorter{even=#f7f7f7,odd=fff}
+#endregion()
+//
 ***&size(110%){&bgcolor(#DA4650){&nbsp()&font(#ffffff,90%){　&icon_fa(fa-solid fa-gamepad)&space()ゲーム系コラボ}&nbsp(7)}}
 &size(20){&color(#EB7474){●}} &font(15px){&bold(){2026年}}
 #region(開く,open)

@@ -1041,5 +1041,14 @@
 //
 #table_sorter{even=#f7f7f7,odd=fff}
 #endregion()
-
+//
+* &font(#b53e3a){&icon_fa(fa-solid fa-users)} ストグラ外コラボ等
+***&size(110%){&bgcolor(#e69d9d){&nbsp()&font(#ffffff,90%){　&icon_fa(fas fa-comments)&space()トーク系コラボ}&nbsp(7)}}
+&size(20){&color(#e69d9d){●}} &font(15px){&bold(){トーク}}
+#region(開く,open)閉じる
+#table_style(head=center:#e69d9d){配信日=right,#=center}
+|~配信日|~タイトル|~共演のパーソナリティー|~備考|h
+|26/12/14|[[【実写ストグラ】前編。ストグラ裏話を本音で対談！皇帝キャラエンド話の裏話や種物語の本音！第13回ゲストはるなりあ/皇帝/ルナホークアイ>>https://www.youtube.com/watch?v=iisIQckc5xs]]|けんつめし|実写|
+#table_sorter{even=#f7f7f7,odd=fff}
+#endregion()
 #right(){&link_up(🔝ページTOPへ)}

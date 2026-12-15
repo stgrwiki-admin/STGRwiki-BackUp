@@ -3,6 +3,7 @@
 //店舗名が確定次第ページ名の編集を行います。
 （仮）ページのリンク切れを防ぐため、URLリンク( https://w.atwiki.jp/streamergta5/pages/3945.html )の使用をお願いします。
  [[AMINAL（仮）>https://w.atwiki.jp/streamergta5/pages/3945.html]]
+&image(lanima_aminal_exterior.jpg)
 
 #table_style(head=#C0C0C0){}
 |~店舗名|~&space()&icon_fa(fa fa-utensils)&space()|&bold(){&ruby(アミナル){AMINAL}（仮）}|
@@ -17,7 +18,9 @@
 #endregion
 //
 *&font(25px,#fff){&icon_fa(fa fa-clipboard-check)} 基本情報
--
+-音楽レーベル[[ラニマ]]が所有する、ステージを備えライブが可能なレストラン。
+-大正浪漫をモチーフとした重厚な雰囲気で、螺旋階段のついたステージや円形の二階席が特徴的。
+-[[ラニマ]]レーベルのCD販売も行う。
 
 *&font(25px,#fff){&icon_fa(fa fa-group)} 従業員情報
 //━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -28,7 +31,7 @@
 #table_style(head=#696969:#F9FCFF)
 #table_filter(){就職日=hide,役職=show,備考=show,兼任=hide,配信=show}
 |~名前|~就職日|~役職|~備考|~兼任|~配信|h
-|[[日々]]|yyyy/mm/dd|　||[[玖雲]]／[[Lanima>>ラニマ]]&br()[[渡戸林業]]／[[素材屋連盟]]|&font(#DA1725){&icon_fa(fa fa-youtube-play)}[[&font(#DA1725){YouTube}>>https://www.youtube.com/channel/UC4wkAf2pIPIoO-SmikQHN2A]]&br()&font(#6441A4){&icon_fa(fa fa-twitch)} [[&font(#6441A4){Twitch}>>https://www.twitch.tv/daily009]]|
+|[[日々]]|yyyy/mm/dd|オーナー||[[玖雲]]／[[Lanima>>ラニマ]]&br()[[渡戸林業]]／[[素材屋連盟]]|&font(#DA1725){&icon_fa(fa fa-youtube-play)}[[&font(#DA1725){YouTube}>>https://www.youtube.com/channel/UC4wkAf2pIPIoO-SmikQHN2A]]&br()&font(#6441A4){&icon_fa(fa fa-twitch)} [[&font(#6441A4){Twitch}>>https://www.twitch.tv/daily009]]|
 //|[[トウ　ユン]]|yyyy/mm/dd|　||[[玖雲]]／[[Lanima>>ラニマ]]|&font(#DA1725){&icon_fa(fa-brands fa-youtube)}[[&font(#DA1725){YouTube}>>https://www.youtube.com/@touyukann]]&br()&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[&font(#6441A4){Twitch} >>https://twitch.tv/touyukan]]|
 //|[[名前]]|yyyy/mm/dd|役職|備考|配信|
 //|[[名前]]|yyyy/mm/dd|役職|備考|配信|
@@ -64,6 +67,7 @@
 #endregion
 }
 
+#right(){&link_up(🔝ページTOPへ)}
 *&font(25px,#fff){&icon_fa(fa-solid fa-list)} 商品情報
 //━━━━━━━━━━━━━━━━━━━━━━━━━━━
 //
@@ -105,21 +109,23 @@
 //　期間限定・シーズン商品
 //┗━━━━━━━━━━━━━━━━━━━━━━━━━┛
 #region(開く,open)&icon_fa(fa-solid fa-utensils)&space()= food / &icon_fa(fa-solid fa-glass-water)&space()= drink / &icon_fa(fa-solid fa-cloud)&space()= relax / &icon_fa(fa-solid fa-ribbon)&space()= otners / &icon_fa(fa-solid fa-award)&space()= Special / &icon_fa(fa-solid fa-gift)&space()= Random
-#table_filter(){種類=show,価格=show,提供期間=hide,商品説明=show}
+#table_filter(){種類=show,画像=show,価格=show,提供期間=hide,商品説明=show}
 #table_style(head=#696969:#F9FCFF){No.=center,価格=right,種類=center}
-|~種類|~商品名|~価格|~提供期間|~商品説明|h
+|~種類|~画像|~商品名|~価格|~提供期間|~商品説明|h
 
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion(期間限定・シーズン商品)
 ▲▲▲ 非表示 ▲▲▲}
 #co{
+▼ 画像
+&image(画像,x=50,y=50)
 ▼ 食事
-|MIDDLE:CENTER:&icon_fa(fa-solid fa-utensils)|商品名|00,000|yyyy/mm/dd|　|
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-utensils)|　|商品名|00,000|yyyy/mm/dd|　|
 ▼ 飲み物
-|MIDDLE:CENTER:&icon_fa(fa-solid fa-glass-water)|商品名|00,000|yyyy/mm/dd|　|
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-glass-water)|　|商品名|00,000|yyyy/mm/dd|　|
 ▼ リラックス
-|MIDDLE:CENTER:&icon_fa(fa-solid fa-cloud)|商品名|00,000|yyyy/mm/dd|　|
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-cloud)|　|商品名|00,000|yyyy/mm/dd|　|
 
 &icon_fa(fa-solid fa-award)&space()= Special
 &icon_fa(fa-solid fa-gift)&space()= Random
@@ -155,14 +161,31 @@
 }
 //
 //
+***CD販売
+//┏━━━━━━━━━━━━━━━━━━━━━━━━━┓
+//　CD販売
+//┗━━━━━━━━━━━━━━━━━━━━━━━━━┛
+#region(開く,open)&icon_fa(fa-solid fa-compact-disc)&space()= Music
+#table_filter(){種類=show,画像=show,価格=show,提供期間=hide,商品説明=show}
+#table_style(head=#696969:#F9FCFF){No.=center,価格=right,種類=center}
+|~種類|~画像|~商品名|~価格|~提供期間|~商品説明|h
+//|MIDDLE:CENTER:&icon_fa(fa-solid fa-compact-disc)|&blankimg(画像,x=56,y=56)|商品名|00,000|yyyy/mm/dd|　|
+//|MIDDLE:CENTER:&icon_fa(fa-solid fa-compact-disc)|&blankimg(画像,x=56,y=56)|商品名|00,000|yyyy/mm/dd|　|
+//|MIDDLE:CENTER:&icon_fa(fa-solid fa-compact-disc)|&blankimg(画像,x=56,y=56)|商品名|00,000|yyyy/mm/dd|　|
+
+#table_autoincrement(){label=No.}
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#endregion(CD販売)
 
 ***メニュー画像
 //┏━━━━━━━━━━━━━━━━━━━━━━━━━┓
 //　メニュー画像
 //┗━━━━━━━━━━━━━━━━━━━━━━━━━┛
-//#region(yyyy/mm/dd タイトル,open)yyyy/mm/dd タイトル
-//&blankimg(画像名.png,x=350,y=220)
-//#endregion(yyyy/mm/dd タイトル)
+#co{▼▼▼ コピー用 ▼▼▼
+#region(yyyy/mm/dd タイトル,open)yyyy/mm/dd タイトル
+&blankimg(画像名.png,x=350,y=220)
+#endregion(yyyy/mm/dd タイトル)
+}
 //
 //
 //↑画像サイズはxyの数字を調整してください
@@ -171,11 +194,18 @@
 ***&font(18px){2026年}
 #region(開く,open)
 #table_style(head=#696969:#F9FCFF)
-#table_filter(){関係者=hide,備考=show}
+#table_filter(){関係者=hide,備考=hide}
 |~日付|~出来事|~関係者|~備考|h
-|12/11|[[不動産>>Wizardry Works]]の[[パン　チャン]]と[[閃光寺　亜夢]]に店舗内装の建築を依頼|[[日々]]、[[閃光寺　亜夢]]、[[パン　チャン]]||
+|12/11|[[不動産>>Wizardry Works]]の[[パン　チャン]]と[[閃光寺　亜夢]]に店舗内装の建築を依頼|[[日々]]、[[閃光寺　亜夢]]、[[パン　チャン]]|打ち合わせ用に[[日々]]がイメージ図を作成した|
 //|mm/dd|出来事|関係者|備考|
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion(2026年)
+
+*&font(25px,#fff){&icon_fa(fa fa-youtube)} 関連動画
+#table_style(head=center:#696969:#FFF){日付=right,#=center}
+|~日付|~動画タイトル|~備考|h
+|2026/12/12|[[【過去最難】ラニマ飲食店「AMINAL」が過去１難しい建築確定【閃光寺亜夢】>>https://youtu.be/TDb5ZFUT8uM?si=wFxrMOwr4lcw_5WW]]||
+|2026/12/14|[[【快挙】無理だと思われた2階の円形客席を成し遂げた【閃光寺亜夢】>>https://youtu.be/mS6jLQbxdVA?si=UEQFWa6Mo11lrC70]]||
+#table_sorter{even=#f7f7f7,odd=fff}
 
 #right(){&link_up(🔝ページTOPへ)}

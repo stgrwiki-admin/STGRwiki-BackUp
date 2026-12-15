@@ -19,6 +19,7 @@
 -メンバーの行うレーベル外での活動はほぼ干渉せず、基本的にはやりたいことを制限しない方針。個々に受けた案件についていったんトウユン(事務所)に話を通す取り決めはある。（例外的に作曲班の着信音製作の仕事はメンバー個人の判断に任されており事務所の許可不要）
 -他活動で多忙なトウユンが身動きがとれないことも多いため、特にコンポーザーらで企画を能動的に動かしてレーベルを大きくしてほしいとの方針に転換した。
 -ロゴマークは[[黒丈　シロウ]]がデザインしたもの。
+-[[玖雲]]のフロント企業とはなっているが、ラニマで稼いだ資金を黒活動に流用するつもりは一切ない。ゆくゆくは音楽活動のみで資金繰りすることを目標としている。
 //-[[玖雲]]のフロント企業的な立ち位置となっており、玖雲の所属メンバーは基本的にレーベルを兼任している。
 
 ***レーベル名について
@@ -67,15 +68,17 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 
-#co{**拠点
+*&color(#fff){&icon_fa(fa fa-map-marker)} 所有施設
+&image(lanima_aminal_exterior.jpg,x=450)
+
 #table_style(head=#696969:#F9FCFF)
-#table_filter(){番地=show,場所=show,通称=show,管理者=hide,備考=show}
-|~番地|~場所|~通称|~管理者|~備考|h
-|番地|場所|通称|管理者|備考|
-//|番地|場所|通称|管理者|備考|
+#table_filter(){番地=show,施設名=show,通称=show,管理者=hide,備考=show}
+|~番地|~施設名|~通称|~管理者|~備考|h
+|7079|&bold(){[[ライブレストラン　AMINAL>https://w.atwiki.jp/streamergta5/pages/3945.html]]}||[[日々]]|ライブステージを併設した飲食店。2027年開業予定|
+//|番地|施設名|通称|管理者|備考|
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
-}
+
 //
 *&color(#fff){&icon_fa(fa-solid fa-compact-disc fa-spin-pulse fa-spin-reverse)} 楽曲
 『ラニマ』として発表した楽曲の一覧。
