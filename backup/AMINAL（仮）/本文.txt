@@ -166,9 +166,9 @@
 //　CD販売
 //┗━━━━━━━━━━━━━━━━━━━━━━━━━┛
 #region(開く,open)&icon_fa(fa-solid fa-compact-disc)&space()= Music
-#table_filter(){種類=show,画像=show,価格=show,提供期間=hide,商品説明=show}
+#table_filter(){種類=show,画像=show,価格=show,提供開始日=hide,商品説明=show}
 #table_style(head=#696969:#F9FCFF){No.=center,価格=right,種類=center}
-|~種類|~画像|~商品名|~価格|~提供期間|~商品説明|h
+|~種類|~画像|~商品名|~価格|~提供開始日|~商品説明|h
 //|MIDDLE:CENTER:&icon_fa(fa-solid fa-compact-disc)|&blankimg(画像,x=56,y=56)|商品名|00,000|yyyy/mm/dd|　|
 //|MIDDLE:CENTER:&icon_fa(fa-solid fa-compact-disc)|&blankimg(画像,x=56,y=56)|商品名|00,000|yyyy/mm/dd|　|
 //|MIDDLE:CENTER:&icon_fa(fa-solid fa-compact-disc)|&blankimg(画像,x=56,y=56)|商品名|00,000|yyyy/mm/dd|　|
@@ -202,10 +202,12 @@
 #endregion(2026年)
 
 *&font(25px,#fff){&icon_fa(fa fa-youtube)} 関連動画
-#table_style(head=center:#696969:#FFF){日付=right,#=center}
+#region(一覧,open)
+#size(90%){{{#table_style(head=center:#696969:#FFF){日付=right,#=center}
 |~日付|~動画タイトル|~備考|h
-|2026/12/12|[[【過去最難】ラニマ飲食店「AMINAL」が過去１難しい建築確定【閃光寺亜夢】>>https://youtu.be/TDb5ZFUT8uM?si=wFxrMOwr4lcw_5WW]]||
-|2026/12/14|[[【快挙】無理だと思われた2階の円形客席を成し遂げた【閃光寺亜夢】>>https://youtu.be/mS6jLQbxdVA?si=UEQFWa6Mo11lrC70]]||
-#table_sorter{even=#f7f7f7,odd=fff}
+|2026/12/12|[[&font(#DA1725){&icon_fa(fa fa-youtube-play)} 【過去最難】ラニマ飲食店「AMINAL」が過去１難しい建築確定【閃光寺亜夢】>>https://youtu.be/TDb5ZFUT8uM?si=wFxrMOwr4lcw_5WW]]||
+|2026/12/14|[[&font(#DA1725){&icon_fa(fa fa-youtube-play)} 【快挙】無理だと思われた2階の円形客席を成し遂げた【閃光寺亜夢】>>https://youtu.be/mS6jLQbxdVA?si=UEQFWa6Mo11lrC70]]||
+#table_sorter{even=#f7f7f7,odd=fff}}}}
+#endregion
 
 #right(){&link_up(🔝ページTOPへ)}
