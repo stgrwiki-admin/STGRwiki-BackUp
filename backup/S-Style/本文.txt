@@ -3,7 +3,7 @@
 
 #table_color(head=#443653:#FFF)
 |~店名|~&icon_fa(fa fa-tag)|&bold(){&ruby(　){S-Style}}|
-|~STATE表示|~&icon_fa(fa fa-mobile)|　|
+|~　STATE表示　|~&icon_fa(fa fa-mobile)|　|
 |~事業内容|~&icon_fa(fa-solid fa-wrench)|整備工場|
 |~開業日|~&icon_fa(fa fa-flag)|2026年12月dd日&br()&small(){（&countup(2026/12/dd,yd)経過）}|
 |~所在地|~&icon_fa(fa fa-map-marker)|9255番地|
@@ -17,11 +17,11 @@
 #contents(fromhere=true,level=2)
 #endregion
 
-//■■■■■■■■■■■■■■■■■■■■■■■■■■
+//■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
 *&font(23px){&font(30px,#BAA4C4){基}本情報 &icon_fa(fa-solid fa-car)}
 -元[[SKE>>菖光エンジニア]]のスタッフで経営するメカニック。
 
-//■■■■■■■■■■■■■■■■■■■■■■■■■■
+//■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
 *&font(23px){&font(30px,#BAA4C4){従}業員情報 &icon_fa(fa-solid fa-users-gear)}
 **従業員
 #region(開く,open)
@@ -37,14 +37,7 @@
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 //従業員の変更があれば「参加者一覧」への反映もお願いします
 #endregion(従業員)
-***退職者
-#region(一覧,close)
-#table_style(head=center:#E0E0E0)
-|~役職|~名前|~就職日|~最終出勤日|~備考|h
-
-#table_autoincrement(){label=#,start=1}
-#table_sorter{even=#F7F7F7,odd=#FFFFFF}
-#endregion(退職者)
+//
 //
 ***職業体験者
 #region(一覧,close)
@@ -54,8 +47,18 @@
 #table_autoincrement(){label=#,start=1}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion(職業体験者)
+//
+//
+***退職者
+#region(一覧,close)
+#table_style(head=center:#E0E0E0)
+|~役職|~名前|~就職日|~最終出勤日|~備考|h
 
-//■■■■■■■■■■■■■■■■■■■■■■■■■■
+#table_autoincrement(){label=#,start=1}
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#endregion(退職者)
+
+//■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
 #co{▼▼▼ 非表示 ▼▼▼
 //*&font(23px){&font(30px,#BAA4C4){商}品情報&icon_fa(fa-solid fa-burger)}
 //***&underdot(#443653,3px){&size(18){&color(#443653){■} &bold(){販売商品一覧}&space(2)}}
@@ -111,9 +114,9 @@
 //
 //
 ▲▲▲ 非表示 ▲▲▲}
-//■■■■■■■■■■■■■■■■■■■■■■■■■■
+//■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
 //*&font(23px){&font(30px,#BAA4C4){ギ}ャラリー &icon_fa(fa-solid fa-photo-film)}
-//■■■■■■■■■■■■■■■■■■■■■■■■■■
+//■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
 *&font(23px){&font(30px,#BAA4C4){沿}革 &icon_fa(fa fa-book)}
 ***&underdot(#443653,3px){&size(18){&color(#443653){■} &bold(){2026年}&space(2)}}
 #region(開く,open)
@@ -126,7 +129,7 @@
 ・エピソード募集中
 #endregion(エピソードを閉じる)
 //
-//■■■■■■■■■■■■■■■■■■■■■■■■■■
+//■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
 //*&font(23px){&font(30px,#BAA4C4){関}連アーカイブ &icon_fa(fa fa-film)}
 //***&underdot(#443653,3px){&size(18){&color(#443653){■} &bold(){ストグラ外コラボ}&space(2)}}
 

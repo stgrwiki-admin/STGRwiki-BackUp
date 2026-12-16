@@ -28,6 +28,8 @@
 //　　　　　　　従業員情報
 //
 //━━━━━━━━━━━━━━━━━━━━━━━━━━━
+***&underdot(#C0C0C0,3px){&space()スタッフ一覧&space()}
+#region(開く,open)
 #table_style(head=#696969:#F9FCFF)
 #table_filter(){就職日=hide,役職=show,備考=show,兼任=hide,配信=show}
 |~名前|~就職日|~役職|~備考|~兼任|~配信|h
@@ -38,12 +40,15 @@
 //|[[名前]]|yyyy/mm/dd|役職|備考|配信|
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
+//
 //従業員の変更があれば「参加者一覧」への反映もお願いします
+//
+#endregion(スタッフ一覧)
 
-//***協力関係
+//***&underdot(#C0C0C0,3px){&space()協力関係&space()}
 //
 #co{
-//***職業体験
+//***&underdot(#C0C0C0,3px){&space()職業体験&space()}
 #region(開く)
 #size(90%){{{#table_style(head=#696969:#F9FCFF)
 |~名前|~体験開始日|~備考|h
@@ -55,7 +60,7 @@
 #endregion
 }
 #co{
-//***退職者
+//***&underdot(#C0C0C0,3px){&space()退職者&space()}
 #region(開く)
 #size(90%){{{#table_style(head=#696969:#F9FCFF)
 |~名前|~加入日|~脱退日|~備考|h
@@ -74,7 +79,7 @@
 //　　　　　　　商品情報
 //
 //━━━━━━━━━━━━━━━━━━━━━━━━━━━
-***常設メニュー
+***&underdot(#C0C0C0,3px){&space()常設メニュー&space()}
 //┏━━━━━━━━━━━━━━━━━━━━━━━━━┓
 //　常設メニュー
 //┗━━━━━━━━━━━━━━━━━━━━━━━━━┛
@@ -104,7 +109,7 @@
 //
 //
 #co{▼▼▼ 非表示 ▼▼▼
-//***期間限定・シーズン商品
+//***&underdot(#C0C0C0,3px){&space()期間限定・シーズン商品&space()}
 //┏━━━━━━━━━━━━━━━━━━━━━━━━━┓
 //　期間限定・シーズン商品
 //┗━━━━━━━━━━━━━━━━━━━━━━━━━┛
@@ -133,7 +138,7 @@
 //
 //
 #co{▼▼▼ 非表示 ▼▼▼
-//***ガチャ商品
+//***&underdot(#C0C0C0,3px){&space()ガチャ商品&space()}
 //┏━━━━━━━━━━━━━━━━━━━━━━━━━┓
 //　ガチャ商品
 //┗━━━━━━━━━━━━━━━━━━━━━━━━━┛
@@ -161,7 +166,7 @@
 }
 //
 //
-***CD販売
+***&underdot(#C0C0C0,3px){&space()CD販売&space()}
 //┏━━━━━━━━━━━━━━━━━━━━━━━━━┓
 //　CD販売
 //┗━━━━━━━━━━━━━━━━━━━━━━━━━┛
@@ -177,7 +182,7 @@
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion(CD販売)
 
-***メニュー画像
+***&underdot(#C0C0C0,3px){&space()メニュー画像&space()}
 //┏━━━━━━━━━━━━━━━━━━━━━━━━━┓
 //　メニュー画像
 //┗━━━━━━━━━━━━━━━━━━━━━━━━━┛
@@ -189,9 +194,18 @@
 //
 //
 //↑画像サイズはxyの数字を調整してください
+//***&underdot(#C0C0C0,3px){&space()商品画像&space()}
+//┏━━━━━━━━━━━━━━━━━━━━━━━━━┓
+//　商品画像（商品単体の告知画像）
+//┗━━━━━━━━━━━━━━━━━━━━━━━━━┛
+#co{▼▼▼ コピー用 ▼▼▼
+#region(yyyy/mm/dd タイトル,open)yyyy/mm/dd タイトル
+&blankimg(画像名.png,x=350,y=220)
+#endregion(yyyy/mm/dd タイトル)
+}
 
 *&font(25px,#fff){&icon_fa(fa fa-calendar-week)} 年表
-***&font(18px){2026年}
+***&underdot(#C0C0C0,3px){&space()&font(18px){2026年}&space()}
 #region(開く,open)
 #table_style(head=#696969:#F9FCFF)
 #table_filter(){関係者=hide,備考=hide}

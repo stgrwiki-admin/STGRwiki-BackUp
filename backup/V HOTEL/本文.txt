@@ -122,34 +122,43 @@ HotelVertex.webp,HotelVertex_外観2.webp,HotelVertex_TwiX告知.jpeg
 一般的な[[カジノ]]スロット。図柄の組み合わせで配当が決まる。
 
 ***&size(18){&underdot(#eee,4px){&space(2)&icon_fa(fa-solid fa-robot)&space(2)スロットRISING!&space(2)}}
+#region(詳細)閉じる
 //台の種類が増えたら見出しなど記載の仕方を変更してください。
 //例：見出しをVertexオリジナルスロットとし、小見出しや内容説明文で台の名前や特徴や画像などを紹介する等。
 Vertexオリジナルのスロットマシーン。
 スランプグラフの表示や各種設定など夢の世界のスロットによく似ているらしく常連客の間で専門用語が飛び交うことも。
 
-#region(画像,open)
+#region(画像)
 |&image(スランプグラフ全体.png,x=330)|
 |&image(スランプグラフ.png,x=330)|
 |&image(スロットRISING!.png,x=330)|
 |&image(スロット遊び方.png,x=330)|
 #endregion
+#endregion(スロット RISING!)
 
 ***&size(18){&underdot(#eee,4px){&space(2)&icon_fa(fa-solid fa-address-card)&space(2)Dカード&space(2)}}
+#region(画像)
 |&blankimg(Dカード.png,y=230,x=170)|
+#endregion
 
 ***&size(18){&underdot(#eee,4px){&space(2)&icon_fa(fa-solid fa-dice)&space(2)ダイスポーカー&space(2)}}
 以前の街から存在しているゲーム。
 
 ***&size(18){&underdot(#eee,4px){&space(2)&icon_fa(fa-solid fa-dice)&space(2)ダイスルーレット&space(2)}}
+#region(詳細)閉じる
 ダイス3つの出目の和を予想するゲーム。ゾロ目はトリプル(35倍)、4~10はスモール(2倍)、11~17はビッグ(2倍)。
 10連続など連続でダイスを振る方法も受け付けている。（例：100万円支払い、10万円の掛け金で10回サイコロを振る）
 &blankimg(ダイスルーレット.jpeg,x=256,y=144)
+#endregion(ダイスルーレット)
 
 ***&size(18){&underdot(#eee,4px){&space(2)&icon_fa(fa-solid fa-dice)&space(2)ダイスジャック&space(2)}}
+#region(詳細)閉じる
 ダイス版ブラックジャック。11を目指す。
 |&blankimg(ダイスジャック1.jpeg,x=256,y=144)&space()&blankimg(ダイスジャック2.png,x=256,y=144)|
+#endregion(ダイスジャック)
 
 ***&size(18){&underdot(#eee,4px){&space(2)&icon_fa(fa fa-address-card)&space(2)カードゲーム『ロスバト』&space(2)}}
+#region(詳細)閉じる
 [[狐野　承志]]考案のカードゲーム。正式名称は『ロスサントスカードバトル』。
 
 #region(公式大会一覧,close)公式大会一覧閉じる
@@ -224,6 +233,7 @@ Vertexオリジナルのスロットマシーン。
 
 &blankimg(ロスバト.jpg,x=256,y=144)
 &image(ロスバト_パック.png,y=250)
+#endregion(ロスバト)
 
 #co{編集✏️のズレ防止のため【】を挟んでおります、表示の際に削除をお願い致します。
 【***】&size(18){&underdot(#eee,4px){&space(2)&icon_fa(fa-solid fa-coins)&space(2)バカラ&space(2)}}
@@ -396,24 +406,28 @@ Vertexオリジナルのスロットマシーン。
 //種類＝food,drink,relax,others など
 #endregion
 }
+
 ***メニュー画像
 #region(GRANDE CARTE DES MENUS)&b(){GRANDE CARTE DES MENUS}
 &blankimg(HotelVertex_MENU1.jpeg,x=390,y=210)
-#endregion
-#size(50%){　}
-#region(カジノ3社 GrandOpen記念ケーキ)&b(){カジノ3社 Grand Open記念ケーキ}
-&blankimg(カジノ3社グランドオープン記念.png,x=140,y=210)
 #endregion
 #size(50%){　}
 #region(MENU,open)&b(){MENU}
 &blankimg(HotelVertex_MENU2.jpeg,x=390,y=210)
 #endregion
 #size(50%){　}
-#region(メロンアフタヌーンティー,open)&b(){メロンアフタヌーンティー}
+//
+//
+***商品画像
+#region(カジノ3社 GrandOpen記念ケーキ)&b(){カジノ3社 Grand Open記念ケーキ}
+&blankimg(カジノ3社グランドオープン記念.png,x=140,y=210)
+#endregion
+#size(50%){　}
+#region(メロンアフタヌーンティー)&b(){メロンアフタヌーンティー}
 &blankimg(アフタヌーンティー_メロン.jpeg,x=160,y=210)
 #endregion
 #size(50%){　}
-#region(梅雨フェス商品,open)&b(){梅雨フェス商品}
+#region(梅雨フェス商品)&b(){梅雨フェス商品}
 &blankimg(イベント商品_梅雨フェス26.jpeg,x=390,y=210)
 #endregion
 
@@ -580,6 +594,7 @@ Vertexオリジナルのスロットマシーン。
 |06/17|イベント出店|[[acqua ovest]]主催「梅雨フェス」にて飲食出店|
 |07/29|スロットRISING! 導入|[[ライジングサン宗介>ライジングサン　宗介]]と[[LosVegas]]の[[星詠あう>星詠　あう]]の共同開発のスロットRISING!を導入|
 |08/29|主催イベント開催|主催イベント「夏祭り」にて飲食出店|
+|12/23|レイドイベント開催|「討伐クエスト：白き悪魔を討伐せよ」開催|
 
 //|mm/dd|出来事|エピソード・備考|
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
