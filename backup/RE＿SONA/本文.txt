@@ -49,7 +49,7 @@
 //***&underdot(#b3ccd7,3px){&space()&font(18px){2026年}&space()}
 #region(開く,open)
 #table_filter(){No.=show,曲名=show,リリース日=show,備考=show}
-#table_style(head=center:#111:#FFF)
+#table_style(head=center:#42829B:#FFF)
 |~No.|~曲名|~リリース日|~備考|h
 
 //|MIDDLE:CENTER:&b(){1}|MIDDLE:CENTER:[[&font(#DA1725){&icon_fa(fa fa-youtube-play)} タイトル>>リンク]]&br()&youtube(リンク,width=300,height=155)|yyyy/mm/dd|備考|
@@ -61,31 +61,28 @@
 　　▲▲▲ 非表示 ▲▲▲}
 //
 //
-//**&font(25,#256A92){&font(35,#06466D){販}売商品 &icon_fa(fa fa-compact-disc)}
-//***&underdot(#b3ccd7,3px){&space()グッズ&space()}
-#co{▼▼▼ 非表示 ▼▼▼
+**&font(25,#256A92){&font(35,#06466D){販}売商品 &icon_fa(fa fa-compact-disc)}
+***&underdot(#b3ccd7,3px){&space()グッズ&space()}
 #region(開く,open)
 #table_filter(){種類=show,画像=show,価格=show,提供開始日=show,商品説明=show,備考=hide}
-#table_style(head=center:#111:#FFF){画像=center,価格=right}
+#table_style(head=center:#42829B:#FFF){画像=center,価格=right}
 |~種類|~画像|~商品名|~価格|~提供開始日|~商品説明|~備考|h
 
 #table_sorter{head=#bbc8e6,even=#f7f7f7,odd=#fff}
 #table_autoincrement(){label=No.}
 #endregion(グッズ)
-　　▲▲▲ 非表示 ▲▲▲}
 //
 //
-//***&underdot(#b3ccd7,3px){&space()CD販売&space()}
-#co{▼▼▼ 非表示 ▼▼▼
+***&underdot(#b3ccd7,3px){&space()CD販売&space()}
 #region(開く,open)
 #table_filter(){タイトル=show,ジャケット=show,価格=show,発売日=show,商品説明=show,備考=hide}
-#table_style(head=center:#111:#FFF){画像=center,価格=right}
+#table_style(head=center:#42829B:#FFF){画像=center,価格=right}
 |~タイトル|~ジャケット|~価格|~発売日|~商品説明|~備考|h
 
 #table_sorter{head=#bbc8e6,even=#f7f7f7,odd=#fff}
 #table_autoincrement(){label=No.}
 #endregion(CD)
-　　▲▲▲ 非表示 ▲▲▲}
+
 **&font(25,#256A92){&font(35,#06466D){来}歴 &icon_fa(fa fa-calendar-check)}
 ***&underdot(#b3ccd7,3px){&space()&font(18px){2026年}&space()}
 #region(開く,open)
@@ -97,7 +94,19 @@
 
 //|mm/dd|出来事|関係者|備考|
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
-//#table_sorter{even=#f0f0f0,odd=#dad8e3}
 #endregion(2026年)
+//
+//
+#co{▼▼▼ 非表示 ▼▼▼
+//***&underdot(#b3ccd7,3px){&space()&font(18px){2027年}&space()}
+#region(開く,open)
+#table_style(head=#42829B:#FFFFFF){}
+#table_filter(){備考=show}
+|~日付|~出来事|~備考|h
+
+//|mm/dd|出来事|関係者|備考|
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#endregion(2027年)
+　　 ▲▲▲ 非表示 ▲▲▲}
 
 #right(){&link_up(🔝ページTOPへ)}

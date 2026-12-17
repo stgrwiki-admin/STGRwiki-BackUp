@@ -505,11 +505,10 @@
 #endregion(Season2)
 //
 //
-#co{
-#region(日付 タイトル)&b(){日付 タイトル}
-&blankimg(画像,x=576,y=324)
+***宣伝広告画像
+#region(アルバイト募集)閉じる
+&blankimg(Urashima_アルバイト広告.jpg,x=300,y=424)
 #endregion
-}
 
 ***ロゴ作成依頼
 #region(料金)閉じる
@@ -521,8 +520,8 @@
 
 #region(チラシ画像)
 &blankimg(Urashima_231024_ロゴ作成依頼.jpg,x=480,y=270)
-#endregion
-#endregion
+#endregion(画像)
+#endregion(ロゴ作成)
 
 #center{
 **&font(27px,#00B7CE){イ}&font(21px){ベント} &font(27px,#00B7CE){&icon_fa(fa fa-ship)}
@@ -678,6 +677,18 @@
 |~主催|[[Urashima]]|
 |~主役|[[保阿呂院　写洛]]|
 #endregion(🔰卒業個展)
+----
+****クリスマス月間（2026/12/17～12/24）
+#region(開く)閉じる
+|&blankimg(イベント26クリスマス月間.jpg,x=212,y=300)|&blankimg(イベント261217_1220.jpg,x=202,y=300)|
+
+#table_style(head=center)
+#table_color(#E0E0E0)
+|~&space(1)|~サンタ人狼|~ディナーショー|~コテージプラン|
+|~開催日時|2026/12/17(木) 23:00〜&br()2026/12/20(日) 23:00〜|2026/12/24(木) 23:00〜|2026/12/24(木) 23:45〜|
+|~場所|8000番地 リゾート|[[Urashima]]|8000番地 リゾート|
+|~主催|[[Urashima]]|[[Urashima]]|[[Urashima]]|
+#endregion(クリスマス月間)
 ----
 /////
 #co(イベント雛形){
