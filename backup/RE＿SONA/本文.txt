@@ -13,10 +13,11 @@
 #contents(fromhere=true,level=2)
 #endregion
 
-**基本情報
+**&font(25,#256A92){&font(35,#06466D){基}本情報 &icon_fa(fa fa-book)}
 -情報を記述
 
-**メンバー
+**&font(25,#256A92){&font(35,#06466D){メ}ンバー &icon_fa(fa fa-users)}
+#region(開く,open)
 #table_style(head=#42829B:#FFFFFF){名前=bold,}
 #table_filter(){名前=show,備考=show,配信=show}
 |~名前|~備考|~配信|h
@@ -26,6 +27,7 @@
 |MIDDLE:[[神楽坂　レイナ]]|　|&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[&font(#6441A4){Twitch}>>https://twitch.tv/koinumamiya]]|
 |MIDDLE:[[琵琶山　法師]]|　|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[&font(#DA1725){YouTube}>>https://youtube.com/@nanaco775]]|
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#endregion(メンバー)
 
 //変更があれば「参加者一覧」への反映もお願いします
 //
@@ -42,7 +44,24 @@
 }
 //
 //
-//**販売商品
+#co{▼▼▼ 非表示 ▼▼▼
+//**&font(25,#256A92){&font(35,#06466D){楽}曲 &icon_fa(fa fa-microphone)}
+//***&underdot(#b3ccd7,3px){&space()&font(18px){2026年}&space()}
+#region(開く,open)
+#table_filter(){No.=show,曲名=show,リリース日=show,備考=show}
+#table_style(head=center:#111:#FFF)
+|~No.|~曲名|~リリース日|~備考|h
+
+//|MIDDLE:CENTER:&b(){1}|MIDDLE:CENTER:[[&font(#DA1725){&icon_fa(fa fa-youtube-play)} タイトル>>リンク]]&br()&youtube(リンク,width=300,height=155)|yyyy/mm/dd|備考|
+//|MIDDLE:CENTER:&b(){2}|MIDDLE:CENTER:[[&font(#DA1725){&icon_fa(fa fa-youtube-play)} タイトル>>リンク]]&br()&youtube(リンク,width=300,height=155)|yyyy/mm/dd|備考|
+//|MIDDLE:CENTER:&b(){3}|MIDDLE:CENTER:[[&font(#DA1725){&icon_fa(fa fa-youtube-play)} タイトル>>リンク]]&br()&youtube(リンク,width=300,height=155)|yyyy/mm/dd|備考|
+#table_sorter{head=#bbc8e6,even=#f7f7f7,odd=#fff}
+//#table_autoincrement(){label=No.}
+#endregion(楽曲)
+　　▲▲▲ 非表示 ▲▲▲}
+//
+//
+//**&font(25,#256A92){&font(35,#06466D){販}売商品 &icon_fa(fa fa-compact-disc)}
 //***&underdot(#b3ccd7,3px){&space()グッズ&space()}
 #co{▼▼▼ 非表示 ▼▼▼
 #region(開く,open)
@@ -59,15 +78,15 @@
 //***&underdot(#b3ccd7,3px){&space()CD販売&space()}
 #co{▼▼▼ 非表示 ▼▼▼
 #region(開く,open)
-#table_filter(){タイトル=show,画像=show,価格=show,発売日=show,商品説明=show,備考=hide}
+#table_filter(){タイトル=show,ジャケット=show,価格=show,発売日=show,商品説明=show,備考=hide}
 #table_style(head=center:#111:#FFF){画像=center,価格=right}
-|~タイトル|~画像|~価格|~発売日|~商品説明|~備考|h
+|~タイトル|~ジャケット|~価格|~発売日|~商品説明|~備考|h
 
 #table_sorter{head=#bbc8e6,even=#f7f7f7,odd=#fff}
 #table_autoincrement(){label=No.}
 #endregion(CD)
 　　▲▲▲ 非表示 ▲▲▲}
-**来歴
+**&font(25,#256A92){&font(35,#06466D){来}歴 &icon_fa(fa fa-calendar-check)}
 ***&underdot(#b3ccd7,3px){&space()&font(18px){2026年}&space()}
 #region(開く,open)
 #table_style(head=#42829B:#FFFFFF){}
