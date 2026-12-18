@@ -44,14 +44,28 @@
 -
 -情報を記述
 
-*エピソード
+*年表
 **2026年
+#region(開く,open)
+#size(90%){{{#table_style(head=center:#FB99FF:#FFF){}
+|~日付|~出来事|~詳細エピソード|~備考|h
+|06/06|入国|ロスサントスに降り立つ||
+|06/14|職業体験|[[飯田書店]]の体験を開始||
+|06/27|&b(){就職}|[[飯田書店]]に就職||
+
+#table_sorter{even=#F7F7F7,odd=fff}}}}
+#endregion(年表 2026年)
+
+//*エピソード
+#co{ ↓一度も更新が行われていないため、非表示にしております
+//**2026年
 #region(mm月,open)&bold(){mm月}
-***mm/dd [[タイトル>>ＵＲＬ]]
+//***mm/dd [[タイトル>>ＵＲＬ]]
 #region(開く,close)閉じる
 -エピソード募集中
 #endregion(dd日)
 #endregion(mm月)
+}
 #co{
 ↓コピー用素材
 
@@ -65,7 +79,6 @@
 #endregion(mm月)
 
 }
-
 *アーカイブ
 #size(90%){&font(#6441A4){&icon_fa(fa fa-twitch)} Twitchの配信アーカイブは一定期間経過後に視聴できなくなりますが、後日、プレイリスト「&font(#DA1725){&icon_fa(fa fa-youtube-play)}[[ストグラSeason2>>https://youtube.com/playlist?list=PLDMVfwFkw-Zjo3gIaCSbspiHkNwMJvS3U&si=0oHu8hZXv38j94DG]]」に順次投稿されます。}
 //
