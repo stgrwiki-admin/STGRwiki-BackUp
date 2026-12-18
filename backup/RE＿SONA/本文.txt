@@ -2,7 +2,7 @@
 
 #table_style(head=#42829B:#FFFFFF){}
 |~グループ名|~&space()&icon_fa(fa fa-comment)&space()|&font(b){&ruby(　){RE:SONA}}|
-|~業種|~&space()&icon_fa(fa fa-user-group)&space()|アーティスト|
+|~業種|~&space()&icon_fa(fa fa-microphone)&space()|アーティスト|
 |~結成日|~&space()&icon_fa(fa fa-flag)&space()|yyyy年mm月dd日&space()&small(){（&countup(yyyy/mm/dd,yd)経過）}&co(){※countupは設立日の1日前に設定}|
 |~所属|~&icon_fa(fa fa-masks-theater)|[[ジョープロ>>半沢　直ふぃ#ジョープロ]]|
 |~拠点|~&icon_fa(fa fa-location-pin)|----番地|
@@ -71,6 +71,23 @@
 #table_sorter{head=#bbc8e6,even=#f7f7f7,odd=#fff}
 #table_autoincrement(){label=No.}
 #endregion(グッズ)
+#co{
+▼画像（スクエアサイズ）
+&blankimg(画像,x=65,y=65)
+
+▼ 食事
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-utensils)|画像|商品名|00,000|yyyy/mm/dd|　|　|
+▼ 飲み物
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-wine-bottle)|画像|商品名|00,000|yyyy/mm/dd|　|　|
+▼ リラックス
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-cloud)|画像|商品名|00,000|yyyy/mm/dd|　|　|
+▼ その他
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-ribbon)|画像|商品名|00,000|yyyy/mm/dd|　|　|
+▼ セット商品
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-gifts)|画像|商品名|00,000|yyyy/mm/dd|　|　|
+▼ ボイス
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-microphone)|画像|商品名|00,000|yyyy/mm/dd|　|　|
+}
 //
 //
 ***&underdot(#b3ccd7,3px){&space()CD販売&space()}
@@ -78,9 +95,15 @@
 #table_filter(){タイトル=show,ジャケット=show,価格=show,発売日=show,商品説明=show,備考=hide}
 #table_style(head=center:#42829B:#FFF){画像=center,価格=right}
 |~タイトル|~ジャケット|~価格|~発売日|~商品説明|~備考|h
-
+//|タイトル|ジャケット|00,000|yyyy/mm/dd|　|　|
+//|タイトル|ジャケット|00,000|yyyy/mm/dd|　|　|
+//|タイトル|ジャケット|00,000|yyyy/mm/dd|　|　|
 #table_sorter{head=#bbc8e6,even=#f7f7f7,odd=#fff}
 #table_autoincrement(){label=No.}
+//
+//▼ジャケット画像（スクエアサイズ）
+//&blankimg(画像,x=100,y=100)
+//
 #endregion(CD)
 
 **&font(25,#256A92){&font(35,#06466D){来}歴 &icon_fa(fa fa-calendar-check)}

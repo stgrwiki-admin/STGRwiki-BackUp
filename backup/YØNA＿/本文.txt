@@ -13,15 +13,15 @@
 #contents(fromhere=true,level=2)
 #endregion
 
-**基本情報
+**&font(25,#104079){&font(35,#001f43){基}本情報 &icon_fa(fa fa-moon)}
 -情報を記述
 
-**メンバー
+**&font(25,#104079){&font(35,#001f43){メ}ンバー &icon_fa(fa fa-user-group)}
 #table_style(head=#131862:#FFFFFF){名前=bold,}
 #table_filter(){名前=show,備考=show,配信=show}
-|~名前|~備考|~配信|h
-|MIDDLE:[[夜仲　コウ]]|　|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[&font(#DA1725){YouTube}>>https://www.youtube.com/@mahirukou]]&br()&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[&font(#6441A4){Twitch}>>https://www.twitch.tv/mahirukou]]|
-|MIDDLE:[[ホシ・バミオ]]|　|&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[&font(#6441A4){Twitch}>>https://www.twitch.tv/hoshibamionpu]] &co(youtube未投稿){&br()&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[&font(#DA1725){YouTube}>>https://youtube.com/channel/UC4T3wk3O6H3M3XoS-VhVypQ]]}|
+|~名前|~兼業|~備考|~配信|h
+|MIDDLE:[[夜仲　コウ]]|[[飯田書店]]&br()[[hantasma]]||MIDDLE:&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[&font(#DA1725){YouTube}>>https://www.youtube.com/@mahirukou]]&br()&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[&font(#6441A4){Twitch}>>https://www.twitch.tv/mahirukou]]|
+|MIDDLE:[[ホシ・バミオ]]|[[LUNA Garage]]&br()[[ベーカリー早苗]]&br()[[救急隊>>ロスサントス救急救命隊]]||MIDDLE:&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[&font(#6441A4){Twitch}>>https://www.twitch.tv/hoshibamionpu]] &co(youtube未投稿){&br()&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[&font(#DA1725){YouTube}>>https://youtube.com/channel/UC4T3wk3O6H3M3XoS-VhVypQ]]}|
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 //
 //変更があれば「参加者一覧」への反映もお願いします
@@ -37,8 +37,33 @@
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 }
 
-**来歴
-***2026年
+//
+//
+#co{
+//**&font(25,#104079){&font(35,#001f43){販}売商品 &icon_fa(fa fa-compact-disc)}
+//***&underdot(#1c5ba5,3px){&space()グッズ&space()}
+#region(開く,open)
+#table_filter(){種類=show,画像=show,価格=show,提供開始日=show,商品説明=show,備考=hide}
+#table_style(head=center:#131862:#FFF){画像=center,価格=right}
+|~種類|~画像|~商品名|~価格|~提供開始日|~商品説明|~備考|h
+
+#table_sorter{head=#bbc8e6,even=#f7f7f7,odd=#fff}
+#table_autoincrement(){label=No.}
+#endregion(グッズ)
+//
+//
+//***&underdot(#1c5ba5,3px){&space()CD販売&space()}
+#region(開く,open)
+#table_filter(){タイトル=show,ジャケット=show,価格=show,発売日=show,商品説明=show,備考=hide}
+#table_style(head=center:#131862:#FFF){画像=center,価格=right}
+|~タイトル|~ジャケット|~価格|~発売日|~商品説明|~備考|h
+
+#table_sorter{head=#bbc8e6,even=#f7f7f7,odd=#fff}
+#table_autoincrement(){label=No.}
+#endregion(CD)
+}
+**&font(25,#104079){&font(35,#001f43){来}歴 &icon_fa(fa fa-calendar-week)}
+***&underdot(#1c5ba5,3px){&space()&font(18px){2026年}&space()}
 #region(開く,open)
 #table_style(head=#131862:#FFFFFF){}
 #table_filter(){備考=show}

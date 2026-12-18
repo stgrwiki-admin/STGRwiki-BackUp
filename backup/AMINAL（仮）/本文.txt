@@ -173,10 +173,10 @@
 #region(開く,open)&icon_fa(fa-solid fa-compact-disc)&space()= Music
 #table_filter(){種類=show,画像=show,価格=show,提供開始日=hide,商品説明=show}
 #table_style(head=#696969:#F9FCFF){No.=center,価格=right,種類=center}
-|~種類|~画像|~商品名|~価格|~提供開始日|~商品説明|h
-//|MIDDLE:CENTER:&icon_fa(fa-solid fa-compact-disc)|&blankimg(画像,x=56,y=56)|商品名|00,000|yyyy/mm/dd|　|
-//|MIDDLE:CENTER:&icon_fa(fa-solid fa-compact-disc)|&blankimg(画像,x=56,y=56)|商品名|00,000|yyyy/mm/dd|　|
-//|MIDDLE:CENTER:&icon_fa(fa-solid fa-compact-disc)|&blankimg(画像,x=56,y=56)|商品名|00,000|yyyy/mm/dd|　|
+|~種類|~ジャケット|~商品名|~価格|~提供開始日|~商品説明|h
+//|MIDDLE:CENTER:&icon_fa(fa-solid fa-compact-disc)|&blankimg(画像,x=70,y=70)|商品名|00,000|yyyy/mm/dd|　|
+//|MIDDLE:CENTER:&icon_fa(fa-solid fa-compact-disc)|&blankimg(画像,x=70,y=70)|商品名|00,000|yyyy/mm/dd|　|
+//|MIDDLE:CENTER:&icon_fa(fa-solid fa-compact-disc)|&blankimg(画像,x=70,y=70)|商品名|00,000|yyyy/mm/dd|　|
 
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
@@ -211,6 +211,8 @@
 #table_filter(){関係者=hide,備考=hide}
 |~日付|~出来事|~関係者|~備考|h
 |12/11|[[不動産>>Wizardry Works]]の[[パン　チャン]]と[[閃光寺　亜夢]]に店舗内装の建築を依頼|[[日々]]、[[閃光寺　亜夢]]、[[パン　チャン]]|打ち合わせ用に[[日々]]がイメージ図を作成した|
+|12/17|内装のお披露目に立ち会う|　|　|
+
 //|mm/dd|出来事|関係者|備考|
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion(2026年)
