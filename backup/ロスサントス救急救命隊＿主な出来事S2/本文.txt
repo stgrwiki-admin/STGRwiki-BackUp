@@ -388,20 +388,38 @@
 #endregion
 #size(50%){　}
 ・&b(){レクリエーション内容}
-
+レース／〇‪✕‬‪‪クイズ
 ・&b(){各視点一覧}
 &b(){【YouTube 視聴可能なライブ配信アーカイブ】}
-#openclose(show=▼一覧){{{
-//&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[名前>>URL]]
-//&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[名前>>URL]]
-//&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[名前>>URL]]
-//&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[名前>>URL]]
-//&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[名前>>URL]]
+#size(50%){　}
+#region(一覧)#size(90%){{{|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[橘かげまる>>URL]]|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[天羽よつは>>https://www.youtube.com/live/7KRTUE8eBvY]]|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[神崎治>>https://www.youtube.com/live/Eo9jsOkq9-8]]|
+|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[カテジ>>https://www.youtube.com/live/Y5mVgom5IwI]]|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[ももみ>>https://www.youtube.com/live/gjwksWOMaFs]]|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[雷堂ましろ>>https://www.youtube.com/live/lZKH_2fAFqI]]|
+|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[ノビーラング>>https://www.youtube.com/live/XGmv-czCRWY]]|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[サンクチュアリたえこ>>https://www.youtube.com/live/s5xR-8V-8o4]]|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[箱根しおん>>https://www.youtube.com/live/LOImcgniCDo]]|
+|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[はがかける>>https://www.youtube.com/live/NWJs4Fx9JXo]]|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[猿飛サンタロー>>https://www.youtube.com/live/2Pcl-g5gk9U]]|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[ホシ・バミオ>>https://www.youtube.com/live/2QA_quhcI1E]]|
+|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[grow>>https://www.youtube.com/live/kmuFNquQby0]]|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[小茶林はたぴ>>URL]]||
 //&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[名前>>URL]]
 }}}
+#endregion
 #size(50%){　}
 &b(){【切り抜き動画】}
 //|&font(#DA1725){&icon_fa(fa-brands fa-youtube)}[[キャラクター名視点>>動画リンク]]|
+#areaedit(end)
+#endregion
+----
+・&b(){12月19日　公務員合同クリスマス会}
+#region(開く)
+#areaedit()
+・&b(){参加した隊員一覧}
+#region(開く)
+//#size(90%){{{|[[名前]]|[[名前]]|[[名前]]|[[名前]]|
+//}}}
+#endregion
+#size(50%){　}
+-&b(){レクリエーション内容}
+
+・&b(){各視点一覧}
+&b(){【切り抜き動画】}
+&font(#DA1725){&icon_fa(fa-brands fa-youtube)}[[キャラクター名視点>>動画リンク]] 
 #areaedit(end)
 #endregion
 ----
