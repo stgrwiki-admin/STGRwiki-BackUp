@@ -1,3 +1,9 @@
+name: STGR Wiki Backup
+
+concurrency:
+  group: stgr-wiki-backup
+  cancel-in-progress: false
+
 import os
 import re
 import base64
