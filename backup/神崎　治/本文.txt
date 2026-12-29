@@ -9,9 +9,14 @@
 //
 //
 *&color(#FFFFFF){&font(#f39800){&icon_fa(fa fa-user-circle)} プロフィール}
-&font(#ddd,10px){Season2のアップの顔写真を入手次第変更予定}
-#center(){}
+#center{&image(神崎治.jpeg,y=300,x=300)}
+
+#region(Season1)
+#center{
 #slide_img(auto=3,position=center,width=300,height=300){top1.jpg,top3.jpg,top2.jpg,top4.jpeg,夏フェス2.jpeg}
+}
+#endregion(Season1)
+
 &bold(){「わけわかんねぇ事言ってんじゃねぇよっ！！！」}&br()&bold(){「よつはァ〜」}
 
 #table_filter(){Season１=hide,Season２=show}
@@ -71,6 +76,7 @@
 &font(b,16px,#f39800){Season２}
 &font(20px,#f39800){⚫︎}タブレットの設定は中国語 &small(){▶︎} 救急隊 [[&icon_fa(fa fa-video)>>https://www.youtube.com/live/7dSVASZP1SA?si=rUoAO4fv2Fnk5CST&t=14706s]]（4:05:06~）
 &font(20px,#f39800){⚫︎}レギオンで宣伝 &small(){▶︎} 救急隊 [[&icon_fa(fa fa-film)>>https://youtu.be/wcZXCAUPiFw?si=jCinETJdTJwQtOlz]]/[[&icon_fa(fa fa-video)>>https://www.youtube.com/live/hwYkbHfrCGM?si=MMCDNbFiyPrJbb_E&t=4379s]]（1:12:59~）
+&font(20px,#f39800){⚫︎}コマーシャル &small(){▶︎} [[スタジオカテジ>>STADIO KATEJI（スタジオカテジ）]] [[&icon_fa(fa fa-film)>>https://youtu.be/9si9IMGjuOY]]
 
 //
 #areaedit(end)
@@ -520,11 +526,11 @@
 &youtube(https://www.youtube.com/embed/-uXL1gno4-U?si=ybe65MNCRUgYPVGN){250,140}
 
 [[&font(#f39800){&bold(){&icon_fa(fa fa-solid fa-youtube-play)Season２ アーカイブ再生リスト}}>>https://youtube.com/playlist?list=PL9QrhFeMNI3G9w3g7WcLcEUEQ8_uONBYT&si=SGItdSzs0zOvjRAy]]&font(#f39800){&icon_fa(fa fa-external-link)}
-&small(){[[2025・2026年>>神崎　治/S2アーカイブ2025-2026]]} / 
+&small(){[[Season2>>神崎　治/S2アーカイブ]]} / 
 //┏━━━━━━━━━━━━━━━━━━━━━━━━┓
 //　　　　　アーカイブ
 //┗━━━━━━━━━━━━━━━━━━━━━━━━┛
-#include(神崎　治/S2アーカイブ2025-2026)
+#include(神崎　治/S2アーカイブ)
 
 #right(){&link_up(🔝ページTOPへ)}
 *&color(#e0e0e0){&font(#f39800){&icon_fa(fa fa-video)} 切り抜き動画 Season１}

@@ -83,7 +83,9 @@
 //レギュラー商品＝店舗に始めから用意されていた商品
 //種類＝food,drink,relax,others など
 #endregion
-
+#size(50%){　}
+//
+//
 ***コスメ商品一覧
 #region(開く,open)
 #table_filter(){No.=show,種類=show,価格=show,提供開始日=hide,商品説明=show}
@@ -100,9 +102,11 @@
 //レギュラー商品＝店舗に始めから用意されていた商品
 //種類＝food,drink,relax,others など
 #endregion
-
-***飲食商品一覧
-#region(開く,open)&font(b,11px){種類＝Food,Drink,Joint,Relax,Others など}
+#size(50%){　}
+//
+//
+***商品一覧
+#region(開く,open)&font(b,11px){種類＝Food,Drink,Joint,Others など}
 #table_filter(){No.=show,種類=show,価格=show,提供開始日=hide,商品説明=show}
 #table_style(head=#57BCD4:#FFFFFF){No.=center,価格=right}
 |~種類|~商品名|~価格|~提供開始日|~商品説明|h
@@ -110,14 +114,17 @@
 |Food|ラベンダーブルームマカロン|¥3,000|2026/07/11|　|
 |Drink|あまあまいちごミルク|¥3,000|2026/07/11|　|
 |Drink|アイスアメリカーノ|¥3,000|2026/07/11|　|
+|Joint|HAND CREAM Fig Wood Musk|10,000|2026/12/23|　|
+|Joint|HAND CREAM White Tea Jasmine|10,000|2026/12/23|　|
 //|種類|商品名|価格|yyyy/mm/dd|説明|
 #table_sorter{even=#f5feff,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
 #endregion
+#size(50%){　}
 //
-#co(){
-***限定商品
-#region(開く)
+//
+***イベント・期間限定商品
+#region(開く)&font(b,11px){種類＝Food,Drink,Joint,Relax,Others など}
 #table_filter(){No.=show,種類=show,価格=show,提供開始日=hide,商品説明=show}
 #table_style(head=#57BCD4:#FFFFFF){No.=center,価格=right}
 |~種類|~商品名|~価格|~提供開始日|~商品説明|h
@@ -129,7 +136,7 @@
 #table_autoincrement(){label=No.}
 //種類＝food,drink,relax,others など
 #endregion
-}
+//
 //
 #co(){
 ***オーダーメイド商品
@@ -166,6 +173,7 @@
 |MIDDLE:CENTER:~2026/08/05 カスタムコスメ|
 |&blankimg(Ailemu_カスタムコスメ購入の流れ.jpeg,x=330,y=190)|
 #endregion(カスタムコスメ)
+#size(50%){　}
 //
 #co{▼コピー用
 #region(yyyy/mm/dd タイトル,open)&b(){yyyy/mm/dd タイトル}
@@ -173,13 +181,27 @@
 #endregion
 #size(50%){　}
 }
-#co{
-//***商品画像
-#region(開く,open)
-
-#endregion(商品画像)
-}
+***商品画像
+#region(2026/12/23 ハンドクリーム,open)
+#table_style(head=#e7f4f8)
+|MIDDLE:CENTER:~2026/12/23 ハンドクリーム|
+|&blankimg(エリュム_商品261223.png,x=330,y=190)|
+#endregion(2026/12/23 ハンドクリーム)
+#size(50%){　}
 //
+#co{▼コピー用
+#region(yyyy/mm/dd タイトル,open)&b(){yyyy/mm/dd タイトル}
+//&image(ここに画像のURLを入力,y=360)
+#endregion
+#size(50%){　}
+}
+***イベント・期間限定商品
+#region(2026/12/23 クリスマス限定ギフト,open)
+#table_style(head=#e7f4f8)
+|MIDDLE:CENTER:~2026/12/23 クリスマス限定ギフト|
+|&blankimg(クリスマス.png,x=220,y=290)|
+#endregion(2026/12/23 クリスマス限定ギフト)
+#size(50%){　}
 //
 #co{▼コピー用
 #region(yyyy/mm/dd タイトル,open)&b(){yyyy/mm/dd タイトル}
@@ -236,7 +258,7 @@
 
 **&font(35,#00b7ce){&icon_fa(fa fa-solid fa-pen-clip)} &font(25,#81CFDE){沿革}
 ***2026年
-#region(開く,open)
+#region(開く)
 #table_filter(){関係者=hide,エピソード・備考=show}
 #table_style(head=#57BCD4:#FFFFFF){}
 |~日付|~出来事|~関係者|~エピソード・備考|h

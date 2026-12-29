@@ -717,7 +717,7 @@
 #endregion(8月)
 
 &big(){&color(#8da0b6){【9月】}}
-#region(開く　038～044,open)
+#region(開く　038～044)
 #areaedit()
 #table_style(head=#640125:#FFFFFF:center){配信日=right}
 #table_filter(){配信日=show,配信タイトル=show,主な出来事=hide,備考=show}
@@ -732,17 +732,18 @@
 #table_zebra(#f0f0f0,#fff,#640125)
 #areaedit(end)
 #endregion(9月)
-#co(){
-&big(){&color(#8da0b6){【10月】}}
+
+&big(){&color(#8da0b6){【12月】}}
 #region(開く　045～,open)
 #areaedit()
 #table_style(head=#640125:#FFFFFF:center){配信日=right}
 #table_filter(){配信日=show,配信タイトル=show,主な出来事=hide,備考=show}
 |~配信日|~配信タイトル|~主な出来事|~備考|h
-|MIDDLE:2026/10/00|&font(#6441A4){&icon_fa(fa fa-twitch)}[[Season2/045 #ストグラ>>リンク]]|MIDDLE:|MIDDLE:&space(20)|
+|MIDDLE:2026/12/24|&font(#6441A4){&icon_fa(fa fa-twitch)}[[Season2/045 #ストグラ>>https://www.twitch.tv/videos/2967652493]]|MIDDLE:|MIDDLE:&space(20)|
+|MIDDLE:2026/12/25|&font(#6441A4){&icon_fa(fa fa-twitch)}[[Season2/046 #ストグラ>>https://www.twitch.tv/videos/2968424814]]|MIDDLE:|MIDDLE:|
 #table_zebra(#f0f0f0,#fff,#640125)
 #areaedit(end)
-#endregion(10月)}
+#endregion(12月)
 
 
 #co(){//-----------------------------------------------------------------------------------------
@@ -1079,6 +1080,7 @@
 |MIDDLE:2026/09/14|MIDDLE:人生ゲーム|MIDDLE:&font(#6441A4){&icon_fa(fa fa-twitch)}[[【メルティーノア】人生ゲーム /空衣御侍,キミトス,梵人,おらんじ～な 【梵人視点】>>https://www.twitch.tv/videos/2873965170]]|SIZE(11):MIDDLE:|SIZE(11):MIDDLE:空衣御侍／おらんじ～な／キミトス|
 |MIDDLE:2026/09/30|MIDDLE:BOMBANANA!|MIDDLE:&font(#DA1725){&icon_fa(fa fa-youtube-play)}[[【 BOMBANANA! 】見〇聞か〇言わ〇てきなゲームで遊ぶ とうかいねこ,島ゴリ 【梵人】>>https://youtu.be/DBCCTujGAh8]]|SIZE(11):MIDDLE:|SIZE(11):MIDDLE:とうかいねこ／島ゴリ|
 |MIDDLE:2026/10/06|MIDDLE:WARDOGS|MIDDLE:&font(#DA1725){&icon_fa(fa fa-youtube-play)}[[【WARDOGS】魔王もたまには火器を扱うそうです/空衣御侍,キミトス,おらんじ～な【メルティーノア】>>https://youtu.be/NJPnZtph_vw]]|SIZE(11):MIDDLE:|SIZE(11):MIDDLE:空衣御侍／おらんじ～な／キミトス|
+|MIDDLE:2026/12/28|MIDDLE:OUTLIER|MIDDLE:&font(#6441A4){&icon_fa(fa fa-twitch)}[[【SHIRAHAコラボ】OUTLIERをやるらしい 【梵人/メルティーノア】>>https://www.twitch.tv/videos/2971097074]]|SIZE(11):MIDDLE:|SIZE(11):MIDDLE:キミトス/猫月みお/幼少ギミック/kamiya/&br()尖莉せにゃ/みかちー/かなででで|
 #table_zebra(#f0f0f0,#fff,#3A003A)
 #areaedit(end)
 

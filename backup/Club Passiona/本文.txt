@@ -8,8 +8,9 @@ ClubPassiona_店内.jpg,Screenshot_2026030.jpg,Screenshot_20260305.jpg,
 //❗️不要な行は削除して使用してください
 #table_style(head=#A45ABC:#FFF){}
 |~店名|~&icon_fa(fa fa-store)|&ruby(クラブ パッショーナ){Club Passiona}|
-|~業種|~&icon_fa(fa fa-)|飲食店,酒場(バー)|
-|~開業日|~&icon_fa(fa fa-flag)|2026年3月20日&space()&small(){（&countup(2026/03/20,yd)経過）}|
+|~業種|~&icon_fa(fa fa-champagne-glasses)|飲食店,酒場(バー)|
+|~開業日|~&icon_fa(fa fa-flag)|2026年3月20日&co(){&space()&small(){（&countup(2026/03/20,yd)経過）} }|
+|~閉店日|~&icon_fa(fa fa-flag)|2026年12月23日&space()&small(){（278日間）}|
 |~所在地|~&icon_fa(fa fa-map-marker)|8050番地|
 |~TwiX|~&icon_fa(fa fa-dove)|@cp8050|
 |~オーナー(会長)|~&icon_fa(fa fa-user-secret)|&bold(){[[アイドゥラー　ヨシャパテ]]}|
@@ -25,6 +26,7 @@ ClubPassiona_店内.jpg,Screenshot_2026030.jpg,Screenshot_20260305.jpg,
 ・2026年2月25日ジョブ付与
 ・2026年3月20日開業
 ・イベント会社＆レーベルPプロ(Passion Prosperity Project)拠点
+・2026年12月23日オーナー帰国に伴い閉店
 
 **&font(b,#444){☆コンセプト☆}
 ・住民みんなの憩いの場を目指す

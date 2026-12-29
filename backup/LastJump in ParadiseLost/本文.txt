@@ -2,15 +2,19 @@
 #slide_img(auto=2,position=left,height=280,width=450){20251227_twix.jpg,20260105_twix.jpg}
 
 //❗️不要な行は削除して使用してください
+//
+//|~店名|~&icon_fa(fa fa-store)|&ruby(てんぽめい){店舗名}|
+//
 #table_style(head=center:#D44C4C:#FFF){名前=bold}
-|~店名|~&icon_fa(fa fa-store)|&color(#6BBFC0){&icon_fa(fa fa-crown)}&ruby( ラストジャンプ){ LastJump} &ruby(イン){in} &ruby(パラダイスロスト){ParadiseLost}（らすぱら）|
+|~店名|~&icon_fa(fa fa-crown)|&ruby( ラストジャンプ){ LastJump} &ruby(イン){in} &ruby(パラダイスロスト){ParadiseLost}（らすぱら）|
 |~業種|~&icon_fa(fa fa-heart fa-flip)|メイドカフェ|
 |~開業日|~&icon_fa(fa fa-flag)|2025年12月27日&space()&small(){（&countup(2025/12/27,yd)経過）}|
 |~所在地|~&icon_fa(fa fa-map-marker)|7334番地|
 |~公式TwiX|~&icon_fa(fa fa-twitter fa-flip-horizontal fa-fw)|@lastjump|
-|~メイド長|~&icon_fa(fa-solid fa-user-tie)|初代 &bold(){[[豆乳　ちゃんもも]]}&br()二代目 &bold(){[[萌愛　くしゅり]]}|
-//|~オーナー(会長)|~&icon_fa(fa fa-user-secret)|&bold(){[[名　前]]}|
-//|~副社長(副店長)|~&space()&icon_fa(fa-solid fa-user)&space()|&bold(){[[名　前]]}|
+|~メイド長|~&icon_fa(fa-solid fa-user-tie)|初代 &bold(){[[豆乳　ちゃんもも]]}&br()二代目 &bold(){[[萌愛　くしゅり]]}&br()三代目 &bold(){[[精一杯　まさ子]]}|
+|~オーナー|~&icon_fa(fa fa-user-secret)|&bold(){[[タラ　ちゃん]]}|
+|~所属|~&space()&icon_fa(fa fa-sitemap fa-fw)&space()|&bold(){&size(13px){[[モンスターハウスプロダクション]]}}&small(){（&countup(2026/12/25,yd)経過）} |
+//
 //開業日は正式なものを、市長から店舗を購入した日は基本情報へお願いします
 
 &font(b,20,#D44C4C){「おかえるなさいませ！お嬢様、ご主人様！」}
@@ -19,9 +23,13 @@
 #contents(fromhere=true,level=2)
 #endregion
 **基本情報
--season1の世界線で[[PARADISE LOST]]を経営していた[[豆乳　ちゃんもも]]がseason2でカエルカフェを居抜きで利用したメイドカフェ「LastJump in ParadiseLost」略して「らすぱら」をオープンした。
--おまじないのカロリーが高いのでスタッフになるべく多く還元する方針（請求割合は店3：スタッフ7）で経営。バレンタインなどの季節限定特別メニュー、おむらいちゅやチェキなどのサービスメニューで経営の安定化を図っている。
+-LastJump in ParadiseLostは、Season1でメイドカフェ「[[PARADISE LOST]]」を経営していた[[豆乳　ちゃんもも]]が、Season2の新しい街で開業したメイドカフェである。
+-旧カフェの経験を引き継ぎ、Season2ではカエルカフェの物件を居抜きで利用して営業を開始した。
+-接客ではメイド・執事によるお給仕、おまじない、オリジナルメニュー、チェキなどを提供。おまじないの売上については、店舗3：スタッフ7の割合で還元する方針を採用していた。
+-スタッフが接客で活躍できる環境を重視しながら、季節限定商品やサービスメニューによる経営の安定化を図っている。
 -[[豆乳　ちゃんもも]]より[[高橋　滅論]]が出禁にされており、オーナーが変わった現在も出禁の状態となっている。
+-二代目メイド長の[[萌愛　くしゅり]]が帰国するに伴い、経営権を[[モンスターハウスプロダクション]]へ譲渡、[[タラ　ちゃん]]がオーナー、[[精一杯　まさ子]]が三代目メイド長となった。
+
 **従業員情報
 ***従業員
 #region(開く,open)
@@ -31,13 +39,15 @@
 |執事|[[寝千代　りお]]|2025/12/27||
 |メイド|[[パキ　ち]]|2025/12/27||
 |メイド|[[広場　うた子]]|2026/01/01||
-|二代目メイド長|[[萌愛　くしゅり]]|2026/01/03|[[豆乳　ちゃんもも]]の帰国に伴い、二代目店長を任された。|
+|二代目メイド長|[[萌愛　くしゅり]]|2026/01/03|[[豆乳　ちゃんもも]]の帰国に伴い、8/30二代目店長を任された。|
 |メイド|[[チン ソリーヌ>えだまめもん]]|2026/01/31||
 |執事|[[ライジングサン　宗介]]|2026/02/09|メイドは封印|
 |執事|[[福田　明宏]]|2026/06/07||
-|メイド|[[精一杯　まさ子]]|2026/12/11|[[萌愛　くしゅり]]の帰国に伴い、三代目店長候補として雇用された。|
+|三代目メイド長|[[精一杯　まさ子]]|2026/12/11|[[萌愛　くしゅり]]の帰国に伴い、三代目店長候補として雇用された。&br()12/25に[[萌愛　くしゅり]]、[[タラ　ちゃん]]と話し合い正式に店長を任された。|
+|オーナー|[[タラ　ちゃん]]|2026/12/25|[[萌愛　くしゅり]]の帰国に伴い、オーナーとして雇用された。&br()基本的には問題が起きた際に、フォローする為ジョブを持っている状態。|
+
 //|役職|[[名　前]]|yyyy/mm/dd|備考|
-#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#table_sorter{even=#fffbfb,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
 #endregion
 //
@@ -99,7 +109,7 @@
 **商品情報
 //テンプレートはレギュラー・オリジナルで用意されていますが、種類ごとやメニュー表ごとなどお店に合った見やすい形があれば変えてください。
 ***商品一覧
-#region(,open)
+#region(開く,open)
 #table_filter(){No.=show,種類=show,価格=show,提供開始日=hide,商品説明=show}
 #table_style(head=center:#D44C4C:#FFF){No.=center,価格=right}
 |~種類|~商品名|~価格|~提供開始日|~商品説明|h
@@ -114,14 +124,14 @@
 //|food|らすぱらValentine's day chocolate 2026|5,000|2026年02月04日|ご主人様、お嬢様に愛をこめて…♡|
 //|food+service|カスタムチョコ|50,000|2026年02月04日|①箱の色②リボンの色③チョコ文字が選べます|
 //|種類|商品名|価格|提供開始日|説明|
-#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#table_sorter{even=#fffbfb,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
 ※2026/02/15時点の価格
-//レギュラー商品＝店舗に始めから用意されていた商品
-//種類＝food,drink,relax,others など
 #endregion
+//
+//
 ***限定商品
-#region(,open)
+#region(開く,open)
 #table_filter(){No.=show,種類=show,価格=show,登録者=hide,登録日=hide,提供開始日=hide,商品説明=show}
 #table_style(head=center:#D44C4C:#FFF){No.=center,価格=right}
 |~種類|~商品名|~価格|~登録者|~登録日|~提供開始日|~商品説明|h
@@ -132,80 +142,87 @@
 |特殊|イースターチケットどーなちゅセット|0|[[豆乳　ちゃんもも]]|26/04/09|26/04/10|イースターエッグ柄のどーなちゅセットです。豆乳ラテと共にどうぞ♡|
 |food+drink|イースター限定どーなちゅセット|6000|[[豆乳　ちゃんもも]]|26/04/09|26/04/10|イースターエッグ柄のどーなちゅセットです。豆乳ラテと共にどうぞ♡|
 //|種類|商品名|価格|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd|説明|
-#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#table_sorter{even=#fffbfb,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-//オリジナル商品＝ボスメニューから登録した商品
-//種類＝food,drink,relax,others など
 #endregion
 
 **メニュー画像
 ***2026年
-#region(開く,open)閉じる
+#region(一覧)閉じる
 ****プレオープン時メニュー
 #region(,close)
 &image(カフェ.jpg,y=400)
 #endregion
-
 ****2026/01/02メニュー
 #region(,close)
 &image(20260102.png,y=400)
 #endregion
-
 ****2026/01/09メニュー
 #region(,close)
 &image(20260109.png,y=400)
 #endregion
-
 ****2026/02/04メニュー
 #region(,close)
 &image(260205.png,y=400)
 &image(260205_2.png,y=400)
 #endregion
-
 ****2026/02/15メニュー
 #region(,open)
 &image(260214.png,y=400)
 #endregion
-
 ****2026/03/08 Whiteday限定めにゅー
 #region(,close)
 &image(20260308.png,y=400)
 #endregion
-
 ****2026/04/10 Easter限定めにゅー
 #region(,close)
 &image(260410_2.png,y=400)
 #endregion
-
 ****2026/05/02 Lv☆COINがちゃ
 #region(,open)
 &image(260502.png,y=400)
 #endregion
-
 ****2026/06/10 めれにくす 1st Live Goods
 #region(,open)
 &image(260610_2.png,y=400)
 #endregion
-
 #endregion(2026年 画像一覧)
+//
+//
+***2027年
+#region(開く,open)
+
+#endregion
+#co{
+//****yyyy/mm/dd タイトル
+#region(開く,open)
+&image(画像,width=300,height=210)
+#endregion
+}
 
 **沿革／雇用情報
-&image(20260328.png,x=400)
+#region(メイド募集ポスター)
+&image(20260328.png,x=450)
+#endregion
+
 ***2025年
 #region(開く)
 #table_filter(){関係者・エピソード・備考=show}
-#table_style(head=center:#E0E0E0)
+#table_style(head=center:#D44C4C:#FFF)
 |~日付|~出来事|~関係者|~エピソード・備考|h
 |12/27|店舗の営業開始|[[豆乳　ちゃんもも]]||
 |~|オープンメンバー|[[トウ　ユン]]&br()[[日々]]&br()[[平井　善之]]&br()[[寝千代　りお]]&br()[[パキ　ち]]&br()[[鳳華　マア]]||
 |12/31|テナント料サブスク加入|[[山下　ひろし]]|ひろくんご主人さまとしてメイド長からおまじないを受けた|
-#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#table_sorter{even=#fffbfb,odd=#FFFFFF}
 #endregion
-***2026年
-****上半期
+#size(50%){　}
+&font(b,16px,#444){2026年}
+#size(40%){　}
+#region(開く)閉じる
+***上半期
 #region(開く,close)
 #table_filter(){関係者・エピソード・備考=show}
-#table_style(head=center:#E0E0E0)
+#table_style(head=center:#D44C4C:#FFF)
 |~日付|~出来事|~関係者|~エピソード・備考|h
 |01/01|雇用|[[広場　うた子]]|S1に引き続き社員として雇用|
 |01/02|体験、雇用|[[アルタ・スカイブルー]]|トウユンさんから紹介されたアルタさんを体験受入|
@@ -245,33 +262,44 @@
 |06/07|雇用|[[福田　明宏]]|社員として雇用|
 |06/10|イベント|[[めれにくす]]|&image(260610_1s.jpg, height=300)|
 //|mm/dd|出来事|関係者|エピソード・備考|
-#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#table_sorter{even=#fffbfb,odd=#FFFFFF}
 #endregion(上半期)
-****下半期
+***下半期
+#region(開く,close)
+#table_filter(){関係者=hide,エピソード・備考=show}
+#table_style(head=center:#D44C4C:#FFF)
+|~日付|~出来事|~関係者|~エピソード・備考|h
+|12/25|三代目メイド長&br()オーナー就任&br()総合商社 所属|[[萌愛　くしゅり]]、[[精一杯　まさ子]]、[[タラ　ちゃん]]|[[萌愛　くしゅり]]の帰国に伴い[[精一杯　まさ子]]が三代目メイド長に就任&br()[[タラ　ちゃん]]がオーナーに就任&br()[[モンスターハウスプロダクション]]の傘下に加わることとなった|
+#table_sorter{even=#fffbfb,odd=#FFFFFF}
+#endregion(2026年 下半期)
+#endregion(2026年)
+***2027年
 #region(開く,open)
-#table_filter(){関係者・エピソード・備考=show}
-#table_style(head=center:#E0E0E0)
+#table_filter(){関係者=hide,エピソード・備考=show}
+#table_style(head=center:#D44C4C:#FFF)
 |~日付|~出来事|~関係者|~エピソード・備考|h
 
 //|mm/dd|出来事|関係者|エピソード・備考|
-#table_sorter{even=#F7F7F7,odd=#FFFFFF}
-#endregion
+#table_sorter{even=#fffbfb,odd=#FFFFFF}
+#endregion(2027年)
 
 **関連情報
 ***イベント
-#table_style(head=center:#D44C4C){日付=right,#=center}
-|~&color(#FFF){日付}|~&color(#FFF){タイトル}|~&color(#FFF){公式サイトなど}|~&color(#FFF){場所}|~&color(#FFF){備考}|
-|2026/04/29～06/28|ストグラ街歩き in 大阪|[[ストグラ街歩き in 大阪>>https://cs-front.co.jp/sutogura_osaka/]]|大阪|飲食店コラボ「[[Last Jump in Papradise Lost]]」＠[[カフェe-maid>>https://www.e-maid.net/]]|
-#table_sorter{even=#f7f7f7,odd=#fff}
-
-&image(https://cs-front.co.jp/sutogura_osaka/menu/lastjump.png,y=400)
-
+#region(2026,remember)2026
+#table_style(head=center:#D44C4C:#FFF){日付=right,#=center}
+|~日付|~タイトル|~公式サイトなど|~場所|~備考|
+|2026/04/29～06/28|ストグラ街歩き in 大阪&br()&blankimg(https://cs-front.co.jp/sutogura_osaka/menu/lastjump.png,x=250,y=180)|[[ストグラ街歩き in 大阪>>https://cs-front.co.jp/sutogura_osaka/]]|大阪|飲食店コラボ「[[Last Jump in Papradise Lost]]」＠[[カフェe-maid>>https://www.e-maid.net/]]|
+#table_sorter{even=#fffbfb,odd=#fff}
+#table_autoincrement(){label=No.}
+#endregion
+//
+//
 ***ストグラ外コラボ
 #region(2026,remember)2026
-#table_style(head=center:#D44C4C){日付=right,#=center}
-|~&color(#FFF){日付}|~&color(#FFF){配信タイトル}|~&color(#FFF){参加者}|~&color(#FFF){備考}|
+#table_style(head=center:#D44C4C:#FFF){日付=right,#=center}
+|~日付|~配信タイトル|~参加者|~備考|
 |2026/01/13|らすぱら新春ゴルフ大会|猫街もも（[[豆乳　ちゃんもも]]）&br()Rin（[[日々]]）&br()アメザリひらい（[[平井　善之]]）&br()ぎこちゃん（[[寝千代　りお]]）&br()灯油（[[トウ　ユン]]））|Golf It!|
-#table_sorter{even=#f7f7f7,odd=#fff}
+#table_sorter{even=#fffbfb,odd=#fff}
+#table_autoincrement(){label=No.}
 #endregion
-
 #right(){&link_up(🔝ページTOPへ)}

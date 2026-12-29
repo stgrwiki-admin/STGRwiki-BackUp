@@ -135,7 +135,7 @@
 //
 ***Season2
 #region(一覧,open)
-#region(2026年,open)
+#region(2026年,close)
 #areaedit()
 #size(90%){{{#table_filter(){No.=show,種類=show,価格=show,関係者=show,提供開始日=hide,商品説明=show,備考=hide}
 #table_style(head=center:#0a98f0:#fff){No.=center,価格=right}
@@ -175,6 +175,18 @@
 //種類＝food,drink,relax,others など
 #areaedit(end)
 #endregion(2026年)
+#size(50%){　}
+#region(2027年,open)
+#areaedit()
+#size(90%){{{#table_filter(){No.=show,種類=show,価格=show,関係者=show,提供開始日=hide,商品説明=show,備考=hide}
+#table_style(head=center:#0a98f0:#fff){No.=center,価格=right}
+|~カテゴリー|~商品名|~価格|~関係者|~提供開始日|~商品説明|~備考|h
+
+//|種類|商品名|価格|関係者|yyyy/mm/dd|説明|備考|
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#table_autoincrement(){label=No.,start=1}}}}
+#areaedit(end)
+#endregion(2027年)
 #endregion(Season2)
 //
 //
@@ -312,7 +324,7 @@
 //
 //
 ***2026年 下半期販売書籍
-#region(開く,open)
+#region(開く,close)
 #region(BREATING DOWN S)&bold(){BREATING DOWN S}
 男たちのプライドを掛けた戦いを収めたDVD
 &image(BREATING DOWN S_パッケージ.png,y=400)
@@ -384,6 +396,10 @@
 //▲▲▲ 書影 長くなったので新刊など数冊だけopen ▲▲▲
 //
 //
+***2027年 上半期販売書籍
+#region(開く,open)
+
+#endregion(2027年 上半期)
 #co{
 #region(タイトル,open)&bold(){タイトル}
 説明文(Twixの販売告知文を元に記載していく方針)
@@ -427,7 +443,7 @@
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
 ***2026年
-#region(,open)
+#region(開く)
 #table_filter(){関係者=hide,エピソード・備考=show}
 #table_style(head=center:#0a98f0:#fff)
 |~日付|~出来事|~関係者|~エピソード・備考|h
@@ -456,6 +472,15 @@
 |10/23|DVD発売||「ロス上等」|
 |~|新刊発売|[[ジト村 ミシロ]]|「ロスサントス攻略本-基礎筋肉編-」|
 |10/25|新刊発売||「救急隊名鑑」|
+
+//|mm/dd|出来事|関係者|エピソード・備考|
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#endregion
+***2027年
+#region(開く,open)
+#table_filter(){関係者=hide,エピソード・備考=show}
+#table_style(head=center:#0a98f0:#fff)
+|~日付|~出来事|~関係者|~エピソード・備考|h
 
 //|mm/dd|出来事|関係者|エピソード・備考|
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}

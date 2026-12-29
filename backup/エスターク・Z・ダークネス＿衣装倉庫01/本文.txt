@@ -79,7 +79,7 @@
 |~&blankimg(バケモノ01.png,x=180,y=300)|~&blankimg(バケモノ_スーツ.png,x=180,y=300)|~&blankimg(バケモノ_水着.png,x=180,y=300)|~&blankimg(バケモノ_冬服.png,x=180,y=300)|
 |~バケ モノ|~バケ モノスーツ|~バケ モノ水着|~バケ モノ冬服|
 |&font(12){市民交流用の衣装&br()エスタークと切り分けているが&br()最近人格が分かれ始めている}|&font(12){フォーマル用&br()[[魔女の酒場]]などでカウンターに&br()立つときに着ることがある}|&font(12){セクシー用}|&font(12){冬服用に作成した服}|
-|&font(12)
+
 
 #endregion
 
@@ -92,7 +92,7 @@
 #table_style(head=#ffcdcf:100%:center){}
 |~&blankimg(メスターク_正装スーツ02.png,x=180,y=300)|~&blankimg(メスターク_正装スーツ03.png,x=180,y=300)|~&blankimg(メスターク_大型服02.png,x=180,y=300)|~&blankimg(メスターク_島取01.png,x=180,y=300)|
 |~正装スーツ②|~正装スーツ③|~大型服②|~島取り服|
-|&font(12){[[ALLIN]]の正装から崩した服。&br()主に武器取引の際に着ていく。}|&font(12){[[ALLIN]]の正装から崩した服。}|&font(12){以前使用していた大型服。&br()通称ヤクザ服。&br()みんなこの大型服には&br()戻りたくないらしい。}|&font(12){{島取り用の服。&br()みんな気に入っている大型服。}|
+|&font(12){[[ALLIN]]の正装から崩した服。&br()主に武器取引の際に着ていく。}|&font(12){[[ALLIN]]の正装から崩した服。}|&font(12){以前使用していた大型服。&br()通称ヤクザ服。&br()みんなこの大型服には&br()戻りたくないらしい。}|&font(12){島取り用の服。&br()みんな気に入っている大型服。}|
 
 #table_style(head=#ffcdcf:100%:center){}
 |~&blankimg(メスターク_ぬいぐるみや.png,x=180,y=300)|~&blankimg(メスターク_闇メカニック.png,x=180,y=300)|~&blankimg(メスターク_闇メカニック_冬服.png,x=180,y=300)|~&blankimg(メスターク_大型服03.png,x=180,y=300)|~&blankimg(メスターク_大型服01.png,x=180,y=300)|
@@ -141,16 +141,21 @@
 #endregion
 #endregion
 #endregion
-#Endregion
+//▼Season 2はここから▼
 
 ***&size(120%){&bgcolor(#99b6ff){&nbsp()&font(#474747,90%) &color(#00000){Season 2}&nbsp(26)}}
 #Region(▶開く,open)▼閉じる
 ***&underdot(#99b6ff,2px){&icon_fa(fa fa-user-secret)仕事服}
 #region(▶開く)&b(){▼閉じる}
 #table_style(head=#ffcdcf:100%:center){}
-|~&blankimg(エス02_戦闘服01.png,x=180,y=300)|~&blankimg(エス02餡スーツ01.png,x=180,y=300)|~&blankimg(エス02餡スーツ02.png,x=180,y=300)|~&blankimg(エス02_わんも〜Cafe_犬01.png,x=180,y=300)|~&blankimg(エス02_わんも〜Cafe_牛01.png,x=180,y=300)|
-|~戦闘服01|~餡ブレラスーツ01|~餡ブレラスーツ02|~わんも〜Cafe_犬|~わんも〜Cafe_牛|
-|&font(12){餡ブレラ犯罪用の服}|&font(12){餡ブレラのスーツ服}|&font(12){餡ブレラのスーツ服}|&font(12){わんも〜Cafeの作業服}|&font(12){わんも〜Cafeの作業服}|
+|~&blankimg(エス02_戦闘服01.png,x=180,y=300)|~&blankimg(エス02_戦闘服01_02.png,x=180,y=300)|~&blankimg(エス02餡スーツ01.png,x=180,y=300)|~&blankimg(エス02餡スーツ02.png,x=180,y=300)|~&blankimg(エス02_わんも〜Cafe_犬01.png,x=180,y=300)|
+|~戦闘服01|~戦闘服01_02|~餡ブレラスーツ01|~餡ブレラスーツ02|~わんも〜Cafe_犬|
+|&font(12){餡ブレラ犯罪用の服}|&font(12){餡ブレラ犯罪用の服 髪型ショート版}|&font(12){餡ブレラのスーツ服}|&font(12){餡ブレラのスーツ服}|&font(12){わんも〜Cafeの作業服}|
+
+#table_style(head=#ffcdcf:100%:center){}
+|~&blankimg(エス02_わんも〜Cafe_牛01.png,x=180,y=300)|~&blankimg(エス02_餡防衛大臣01.png,x=180,y=300)|
+|~わんも〜Cafe_牛|~餡防衛大臣服|
+|&font(12){わんも〜Cafeの作業服}|&font(12){ボスがいないときの防衛服}|
 #endregion
 
 ***&underdot(#99b6ff,2px){&icon_fa(fa fa-shirt)私服}
@@ -166,9 +171,9 @@
 |&font(12){餡ダイビング時に変更}|&font(12){オスタークの頃の格好}|&font(12){収穫祭参加時の浴衣}|&font(12){ジェイクさんたちと&br()ブースティングのお揃い服}|&font(12){私服兼変装}|
 
 #table_style(head=#ffcdcf:100%:center){}
-|~&blankimg(エス02_私服07.png,x=180,y=300)|~&blankimg(エス02_私服08.png,x=180,y=300)|~&blankimg(エス02_私服09.png,x=180,y=300)|~&blankimg(エス02_私服10.png,x=180,y=300)|
-|~私服07|~私服08|~私服09|~運動服|
-|&font(12){私服兼変装}|&font(12){結婚式参列用の服}|&font(12){冬服の私服}|&font(12){ラジオ体操の服}|
+|~&blankimg(エス02_私服07.png,x=180,y=300)|~&blankimg(エス02_私服08.png,x=180,y=300)|~&blankimg(エス02_私服09.png,x=180,y=300)|~&blankimg(エス02_私服09_02.png,x=180,y=300)|~&blankimg(エス02_私服10.png,x=180,y=300)|
+|~私服07|~私服08|~私服09|~私服09_02|~運動服|
+|&font(12){私服兼変装}|&font(12){結婚式参列用の服}|&font(12){冬服の私服}|&font(12){冬服の私服 髪型ショート版}|&font(12){ラジオ体操の服}|
 #endregion
 
 ***&underdot(#99b6ff,2px){&icon_fa(fa-solid fa-glasses)変装服}
@@ -207,9 +212,9 @@
 ***&underdot(#99b6ff,2px){&icon_fa(fas fa-microphone-alt)※ネタバレ服}
 #region(▶開く)&b(){▼閉じる}
 #table_style(head=#ffcdcf:100%:center){}
-|~&blankimg(エス02_わざもん01.png,x=180,y=300)|~&blankimg(エス02_わざもん02.png,x=180,y=300)|~&blankimg(エス02_わざもん03.png,x=180,y=300)|~&blankimg(エス02_わざもん04.png,x=180,y=300)|
-|~あくまメイン衣装|~あくまウェディング衣装|~あくま私服|~あくま衣装|
-|&font(12){「わざとじゃないもん！」の衣装}|&font(12){「結婚の賛否歌」の衣装}|&font(12){あくまの私服}|&font(12){「いぎありっ！」の衣装}|
+|~&blankimg(エス02_わざもん01.png,x=180,y=300)|~&blankimg(エス02_わざもん02.png,x=180,y=300)|~&blankimg(エス02_わざもん03.png,x=180,y=300)|~&blankimg(エス02_わざもん04.png,x=180,y=300)|~&blankimg(エス02_わざもん05.png,x=180,y=300)|
+|~あくまメイン衣装|~あくまウェディング衣装|~あくま私服|~あくま裁判衣装|~あくまクリスマス衣装|
+|&font(12){「わざとじゃないもん！」の衣装}|&font(12){「結婚の賛否歌」の衣装}|&font(12){あくまの私服}|&font(12){「いぎありっ！」の衣装}|&font(12){「そろそろクリスマス」の衣装}|
 #endregion
 
 

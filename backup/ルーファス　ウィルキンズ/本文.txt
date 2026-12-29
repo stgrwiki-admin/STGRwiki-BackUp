@@ -70,6 +70,7 @@
 //
 //-----------------------------------------------------------------------------------------------------
 //
+#co(){
 **一時帰国
 2026/09/26～現在、イギリスへ一時帰国中。
 &font(#acacac,12px){※機材不調によりストグラ休止中}
@@ -80,7 +81,7 @@
 
 //
 //-----------------------------------------------------------------------------------------------------
-//
+//}
 **&size(22){人物}
 #table_style(head=#640125:#FFFFFF)
 |~&space(2)一人称&space(2)|私(わたくし、わたし)|
@@ -923,6 +924,7 @@
 #table_filter(){画像=hide,入手日=hide,ナンバー=hide,概要=show}
 |~物|~車種|~画像|~入手日|~ナンバー|~概要|h
 |MIDDLE:&icon_fa(fa fa-car)|MIDDLE:[[Dinka Blista>>https://w.atwiki.jp/gtav/pages/164.html]]&br()&size(10){ディンカ：ブリスタ}|&blankimg(Blista.png,x=91,y=61)|MIDDLE:2026/02/01|MIDDLE:9P6CEX58|MIDDLE:転送後、[[やいち郎>銭形　やいち郎]]から勧められ、贈られた車両。|
+|MIDDLE:&icon_fa(fa fa-car)|MIDDLE:[[Classique Broadway>>https://w.atwiki.jp/gtav/pages/2953.html]]&br()&size(10){クラシーク：ブロードウェイ}|&blankimg(Broadway.png,x=91,y=61)|MIDDLE:2026/12/25|MIDDLE:3D4H6WUG|MIDDLE:[[イチカ>イチカ　ウィルキンズ]]から、誕生日プレゼントとして贈られた車両。|
 #table_zebra(#f0f0f0, #fff, #640125)
 #areaedit(end)
 #endregion
@@ -992,8 +994,8 @@
 #size(50%){　}
 #region(通常衣装)
 #table_style(head=center)
-|&blankimg(デフォルト.png,x=230,Y=330)|&blankimg(帽子ルーファス.png,x=230,Y=330)|&blankimg(紫.png,x=230,Y=330)|&blankimg(えーっと.png,x=230,Y=330)|&blankimg(秋服.png,x=230,Y=330)|&blankimg(秋服2.png,x=230,Y=330)|&blankimg(秋服2赤.png,x=230,Y=330)|
-|~デフォルト|~帽子ルーファス|~紫|~えーっと&font(10px,#acacac){(原文ママ)}|~秋服|~秋服2|~秋服2赤|
+|&blankimg(デフォルト.png,x=230,Y=330)|&blankimg(帽子ルーファス.png,x=230,Y=330)|&blankimg(紫.png,x=230,Y=330)|&blankimg(えーっと.png,x=230,Y=330)|&blankimg(秋服.png,x=230,Y=330)|&blankimg(秋服2.png,x=230,Y=330)|&blankimg(秋服2赤.png,x=230,Y=330)|&blankimg(冬服_S2.png,x=230,Y=330)|
+|~デフォルト|~帽子ルーファス|~紫|~えーっと&font(10px,#acacac){(原文ママ)}|~秋服|~秋服2|~秋服2赤|~冬服|
 #endregion(通常衣装)
 #size(50%){　}
 #region(仕事衣装)
@@ -1383,7 +1385,7 @@
 &aname(STGR METROPOLIS,option=nolink){}
 #region(STGR METROPOLIS　あらすじ)閉じる
 ・ルーファスは、[[キミトス>三階堂　キミトス]]からの指示で、とある調査を依頼される。
-・だが、いつものように街中の店を巡りながら、巷を騒がせている"ある噂"についての住民たちから話を聞いていくも、出てくるのはどれも同じような内容で、的を射ていないものばかり。
+・だが、いつものように街中の店を巡りながら、巷を騒がせている"ある噂"について住民たちから話を聞いていくも、出てくるのはどれも同じような内容で、的を射ていないものばかり。
 ・有力な情報がない旨を、キミトスに電話で報告するルーファスだったが、そんな彼の耳に届いてきたのは、転送後の世界ではまだ整備されていないはずの、電車が走る音。そして目に飛び込んできたのは、満月だった──
 #endregion
 

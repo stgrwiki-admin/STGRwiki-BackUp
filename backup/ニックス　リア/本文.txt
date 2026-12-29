@@ -10,7 +10,7 @@
 |~出身地|~&icon_fa(fa fa-map-marker)|>|イギリス(の近くにある島国)|
 |~血液型|~&icon_fa(fa fa-heartbeat)|>|B型|
 |~誕生日|~&icon_fa(fa fa-birthday-cake)|>|1999年8月30日 (&countup(1999/8/30,y)歳)|
-|~転入日|~&icon_fa(fa fa-plane)|>|2023年7月28日 (&countup(2023/7/28,yd))|
+|~転入日|~&icon_fa(fa fa-plane)|>|2023年7月28日 (&countup(2023/7/28,yd))&Co(){&br()（キャラクターエンディング済み&small(){（26/10/30）}）}|
 |~職業|~&icon_fa(fa fa-university fa-fw)|&icon_fa(fa fa-shield-halved)&bold(){警察官【[[ロスサントス警察>>ロスサントス警察]]】}&br()&space(4)Grade:5のSuperintendent(警視)&br()&icon_fa(fa-solid fa-handcuffs)&bold(){SWAT副隊長}&br()&space(4)Grade:6のChief(警視正)&br()&icon_fa(fa fa-motorcycle fa-fw)&strong(){バイクディーラー【[[菖光モータース]]】}&br()&icon_fa(fa fa-car-side)&strong(){高級車ディーラー【[[にしのんキングダム]]】}|&icon_fa(fa fa-shield-halved)&bold(){【[[ロスサントス警察>>ロスサントス警察]]】&br()警察官/帝国署(刑務所)署長}&br()&space(4)Grade:4のPolice_Inspector(警部)&br()&icon_fa(fa-solid fa-handcuffs)&space()&bold(){SWAT}&br()&space(4)Grade:6のChief(警視正)|
 |~Twix|~&icon_fa(fa fa-crow)|@koutei|@nix|
 |~着信音|~&icon_fa(fa fa-music)|『[[♪皇帝計数行進曲>>https://www.youtube.com/watch?v=tHmmhOtzygA]]』||
@@ -23,6 +23,8 @@
 //目次にエピソードリンクを表示すると、そのうち長過ぎて目次の意味を為さなくなるため見出しレベル「***」（*3つ）まで表示するように設定しています。
 //バグなのか、アーカイブは何月のアーカイブなど各月の見出しまで表示されているのに、同様の記述をしているエピソードは7月以降が表示されないことと、長くなってきていたので、見出しレベル「**」*2つに変更しました。3つのほうが良ければ戻してください。
 //Xの本アカが乗っ取られ、サブ垢のID変更で本アカになりました。サブアカのURLも消失
+//
+//
 #region(目次を開く)目次
 #contents(fromhere=true,level=2)
 #endregion
@@ -32,6 +34,7 @@
 
 * &font(#ce3d3b){&icon_fa(fa fa-bed)} キャラクター一時エンド
 #twitter_widget3(){<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">配信観てくれてありがとうございました！！<br>これにてニックスリア（皇帝）は一時エンドです。<br>後日譚を配信で少ししたりする可能性はありますが<br>3年3ヶ月皇帝RPを続けてきてとても楽しかったです！！<br>皇帝は今日で一旦卒業でまた逢う日まで！！！<a href="https://x.com/hashtag/%E3%82%B9%E3%83%88%E3%82%B0%E3%83%A9Season2?src=hash&amp;ref_src=twsrc%5Etfw">#ストグラSeason2</a> <a href="https://x.com/hashtag/%E3%83%8B%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AA%E3%82%A2?src=hash&amp;ref_src=twsrc%5Etfw">#ニックスリア</a></p>&mdash; るなりあ@本垢乗っ取られました (@lunaria_ch39) <a href="https://x.com/lunaria_ch39/status/2116196818803683572?ref_src=twsrc%5Etfw">October 30, 2026</a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>}
+&co(){一時と記載されていますが、ご本人が対談でエンド、成仏と表現しているため、一時休止ではなくエンド扱いとします。}
 
 * &font(#ce3d3b){&icon_fa(fa fa-sun)} 基本情報
 &image(F2HRBqxbIAAo-97.jpeg,y=300)
@@ -973,6 +976,7 @@
 |2026/10/18|65|[[&font(#6441A4){&icon_fa(fa fa-twitch)}>>https://www.twitch.tv/videos/2904142667]]￤[[皇帝65日目>>https://www.youtube.com/watch?v=RPbrpcDyGS8]]|最後の警察勤務|
 |2026/10/21|66|[[&font(#6441A4){&icon_fa(fa fa-twitch)}>>https://www.twitch.tv/videos/2906685219]]￤[[『怏怏不楽』 皇帝66日目>>https://www.youtube.com/watch?v=YzDQRFkd2-c]]||
 |2026/10/30|67|[[&font(#6441A4){&icon_fa(fa fa-twitch)}>>https://www.twitch.tv/videos/2914801294]]￤[[『決断の時』 皇帝67日目>>https://www.youtube.com/watch?v=2dd-093Q-Ug]]|一時エンド|
+|2026/12/24|68|[[&font(#6441A4){&icon_fa(fa fa-twitch)}>>https://www.twitch.tv/videos/2967586455]]￤[[『冬がはじまる』 皇帝68日目>>https://www.youtube.com/live/PL7XcfJyzFo]]||
 #table_sorter{even=#f7f7f7,odd=fff}
 #endregion()
 //
@@ -1049,6 +1053,7 @@
 #table_style(head=center:#e69d9d){配信日=right,#=center}
 |~配信日|~タイトル|~共演のパーソナリティー|~備考|h
 |26/12/14|[[【実写ストグラ】前編。ストグラ裏話を本音で対談！皇帝キャラエンド話の裏話や種物語の本音！第13回ゲストはるなりあ/皇帝/ルナホークアイ>>https://www.youtube.com/watch?v=iisIQckc5xs]]|けんつめし|実写|
+|26/12/22|[[【実写ストグラ】後編。ストグラ裏話を本音で対談！警察とギャングの2キャラを演じてるから話せる話！第13回ゲストはるなりあ/皇帝/ルナホークアイ>>https://www.youtube.com/watch?v=n7p5zCVDJls]]|けんつめし|実写|
 #table_sorter{even=#f7f7f7,odd=fff}
 #endregion()
 #right(){&link_up(🔝ページTOPへ)}

@@ -58,7 +58,6 @@
 #endregion
 
 ***&color(#927eba){&icon_fa(fa fa-paw)} 寮の特徴と組み分け方式
-
 #table_style(head=#e0daec,hover=#0F1F31:#fcfcfe:bold){名前=bold,イメージカラー=center,詳細=90%}
 |~名前|~イメージカラー|~使い魔|~詳細|h
 |MIDDLE:CENTER:&space()&ruby(JADE RACCOON){ジェイドラクーン}&space()|MIDDLE:&font(b,#8BA453){Green}|MIDDLE:たぬき|寮長：[[ノビー　ラング]]・[[葛城　司]]&br()知恵と柔軟性があり二面性を持つ|
@@ -128,7 +127,7 @@
 }
 **&font(25,#927eba){&font(35,#5a4498){商}品情報 &icon_fa(fa fa-book-tanakh fa-flip-horizontal)}
 //テンプレートはレギュラー・オリジナルで用意されていますが、種類ごとやメニュー表ごとなどお店に合った見やすい形があれば変えてください。
-***レギュラー商品一覧
+***&font(18px,#927eba){&icon_fa(fa-solid fa-star-and-crescent)}&space()レギュラー商品一覧
 //┏━━━━━━━━━━━━━━━━━━━━━━━━┓
 //
 //　　　　　レギュラー商品一覧
@@ -214,7 +213,8 @@
 🍃&icon_fa(fa-solid fa-wand-magic-sparkles)
 }
 #endregion(ジョイント)
-****Set
+#co{
+//****Set
 //┏━━━━━━━━━━━━━━━━━━━━━━━━┓
 //　　　　　Set
 //┗━━━━━━━━━━━━━━━━━━━━━━━━┛
@@ -227,6 +227,7 @@
 //|種類|商品名|価格|yyyy/mm/dd|説明|備考|
 #table_sorter{even=#fcfcfd,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
+}
 //
 //
 #co{コピー用
@@ -343,6 +344,12 @@
 |&icon_fa(fa-solid fa-wand-magic-sparkles)|🐺使い魔ぬいぐるみ ハロウィン2026|10,000|2026/10/31|誠実で忠誠心が高く、潔癖な魔法使いが多いユークリプス寮の使いわんちゃん🐺&br()いつもかっこいいのに悪魔の姿で惑わせてくる？！「がお〜！こわいだろ〜？」||
 |&icon_fa(fa-solid fa-wand-magic-sparkles)|🐰使い魔ぬいぐるみ ハロウィン2026|10,000|2026/10/31|向上心と好奇心に溢れ、おおきく飛躍する可能性を秘めた魔法使いが多いラピネル寮の使い魔うさぎ🐰&br()あやしいリンゴをもった女王様姿に！「せかいでいちばん、すてきな女王さまはだ～れ？」||
 |&icon_fa(fa-solid fa-wand-magic-sparkles)|🦅使い魔ぬいぐるみ ハロウィン2026|10,000|2026/10/31|自由と力、そして芸術に富んだ魔法使いが多いイグマイト寮の使い魔である鷲🦅&br()ヴァンパイア姿で襲い掛かってきちゃうかも！？「おいしいおいしい血がのみたいな〜！」||
+|&icon_fa(fa-solid fa-utensils)|🎄クリスマスケーキ クリーム味|10,000|2026/12/25|ToYで売っていたカテジサンタとましろトナカイのかわちいクリスマスケーキです！メリークリスマス！|2026/12/19 公務員合同クリスマス会にて配布|
+|&icon_fa(fa-solid fa-utensils)|🎄クリスマスケーキ チョコ味|10,000|2026/12/25|ToYで売っていた鳥野サンタと治トナカイのかわちいクリスマスケーキです！メリークリスマス！|2026/12/19 公務員合同クリスマス会にて配布|
+|&icon_fa(fa-solid fa-wand-magic-sparkles)|🦝使い魔ぬいぐるみ クリスマス2026|10,000|2026/12/25|知恵と柔軟性、二面性のある魔法使いが多いジェイドラクーンの使い魔たぬき🦝&br()マフラーがとってもかわいいサンタさん姿で登場🎅「トナカイさんの角もかわいいでしょ？」||
+|&icon_fa(fa-solid fa-wand-magic-sparkles)|🐺使い魔ぬいぐるみ クリスマス2026|10,000|2026/12/25|誠実で忠誠心が高く、潔癖な魔法使いが多いユークリプス寮の使いわんちゃん🐺&br()クリスマスツリーみたいなかわいいポンチョ姿で登場🎄「いちばんきらきらかがやいてるかも〜？」||
+|&icon_fa(fa-solid fa-wand-magic-sparkles)|🐰使い魔ぬいぐるみ クリスマス2026|10,000|2026/12/25|向上心と好奇心に溢れ、おおきく飛躍する可能性を秘めた魔法使いが多いラピネル寮の使い魔うさぎ🐰&br()フード付きポンチョのかわいい姿で登場🎅「メリークリスマース！たーくさんプレゼントちょうだい？」 ||
+|&icon_fa(fa-solid fa-wand-magic-sparkles)|🦅使い魔ぬいぐるみ クリスマス2026|10,000|2026/12/25|自由と力、そして芸術に富んだ魔法使いが多いイグマイト寮の使い魔である鷲🦅&br()オシャレなポンチョ姿で登場🎅「みんなでいっぱい飾りつけしよう！」||
 
 //|種類|商品名|価格|yyyy/mm/dd|説明|備考|
 #table_sorter{even=#fcfcfd,odd=#FFFFFF}
@@ -364,6 +371,24 @@
 &icon_fa(fa-solid fa-gift)
 }
 #endregion(イベント・期間限定商品)
+#co{
+//***Not for sale
+//┏━━━━━━━━━━━━━━━━━━━━━━━━┓
+//
+//　　　　　非売品
+//
+//┗━━━━━━━━━━━━━━━━━━━━━━━━┛
+#region(開く,close)
+&small(){&icon_fa(fa-solid fa-utensils)&space()= Food / &icon_fa(fa-solid fa-coffee)&space()= Drink / &icon_fa(fa-solid fa-martini-glass)&space()= Alcohol / &icon_fa(fa-solid fa-wand-magic-sparkles)&space()= Relax / &icon_fa(fa-solid fa-ribbon)&space()= Otners}
+#table_filter(){種類=show,詳細=hide,備考=hide}
+#table_style(head=#e0daec){種類=center,詳細=90%,備考=90%}
+|~種類|~商品名|~詳細|~備考|h
+
+//|種類|商品名|詳細|備考|
+#table_sorter{even=#fcfcfd,odd=#FFFFFF}
+#table_autoincrement(){label=No.}
+#endregion(非売品)
+}
 #hr(height=2,color=#927eba)
 ***メニュー表
 //┏━━━━━━━━━━━━━━━━━━━━━━━━┓
@@ -402,13 +427,20 @@
 //
 //┗━━━━━━━━━━━━━━━━━━━━━━━━┛
 #region(開く,open)
-#region(2026/10/31　使い魔ぬいぐるみ ハロウィン2026,open)
+#region(2026/10/31　使い魔ぬいぐるみ ハロウィン2026)
 #table_style(head=center:#f9f9fb)
 |2026/10/31　使い魔ぬいぐるみ ハロウィン2026|h
 |&blankimg(商品261031_使い魔ぬいぐるみ.jpeg,x=300,y=180)|
 #endregion
 #size(50%){　}
-
+#region(2026/12/26　使い魔ぬいぐるみ ホリデー2026,open)
+#table_style(head=center:#f9f9fb)
+|2026/12/26　使い魔ぬいぐるみ ホリデー2026|h
+|&blankimg(商品261226_使い魔ぬいぐるみ.jpeg,x=300,y=180)|
+#endregion
+#size(50%){　}
+//
+//
 #co{▼コピー用
 #region(yyyy/mm/dd　商品名,open)
 #table_style(head=center:#f9f9fb)
@@ -417,24 +449,26 @@
 #endregion
 #size(50%){　}
 }
-
 #endregion(限定商品画像)
-#co{▼▼▼ ここから非表示 ▼▼▼
-//***チラシ・告知画像
+***チラシ・告知画像
 //┏━━━━━━━━━━━━━━━━━━━━━━━━┓
 //
 //　　　　　チラシ・告知画像
 //
 //┗━━━━━━━━━━━━━━━━━━━━━━━━┛
 #region(開く,open)
+#region(2026/12/25 移動販売,open)
+#table_style(head=center:#f9f9fb)
+|2026/12/25　移動販売|h
+|&blankimg(商品261226_移動販売.jpeg,x=300,y=180)|
+#endregion
 #co{
 #region(yyyy/mm/dd 画像名,open)&b(){yyyy/mm/dd 画像名}
-//&blankimg(ここに画像のURLを入力,y=400)
+//&blankimg(ここに画像のURLを入力,x=300,y=180)
 #endregion
 }
 
 #endregion(チラシ・告知画像)
-▲▲▲ ここまで非表示 ▲▲▲}
 #hr(height=2,color=#927eba)
 【　追記･編集 歓迎です。 】
 #right{&font(#927eba){&icon_fa(fa-solid fa-circle-up)&link_anchor(ページトップ){ページTOPへ}}}
@@ -467,7 +501,7 @@
 
 #co{
 #region(yyyy/mm/dd 画像名,open)&b(){yyyy/mm/dd 画像名}
-//&blankimg(ここに画像のURLを入力,y=400)
+//&blankimg(ここに画像のURLを入力,x=300)
 #endregion
 }
 //
@@ -481,7 +515,7 @@
 ▲▲▲ ここまで非表示 ▲▲▲}
 **&font(25,#927eba){&font(35,#5a4498){沿}革 &icon_fa(fa fa-feather-pointed)}
 ***2026年
-#region(開く,open)
+#region(開く,close)
 #table_filter(){関係者=hide,エピソード・備考=show}
 #table_style(head=#e0daec)
 |~日付|~出来事|~関係者|~エピソード・備考|h

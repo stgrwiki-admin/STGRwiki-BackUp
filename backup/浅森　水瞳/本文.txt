@@ -1,21 +1,20 @@
-*プロフィール
+*&font(25px,#5fb2e7){&icon_fa(fa fa-user)} プロフィール
 
 |BGCOLOR(#5fb2e7):&image(浅森水瞳_01.png,y=400)|
 
-//&image(ここに画像のURLを入力,y=400)
-
-//ここからプロフィール
 #table_style(head=#5fb2e7:#fff){}
 |~名前|~&icon_fa(fa fa-user)|&ruby(あさもり){浅森}　&ruby(すいと){水瞳}|
 |~出身地|~&icon_fa(fa fa-location-dot)|日本|
 |~誕生日|~&icon_fa(fa fa-cake-candles)|1993年3月19日 (&countup(1993/3/19,y)歳)|
 |~転入日|~&icon_fa(fa fa-plane-arrival)|2026年08月22日 (&countup(2026/08/22,yd)経過)|
-|~職業|~&icon_fa(fa-solid fa-building-columns)|本屋【&b(){[[飯田書店]]】}&br() メカニック【&b(){[[LUNA Garage]]}】&small(){社員 (2026/10/10~)}&br()イベント会社【&b(){[[御結び]]}】&small(){社員 (2026/11/21~) ※jobなし} |
+|~職業|~&icon_fa(fa-solid fa-building-columns)|本屋【&b(){[[飯田書店]]}】&small(){店員 (2026/9/3~)}&br() メカニック【&b(){[[LUNA Garage]]}】&small(){社員 (2026/10/10~)}|
+|~jobなし&br()職業|~&icon_fa(fa-solid fa-building-columns)|ガソリンスタンド【&b(){[[音姫石油>ガソリンスタンド#3051]]}】&small(){(2026/8/22~)}&br()新聞社【&b()&b(){[[LOSTIMES>わくわくハピネス隊#LOSTIMES-ロスタイムズ-]]}】&small(){(2026/10/17~)}&br()イベント会社【&b(){[[御結び]]}】&small(){社員 (2026/11/21~)}|
 |~TwiX|~&icon_fa(fa fa-twitter fa-flip-horizontal fa-fw)|@asamorisuito|
 |~電話番号|~&icon_fa(fa fa-phone)|(520)506-1780|
 |BGCOLOR(#eee):~&font(#747474){プレイヤー}|BGCOLOR(#eee):~&font(#747474){&icon_fa(fa fa-address-card-o fa-fw)}|大童澄瞳|
 |BGCOLOR(#eee):~&font(#747474){告知等}|BGCOLOR(#eee):~&font(#747474){&icon_fa(fa fa-bullhorn)}|&font(#000){&icon_fa(fa-brands fa-square-x-twitter fa-fw)} [[&font(#000){X (旧Twitter)}>>https://x.com/dennou319]]|
 |BGCOLOR(#eee):~&font(#747474){配信場所}|BGCOLOR(#eee):~&font(#747474){&icon_fa(fa fa-gamepad)}|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[&font(#DA1725){YouTube(ゲームchannel)}>>https://www.youtube.com/@%E5%A4%A7%E7%AB%A5%E6%BE%84%E7%9E%B3%E3%82%B2%E3%83%BC%E3%83%A0channel/streams]] / &font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[&font(#DA1725){YouTube(メイン)}>>https://www.youtube.com/@%E5%A4%A7%E7%AB%A5%E6%BE%84%E7%9E%B3-OowaraSumito]]|
+|BGCOLOR(#eee):~&font(#747474){ガイドライン}|BGCOLOR(#eee):~&font(#747474){&icon_fa(fa fa-circle-info)}|&openclose2(show=▼クリックして表示){&small(){&br()大童澄瞳（浅森水瞳）のストグラ配信は切り抜きOKですが、&br()悪意ある編集はNGです。大童の公式クリップの再編集もOKです！&br()※配信概要欄から引用}}|
 //
 #co{コピー用🔽以下必要な場合にご利用下さい
 
@@ -28,21 +27,40 @@
 #region(目次を開く,open)目次
 #contents(fromhere=true,level=2)
 #endregion
-*基本情報
--ロスサントスに来る前は街を創っていた
---「街を創っていた」という表現だと、思ったように伝わらない雰囲気を感じつつあるので、表現については思案中。→その後、漫画家をしていたという表現に変更。
+*&font(25px,#5fb2e7){&icon_fa(fa fa-address-card-o)} 基本情報
+***&size(110%){&bgcolor(#5fb2e7){&nbsp()&font(#fefefe,90%){　人物概要}&nbsp(10)}}
+-人との会話が極端に少ない仕事(漫画家)をしていたため、人と喋りたいと思いロスサントスへ来た。
 -第一街人は[[ライジングサン　宗介]]
--&b(){絵を描くことが得意}
---漫画が描けるのもあって、その方面でお金稼ぎができれば良いと思い、[[飯田書店]]に就職。
---[[音姫　みつお]]、[[野間]]らから飲食店用の商品画像作成の依頼を受ける。
---自身が原告として関わった裁判の法廷画を自ら描き、それを報じた新聞「LOS TIMES 2026年9月第7号 No.21」に提供した。
+-MBTIはINTP(論理学者)。
+
+***&size(110%){&bgcolor(#5fb2e7){&nbsp()&font(#fefefe,90%){　趣味・嗜好・特技}&nbsp(10)}}
+-青色が好きで、所持している車両も青色が多い。
+-ミリタリー系の服装を好んでよく着用する。
+-カーレースが好きで頻繁に参加しており、車両に自作ステッカーを貼るなどのカスタムも行っている。
+-対話や討論が好きで、特に哲学的な会話を好む。[[アルタ・スカイブルー]]や[[葛城司>>葛城　司]]らと話が合い、時折話し込むことがある。
+
+&font(b,14){&color(#5fb2e7){■} 絵を描くことが得意}
+-ロスサントスに来る前は街を創っていた。&br()「街を創っていた」という表現だと、思ったように伝わらない雰囲気を感じつつあるので、表現については思案中。→その後、漫画家をしていたという表現に変更。
+-漫画が描けるのもあって、その方面でお金稼ぎができれば良いと思い、[[飯田書店]]に就職。
+-[[音姫　みつお]]、[[野間]]らから飲食店用の商品画像作成の依頼を受ける。
+-自身が原告として関わった裁判の法廷画を自ら描き、それを報じた新聞「LOS TIMES 2026年9月第7号 No.21」に提供した。
 //ロスタイムズの画像および法廷画はストグラ内とはいえロスタイムズはサブスク要素なので掲示は一旦控えております。
--&b(){法律に興味アリ}
---ゆくゆくは裁判官になれたらとも考えている。[[葛城>>葛城　司]]さんにコンタクトをとり、この街と夢の法律両方について勉強中
---ドMトナカイのボイスの件で好機と思い、裁判を起こした　&font(70%){関連：[[わからせ裁判>>ロスサントス見聞録/わからせ裁判]]}
+
+&font(b,14){&color(#5fb2e7){■} 法律に興味アリ}
+-法哲学が好き。
+-ゆくゆくは裁判官になれたらとも考えている。[[葛城>>葛城　司]]さんにコンタクトをとり、この街と夢の法律両方について勉強中
+-ドMトナカイのボイスの件で好機と思い、裁判を起こした　&font(70%){関連：[[わからせ裁判>>ロスサントス見聞録/わからせ裁判]]}
+
+***&size(110%){&bgcolor(#5fb2e7){&nbsp()&font(#fefefe,90%){　街での生き方・思想}&nbsp(10)}}
+-白市民として生きたいと思っている。
+-遵法精神を持っており、法律・規範・道徳・倫理を守る。
+-社会のルールを尊重し、また、白市民としてその機能の一端を担うことに重きを置いている。
+-白市民と黒市民との力の均衡に興味がある。
+-愛を以て説けば、犯罪者は更正させることができると考えている。
+//
 
 //
-*関連人物
+*&font(25px,#5fb2e7){&icon_fa(fa fa-users)} 関連人物
 #region(開く,open)
 #table_style(head=center:#5fb2e7:#fff){人物=center,bold}
 |~人物|~関係|
@@ -64,21 +82,23 @@
 |[[呂色　いろ]]|8月に街に来た「8月同期会」の仲間|
 |[[紫音　ウィスタリア]]|わからせ裁判時の裁判員の一人。裁判を経て、[[さとう]]、[[文殊　セイジ]]とともにBのボイスをやらないかと誘ってくれた|
 |[[世良島　三日太郎]]|自分の他に、法廷画を描いてることをTwixで発見。[[わんも〜Cafe]]で会った際にお互いに似顔絵を送りあった|
-|MIDDLE:[[アルタ・スカイブルー]]|一緒にバイトをしながら色んなことについて話す仲。[[ルナガレ>>LUNA Garage]]にも誘ってもらう&br()論理的な思考、声のトーン、見た目の青っぽさなどが相まって[[ルナガレ>>LUNA Garage]]の面々から「アルタ２世」だと言われた&br()協力依頼をされ、LOSTIMESへの写真提供の手伝いをイベント時などに行っている|
+|MIDDLE:[[アルタ・スカイブルー]]|一緒にバイトをしながら色んなことについて話す仲。[[ルナガレ>>LUNA Garage]]にも誘ってもらう&br()論理的な思考、声のトーン、見た目の青っぽさなどが相まって[[ルナガレ>>LUNA Garage]]の面々から「アルタ２世」だと言われた|
 |[[香月　ろぎあ]]|[[よすが]]を初来店した際、夢の創作系イベントの思い出について沢山語り合った|
-|[[黒澤　乃依]]|[[音姫　みつお]]から話を持ちかけられ、北が盛り上がるような謎解きを共に考案している|
+|[[黒澤　乃依]]|音姫石油の同僚。[[音姫　みつお]]から話を持ちかけられ、北が盛り上がるような謎解きを共に考案している|
 #table_sorter{even=#F7F7F7,odd=fff}
 #endregion
 
 //
-*ギャラリー
+*&font(25px,#5fb2e7){&icon_fa(fa-solid fa-image)} ギャラリー
 ***&color(#5fb2e7){&icon_fa(fa fa-square)} &font(110%,b){イラスト}
-|&image(浅森水瞳_0924_自画像.jpg,y=300)|&image(月乃えるな似顔絵.jpg,y=300)|&image(脇逢魔指名手配書.PNG,y=300)|&image(ブロッコリー斎藤指名手配書.png,y=300)|
-|~自画像|~似顔絵|~指名手配書|~指名手配書|
-|(09/24)8月同期会で集まった際に&br()Twixに投稿した画像|(10/25)[[月乃　えるな]]の似顔絵|(10/30)[[脇　逢魔]]の指名手配書。&br()救急隊と警察からの依頼で制作。|(12/04)[[ブロッコリー>ブロッコリー　斎藤]]の指名手配書。&br()[[BJローン]]からの依頼で制作。|
+#region(2026年,open)&bold(){2026年}
+|&image(浅森水瞳_0924_自画像.jpg,y=300)|&image(月乃えるな_似顔絵.jpeg,y=300)|&image(脇逢魔指名手配書.PNG,y=300)|&image(ブロッコリー斎藤指名手配書.png,y=300)|&image(似顔絵_小峯大川加藤.jpeg,y=300)|
+|CENTER:BGCOLOR(#5fb2e7):&font(b,#FFFFFF){自画像}|CENTER:BGCOLOR(#5fb2e7):&font(b,#FFFFFF){似顔絵}|CENTER:BGCOLOR(#5fb2e7):&font(b,#FFFFFF){指名手配書}|CENTER:BGCOLOR(#5fb2e7):&font(b,#FFFFFF){指名手配書}|CENTER:BGCOLOR(#5fb2e7):&font(b,#FFFFFF){似顔絵}|
+|(09/24)8月同期会で集まった際に&br()Twixに投稿した画像|(10/25)[[月乃　えるな]]の似顔絵|(10/30)[[脇　逢魔]]の指名手配書。&br()救急隊と警察からの依頼で制作。|(12/04)[[ブロッコリー>ブロッコリー　斎藤]]の指名手配書。&br()[[BJローン]]からの依頼で制作。|(12/24)[[小峯>小峯　玲]]、[[大川>大　川]]、[[加藤>加藤　圧]]の似顔絵。&br() [[サク フォールド>サク　フォールド]]からの依頼で制作。|
 |&image(カーステッカー.jpg,y=250)|
-|~車両ステッカー|
+|CENTER:BGCOLOR(#5fb2e7):&font(b,#FFFFFF){車両ステッカー}|
 |(11/01)自作ステッカーによる車両カスタム。|
+#endregion(2026年)
 
 #region(Xで投稿された画像)&bold(){Xで投稿された画像}
 [[奴>>不働　めい]]の肖像画
@@ -103,17 +123,20 @@
 #endregion
 
 //
-*エピソード
+*&font(25px,#5fb2e7){&icon_fa(fa fa-calendar-o)} エピソード
 **年表
 ***2026年
 #region(開く,open)
 #table_style(head=center:#5fb2e7:#fff){=center,bold}
 |~日付|~出来事|~詳細エピソード|~備考|h
 |08/22|入国|ロスサントスに降り立つ| |
+|08/22|就職|ガソリンスタンド[[音姫石油>ガソリンスタンド#3051]]に就職| |
 |09/03|就職|本屋[[飯田書店]]に就職| |
 |09/20|裁判|[[コーラボーイ>>ザ！！！コーラボーイ！！！]]・[[不働　めい]]を訴える裁判| |
 |10/10|就職|メカニック[[LUNA Garage]]に就職| |
+|10/18|就職|新聞社[[LOSTIMES>わくわくハピネス隊#LOSTIMES-ロスタイムズ-]]に就職| |
 |11/21|就職|イベント会社[[御結び]]に就職| |
+#table_sorter{even=#F7F7F7,odd=fff}
 
 //|mm/dd|出来事|詳細| |
 #endregion(2026年)
@@ -130,23 +153,23 @@
 #endregion(mm月)
 }
 //
-*アーカイブ
+*&font(25px,#5fb2e7){&icon_fa(fa fa-youtube-play)} アーカイブ
+&small(){※配信日の記載はサーバー解放日に準じ、0時を過ぎてから配信が開始されていても前日の日付で記載しています。}
 ***2026年
 #region(8月)
 &font(b){8月}
-#table_style(head=center:#5fb2e7:#fff){配信日=right,#=center}
+#table_style(head=center:#5fb2e7:#fff)
 |~配信日|~配信タイトル|~備考|h
 |08/22|[[大童澄瞳１日目　浅森水瞳>>https://www.youtube.com/live/r4bNzWZ1aww]]||
 |08/23|[[浅森水瞳２日目>>https://www.youtube.com/live/tPklR2WkzSU]]||
 |08/26|[[浅森水瞳３日目　大童澄瞳>>https://www.youtube.com/live/AHnk-9VVLzI]]||
-|08/29|[[浅森水瞳４日目　大童澄瞳>>https://www.youtube.com/live/jpWn6jrt8WE]]||
-|08/30|[[浅森水瞳４.５日目　大童澄瞳>>https://www.youtube.com/live/UUr6jGgJcko]]||
+|08/29|[[浅森水瞳４日目　大童澄瞳①>>https://www.youtube.com/live/jpWn6jrt8WE]]、[[②>>https://www.youtube.com/live/UUr6jGgJcko]]||
 |08/30|[[浅森水瞳５日目　大童澄瞳>>https://www.youtube.com/live/J4AJ1cSzQho]]||
 #table_sorter{even=#F7F7F7,odd=fff}
 #endregion
 #region(9月)
 &font(b){9月}
-#table_style(head=center:#5fb2e7:#fff){配信日=right,#=center}
+#table_style(head=center:#5fb2e7:#fff)
 |~配信日|~配信タイトル|~備考|h
 |09/02|[[浅森水瞳６日目　大童澄瞳>>https://www.youtube.com/live/3P7Hs1fsWGI]]||
 |09/03|[[浅森水瞳７日目　大童澄瞳>>https://www.youtube.com/live/NNZsCgjGUsA]]||
@@ -164,26 +187,26 @@
 |09/20|[[浅森水瞳１７.５日目　大童澄瞳>>https://www.youtube.com/live/Bb6R43MZ8Gs?si=1jkaDzVPS_xKnjB_]]|わからせボイス裁判|
 |09/23|[[浅森水瞳１８日目　大童澄瞳>>https://www.youtube.com/live/XYPnus_Q39k?si=sA3sgmP__GY9sLYx]]||
 |09/24|[[浅森水瞳１９日目　大童澄瞳>>https://www.youtube.com/live/u1QJK2L2k6E?si=uY8tdYkJFSzeF_pX]]||
-|09/28|[[浅森水瞳２０日目　大童澄瞳>>https://www.youtube.com/live/P918LRfg0fY?si=_t2tfFpZt4haZppE]]||
+|09/27|[[浅森水瞳２０日目　大童澄瞳>>https://www.youtube.com/live/P918LRfg0fY?si=_t2tfFpZt4haZppE]]||
 |09/30|[[浅森水瞳２１日目　大童澄瞳>>https://www.youtube.com/live/AOH1gBlNdXo?si=SrGSthBz86ax-pZ2]]||
 #table_sorter{even=#F7F7F7,odd=fff}
 #endregion
 #region(10月)
 &font(b){10月}
-#table_style(head=center:#5fb2e7:#fff){配信日=right,#=center}
+#table_style(head=center:#5fb2e7:#fff)
 |~配信日|~配信タイトル|~備考|h
 |10/01|[[浅森水瞳２２日目　大童澄瞳>>https://www.youtube.com/live/XbPTJIZa-uI?si=qgjUnyP6_Oinv42f]]||
-|10/03|[[浅森水瞳２３日目　大童澄瞳>>https://www.youtube.com/live/IP0xzDyjPnM?si=NnbSY49EKEb4WZX2]]||
-|10/04|[[浅森水瞳２４日目　大童澄瞳>>https://www.youtube.com/live/goM3J_Tbu1E?si=SkKPjN7KvMe5eXSD]]||
+|10/02|[[浅森水瞳２３日目　大童澄瞳>>https://www.youtube.com/live/IP0xzDyjPnM?si=NnbSY49EKEb4WZX2]]||
+|10/03|[[浅森水瞳２４日目　大童澄瞳>>https://www.youtube.com/live/goM3J_Tbu1E?si=SkKPjN7KvMe5eXSD]]||
 |10/04|[[浅森水瞳２５日目　大童澄瞳>>https://www.youtube.com/live/djujdhtSXSI?si=0_Yfot5cjsULit80]]||
 |10/07|[[浅森水瞳２６日目　大童澄瞳>>https://www.youtube.com/live/3lZyHwM-f_A?si=73nolOZTKVQ9ZIrq]]||
 |10/08|[[浅森水瞳２７日目　大童澄瞳>>https://www.youtube.com/live/SatplLzoV4M?si=NSmqo2GKwaxPm17z]]||
-|10/10|[[浅森水瞳２８日目　大童澄瞳>>https://www.youtube.com/live/dr1ZUr3BJVc?si=GVUfMwxGu0zrFRnn]]|[[LUNA Garage]]就職|
-|10/10|[[浅森水瞳２９日目　大童澄瞳>>https://www.youtube.com/live/2CVd9XOfb50?si=11j0dSiHPb-aiJQh]]||
+|10/09|[[浅森水瞳２８日目　大童澄瞳>>https://www.youtube.com/live/dr1ZUr3BJVc?si=GVUfMwxGu0zrFRnn]]||
+|10/10|[[浅森水瞳２９日目　大童澄瞳>>https://www.youtube.com/live/2CVd9XOfb50?si=11j0dSiHPb-aiJQh]]|[[LUNA Garage]]就職|
 |10/11|[[浅森水瞳３０日目　大童澄瞳>>https://www.youtube.com/live/dPqMFLQcDTk?si=3y4ihkJrySapM-dg]]||
 |10/14|[[浅森水瞳３１日目　大童澄瞳>>https://www.youtube.com/live/n5lVFw9t89I?si=nuhSSC3INsBtweRf]]||
 |10/15|[[浅森水瞳３２日目　大童澄瞳>>https://www.youtube.com/live/kg-582P-uq0?si=qSGAkBv887-jFwDO]]||
-|10/17|[[浅森水瞳３３日目　大童澄瞳>>https://www.youtube.com/live/I_W-YDytpZI?si=kTuhMe6klKxoYprn]]||
+|10/16|[[浅森水瞳３３日目　大童澄瞳>>https://www.youtube.com/live/I_W-YDytpZI?si=kTuhMe6klKxoYprn]]||
 |10/17|[[浅森水瞳３４日目　大童澄瞳>>https://www.youtube.com/live/itLvFRu9FMg?si=iki5T0T-V79_HC08]]||
 |10/18|[[浅森水瞳３５日目　大童澄瞳>>https://www.youtube.com/live/E0fjI7q9zZ8?si=uxewXBdk8olmiF85]]||
 |10/21|[[浅森水瞳３６日目　大童澄瞳>>https://www.youtube.com/live/gImH9p7bi0I?si=8zSHvxUMh4slzFqm]]||
@@ -191,31 +214,31 @@
 |10/23|[[浅森水瞳３８日目　大童澄瞳>>https://www.youtube.com/live/c3KQpiu7l20?si=VPbVt6-ANptn7wec]]||
 |10/24|[[浅森水瞳３９日目　大童澄瞳>>https://www.youtube.com/live/i5H-EbqfvAo?si=6uZEXPsyQYdcwooy]]||
 |10/25|[[浅森水瞳４０日目　大童澄瞳>>https://www.youtube.com/live/I631X8ZPqf4?si=az1BGdKU_SMRuu4O]]||
-|10/28|[[浅森水瞳４１日目　大童澄瞳>>https://www.youtube.com/live/OUhlsZGBl0Y?si=Fm-R4Xsd_qeSX0z4]]||
-|10/28|[[浅森水瞳４２日目　大童澄瞳>>https://www.youtube.com/live/I0H4vfm74ts?si=zE982kW8qTOBAuh5]]||
+|10/28|[[浅森水瞳４１日目　大童澄瞳①>>https://www.youtube.com/live/OUhlsZGBl0Y?si=Fm-R4Xsd_qeSX0z4]]、[[②>>https://www.youtube.com/live/I0H4vfm74ts?si=R8s5RQbUk-09dy5G]]||
+|10/29|[[浅森水瞳４２日目　大童澄瞳>>https://www.youtube.com/live/80TvtcHfhxI?si=z0VDY8HboxFyoPcG]]||
 |10/30|[[浅森水瞳４３日目　大童澄瞳>>https://www.youtube.com/live/5aWdUasipw0?si=AXoM6KVT6exWWkGz]]||
 |10/31|[[浅森水瞳４４日目　大童澄瞳>>https://www.youtube.com/live/W6uQFNg4Kbg?si=HKWuDaDIDdN-Zjlt]]||
 #table_sorter{even=#F7F7F7,odd=fff}
 #endregion
 #region(11月)
 &font(b){11月}
-#table_style(head=center:#5fb2e7:#fff){配信日=right,#=center}
+#table_style(head=center:#5fb2e7:#fff)
 |~配信日|~配信タイトル|~備考|h
 |11/05|[[浅森水瞳４５日目　大童澄瞳①>>https://www.youtube.com/live/5vcRbFLdg-c?si=kRXahpqE9mQPEHSw]]、[[②>>https://www.youtube.com/live/a8kg1jlM9ck?si=N0dIRGpi6H1KCTVZ]]、[[③>>https://www.youtube.com/live/oY2Wqt8Mxi4?si=t2vaoaohYuvLCdFs]]||
-|11/07|[[浅森水瞳４６日目　大童澄瞳>>https://www.youtube.com/live/FgKNaBLouRw?si=L6onzGK4flBngDxb]]||
+|11/06|[[浅森水瞳４６日目　大童澄瞳>>https://www.youtube.com/live/FgKNaBLouRw?si=L6onzGK4flBngDxb]]||
 |11/07|[[浅森水瞳４７日目　大童澄瞳>>https://www.youtube.com/live/Py0dHwM6uU8?si=0a9BmvY1O9r8TQpl]]|パージ裁判陪審員|
 |11/08|[[浅森水瞳４８日目　大童澄瞳>>https://www.youtube.com/live/IZuscrrjX7A?si=7AoiPUf6DvqiR-dT]]||
 |11/11|[[浅森水瞳４９日目　大童澄瞳>>https://www.youtube.com/live/DmUHawOAOY4?si=0Jec-LLOEmaHd3ZH]]||
 |11/12|[[浅森水瞳５０日目　大童澄瞳>>https://www.youtube.com/live/UgBuJMpUWps?si=oNM_kDg0RvERK1Nx]]||
 |11/13|[[浅森水瞳５１日目　大童澄瞳>>https://www.youtube.com/live/z7TPB2fQwqk?si=20lmNx0gmWa88kH6]]||
 |11/14|[[浅森水瞳５２日目　大童澄瞳①>>https://www.youtube.com/live/XJ6iCpvR8D8?si=xt6XQKXEBEGqetfZ]]、[[②>>https://www.youtube.com/live/OBYMQmmuc8U?si=0IC1Bm2DvZXC9p79]]||
-|11/16|[[浅森水瞳５３日目　大童澄瞳>>https://www.youtube.com/live/t5QqzS0Sa0c?si=nJvwhtfHCHiQizPm]]||
+|11/15|[[浅森水瞳５３日目　大童澄瞳>>https://www.youtube.com/live/t5QqzS0Sa0c?si=nJvwhtfHCHiQizPm]]||
 |11/18|[[浅森水瞳５４日目　大童澄瞳>>https://www.youtube.com/live/sE5XjF84ctw?si=T_OBtcEdytfNiKn-]]||
 |11/19|[[浅森水瞳５５日目　大童澄瞳>>https://www.youtube.com/live/q_kcgla3CzU?si=goaR7WvH2FVrmXSF]]||
 |11/21|[[浅森水瞳５６日目　大童澄瞳>>https://www.youtube.com/live/0v6ozAqXo98?si=KXeJ20PqIxlmmtMP]]||
 |11/22|[[浅森水瞳５７日目　大童澄瞳>>https://www.youtube.com/live/pwYS8dwrmzs?si=kUCuFiDvfAT-QiLU]]||
 |11/25|[[浅森水瞳５８日目　大童澄瞳>>https://www.youtube.com/live/fEgVtXVd6m0?si=mBL9G3-RneA7y_P3]]|ラジオ「喋っていいですとも！」出演|
-|11/27|[[番外編浅森水瞳５８.５日目　大童澄瞳>>https://www.youtube.com/live/UjsYNrtFCSM?si=3tRqI-5DgExsMQ31]]||
+|11/26|[[番外編浅森水瞳５８.５日目　大童澄瞳>>https://www.youtube.com/live/UjsYNrtFCSM?si=3tRqI-5DgExsMQ31]]||
 |11/28|[[浅森水瞳５９日目　大童澄瞳>>https://www.youtube.com/live/kcTExJEFPkA?si=oa6btzT1Grcyi-Wm]]||
 |11/29|[[浅森水瞳６０日目　大童澄瞳>>https://www.youtube.com/live/l1InPgIHfs4?si=2rBJ2YWN-s4JpjhP]]|[[The Artemis]]ホスト出勤|
 #table_sorter{even=#F7F7F7,odd=fff}
@@ -223,22 +246,41 @@
 #region(12月,open)
 &font(b){12月}
 #areaedit()
-#table_style(head=center:#5fb2e7:#fff){配信日=right,#=center}
+#table_style(head=center:#5fb2e7:#fff)
 |~配信日|~配信タイトル|~備考|h
 |12/04|[[浅森水瞳６１日目　大童澄瞳>>https://www.youtube.com/live/Yo4ycTA5hDQ?si=ajKDjwOQbGM0HER-]]||
 |12/06|[[浅森水瞳６２日目　大童澄瞳>>https://www.youtube.com/live/Q8Cdv4zZ_vE?si=pTk5fUAQs1hmIvyy]]||
-|12/10|[[浅森水瞳６３日目　大童澄瞳>>https://www.youtube.com/live/QPJ-o3DQtO0?si=ERo8SwyP74Gsg1U9]]||
+|12/09|[[浅森水瞳６３日目　大童澄瞳>>https://www.youtube.com/live/QPJ-o3DQtO0?si=ERo8SwyP74Gsg1U9]]||
+|12/10|[[浅森水瞳６４日目　大童澄瞳>>https://www.youtube.com/live/fK48o7dTzKY?si=iQLsY1AItjtGM0c4]]||
+|12/12|[[浅森水瞳６５日目　大童澄瞳>>https://www.youtube.com/live/UvoHVr6ccSk?si=LPMtI9Xmhi4XtO8b]]||
+|12/13|[[浅森水瞳６６日目　大童澄瞳>>https://www.youtube.com/live/n-oW_coYKWI?si=3CoN_kGTvCWw5EZI]]||
+|12/18|[[浅森水瞳６７日目　大童澄瞳>>https://www.youtube.com/live/fHG9-oNSHes?si=8w8B5ulUUpaYlt2F]]||
+|12/19|[[浅森水瞳６８日目　大童澄瞳>>https://www.youtube.com/live/A2FetTpbhNc?si=5rMXaF7YyHAYYFnN]]||
+|12/23|[[浅森水瞳６９日目　大童澄瞳>>https://www.youtube.com/live/4ERRNU5SB6o?si=HdYvq_jYf8uGccZ9]]|風邪森声出ない瞳|
+|12/24|[[浅森水瞳７０日目　大童澄瞳>>https://www.youtube.com/live/8XoB0saz2Nw?si=FNBSUZFvW6n66ncR]]||
+|12/26|[[浅森水瞳７０日目　大童澄瞳>>https://www.youtube.com/live/RC0SOlgqW5w?si=ngdrUDO5dxqe2xXD]]||
 #areaedit(end)
 #table_sorter{even=#F7F7F7,odd=fff}
 #endregion(2026-12月)
+#co{
+***2027年
+#region(1月,open)
+&font(b){1月}
+#areaedit()
+#table_style(head=center:#5fb2e7:#fff)
+|~配信日|~配信タイトル|~備考|h
+|01/00|[[浅森水瞳６１日目　大童澄瞳>>https://www.youtube.com/live/Yo4ycTA5hDQ?si=ajKDjwOQbGM0HER-]]||
+#table_sorter{even=#F7F7F7,odd=fff}
+#endregion(2027-1月)
+}
 
 //|mm/dd|[[タイトル>>ＵＲＬ]]||
 //
-*動画
+*&font(25px,#5fb2e7){&icon_fa(fa fa-cut)} 切り抜き動画
 ***2026年
 #region(#1 ~ #20,close)
-#table_style(head=center:#5fb2e7:#fff){配信日=right}
-|~配信日|~配信タイトル|~備考|h
+#table_style(head=center:#5fb2e7:#fff)
+|~投稿日|~タイトル|~備考|h
 |08/25|[[【浅森水瞳】２日目、様子のおかしい会話>>https://www.youtube.com/watch?v=8WTG0O69WsY]]||
 |08/29|[[初対面の聖母れりあを魅了しつつ翻弄される浅森水瞳>>https://youtu.be/t4kSuFiG1Jk]]||
 |08/30|[[起きて初手二日酔いで歩けない浅森水瞳>>https://youtu.be/BofRFErQV50]]||
@@ -264,8 +306,8 @@
 #endregion
 //
 #region(#21 ~,open)
-#table_style(head=center:#5fb2e7:#fff){配信日=right}
-|~配信日|~配信タイトル|~備考|h
+#table_style(head=center:#5fb2e7:#fff)
+|~投稿日|~タイトル|~備考|h
 |09/17|[[毒多博士に町の秘密を教えてもらう浅森水瞳>>https://youtu.be/AqRTprGUuQE?si=7hQXjWnEfTlOuVNC]]||
 |09/18|[[大川さんから買ったセフィロスを聞く浅森水瞳>>https://youtu.be/_nNYyRUzYjE?si=7k6Wd9A5GVCbdvF4]]||
 |09/18|[[野間と出会い、バーのメニューを描くことになる浅森水瞳>>https://youtu.be/XZ32ZXiKxH4?si=7Ju77vonTsv5xawx]]||
@@ -278,17 +320,27 @@
 |10/28|[[羽山パティから怪しい電話を受ける浅森>>https://www.youtube.com/watch?v=JReQeszbJ_0]]||
 |11/08|[[音量注意・パージ裁判陪審員浅森の視点>>https://youtu.be/sdtrFNQxtms?si=atFW3vHz7rlfYbtb]]||
 |12/09|[[NOVAが沈められようとする場面を目撃する浅森水瞳>>https://youtu.be/wZP3PVsQsVs?si=nV8TiOyPzcIazUDF]]||
+|12/12|[[えるなさんに溶鉱炉事件を通報したことを伝える>>https://youtu.be/S62-VmT_gOo?si=Gol58uIOIbSEmU9P]]||
+|12/12|[[NOVA溶鉱炉事件から起床後すぐ警察に直行する浅森>>https://youtu.be/gVCAHptQ6P4?si=-ncg7uZBzw_f5mdX]]||
+|12/12|[[NOVA溶鉱炉事件から帰還したアルタに会って全てを聞く浅森>>https://youtu.be/MNqNwvAzdvk?si=oKhur2GeipHZcsC0]]||
 //|mm/dd|n|[[タイトル>>ＵＲＬ]]||
 #table_sorter{even=#F7F7F7,odd=fff}
 #table_autoincrement(){start=21, label=#}
 #endregion
 
-
-*関連リンク
+*&font(25px,#5fb2e7){&icon_fa(fa fa-link)} 関連リンク
 **再生リスト
 [[&font(#DA1725){&icon_fa(fa fa-youtube-play)} STGR Season2>>https://youtube.com/playlist?list=PLUxdIac7IDu8&si=8po1XcZltauk39ZY]]
 [[&font(#DA1725){&icon_fa(fa fa-youtube-play)} ストグラクリップ>>https://youtube.com/playlist?list=PLC2gy8D-UUPY&si=ZMd2gzpHkfLFtaPJ]]
 [[&font(#DA1725){&icon_fa(fa fa-youtube-play)} クリップ>>https://youtube.com/playlist?list=PLBfMcq17VFfI&si=Ljqe7tsmOgvzjm20]]
 [[&font(#DA1725){&icon_fa(fa fa-youtube-play)}【ストグラ】ドMトナカイ事件>>https://youtube.com/playlist?list=PLOQHfcONxKrA&si=M4VKnHSK_EYT16td]]
+
+**ストグラ外コラボ
+#table_style(head=center:#5fb2e7:#fff){配信日=right,#=center}
+|~配信日|~配信タイトル|~メンバー|~備考|h
+|2026/10/19|[[音姫石油でInvokyrインボキア>>https://www.youtube.com/live/tyLVhJplDoI?si=BQwBxmTvCZl9cZ8E]]|[[とうかいねこ>ペトロ　アルドベッグ]]/[[NEUN>>黒澤　乃依]]/[[怠惰>>寝言　怠惰]]/[[御月一>>精一杯　まさ子]]||
+|10/20|[[みつおの友達（みつお含まず）でBOMBANANA！>>https://www.youtube.com/live/i_8tv7Vjz6Q?si=RYEQ8DV3BzhWCUpR]]|[[NEUN>>黒澤　乃依]]/[[ぜろろぺ>>ゼペ・アルテミス]]||
+|12/14|[[ルナガレでGarticPhone>>https://www.youtube.com/live/xkohdyEGwb0?si=iBcUbYGtHsH5bjpc]]|[[せらみかる>>世良島　三日太郎]]/[[こっさり>>こさ　猫弐郎]]/[[しえる>>月乃　えるな]]/[[ぱんくん>>パン　チャン]]/[[彩華すゞり>>ボクジュール　すずり]]/[[たいたい>>捌木　たいたい]]/[[SmiNICO>>板橋　ニコ]]/[[アトラ>>アルタ・スカイブルー]]||
+#table_sorter{even=#F7F7F7,odd=fff}
 
 #right(){&link_up(🔝ページTOPへ)}

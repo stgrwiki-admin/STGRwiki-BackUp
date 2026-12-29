@@ -36,7 +36,6 @@
 |[[銭形　やいち郎]]|2026/06/12|&s(){社長}||
 |[[音姫　みつお]]|2026/06/12|&s(){副社長}→社長|音楽プロデューサー|
 
-
 //|[[名前]]|2026/mm/dd|役職|備考|
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
@@ -44,17 +43,15 @@
 //従業員の変更があれば「参加者一覧」への反映もお願いします
 //
 ***過去メンバー
-#region(開く,open)
+#region(開く,close)
 #table_style(head=#696969:#F9FCFF)
 |~名前|~加入日|~脱退日|~備考|h
 |[[丘猫　まる]]|2026/06/12|2026/10/07|イベンター&br()銭形による体制変更に合わせて離脱。&br()音姫がイベント行うといった場合には外部協力者として仕事を請け負うことは問題ないと伝えた。|
 |[[文殊　セイジ]]|2026/06/12|2026/10/07|イベンター&br()銭形による体制変更に合わせて離脱。&br()音姫がイベント行うといった場合には外部協力者として仕事を請け負うことは問題ないと伝えた。|
-
 //|名前|加入日|yyyy/mm/dd|備考|
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
-
 
 **商品・サービス
 ***音楽配信サイト「エルレコ」
@@ -120,7 +117,7 @@
 }
 **イベント
 ***2026年
-#region(開く,open)
+#region(開く,close)
 #table_style(head=#0072BC:#F9FCFF)
 #table_filter(){出来事=show,内容=show,備考=show}
 |~日付|~出来事|~内容|~備考|h
@@ -150,7 +147,7 @@
 
 **沿革・歴史
 ***2026年
-#region(開く,open)
+#region(開く,close)
 #table_style(head=#0072BC:#F9FCFF)
 #table_filter(){出来事=show,詳細=show,備考=show}
 |~日付|~出来事|~詳細|~備考|h

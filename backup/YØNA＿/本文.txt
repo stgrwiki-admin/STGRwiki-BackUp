@@ -1,4 +1,4 @@
-//&image(ここに画像のURLを入力,y=300)
+#center{&image(YØNA*_ロゴ.jpeg,y=360,x=360)}
 
 #table_style(head=#131862:#FFFFFF){}
 |~グループ名|~&space()&icon_fa(fa fa-asterisk fa-flip)&space()|&font(b,#000){&ruby(よなぼし){𝐘Ø𝐍𝐀*}}|
@@ -64,7 +64,7 @@
 }
 **&font(25,#104079){&font(35,#001f43){来}歴 &icon_fa(fa fa-calendar-week)}
 ***&underdot(#1c5ba5,3px){&space()&font(18px){2026年}&space()}
-#region(開く,open)
+#region(開く)
 #table_style(head=#131862:#FFFFFF){}
 #table_filter(){備考=show}
 |~日付|~出来事|~備考|h

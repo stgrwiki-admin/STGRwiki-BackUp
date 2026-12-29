@@ -571,7 +571,7 @@ Vertexオリジナルのスロットマシーン。
 
 *沿革
 ***2026年
-#region(開く,open)
+#region(開く)
 #table_filter(){エピソード・備考=show}
 #table_style(head=#A194A6:#fff)
 |~日付|~出来事|~エピソード・備考|h
@@ -595,6 +595,14 @@ Vertexオリジナルのスロットマシーン。
 |07/29|スロットRISING! 導入|[[ライジングサン宗介>ライジングサン　宗介]]と[[LosVegas]]の[[星詠あう>星詠　あう]]の共同開発のスロットRISING!を導入|
 |08/29|主催イベント開催|主催イベント「夏祭り」にて飲食出店|
 |12/23|レイドイベント開催|「討伐クエスト：白き悪魔を討伐せよ」開催|
+//|mm/dd|出来事|エピソード・備考|
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#endregion
+***2027年
+#region(開く,open)
+#table_filter(){エピソード・備考=show}
+#table_style(head=#A194A6:#fff)
+|~日付|~出来事|~エピソード・備考|h
 
 //|mm/dd|出来事|エピソード・備考|
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}

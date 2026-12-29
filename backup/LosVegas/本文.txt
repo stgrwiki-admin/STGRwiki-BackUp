@@ -282,9 +282,10 @@
 |~協賛|[[BJローン]]|
 
 #endregion
+
 *沿革
 ***&underdot(#feedc9,3px){&space()2026年&space()}
-#region(開く,open)
+#region(開く)
 #region(上半期)&b(){上半期}
 #table_filter(){エピソード・備考=show}
 #table_style(head=#feedc9)
@@ -310,7 +311,7 @@
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
 #size(50%){　}
-#region(下半期,open)&b(){下半期}
+#region(下半期)&b(){下半期}
 #table_filter(){エピソード・備考=show}
 #table_style(head=#feedc9)
 |~日付|~出来事|~エピソード・備考|h
@@ -323,5 +324,14 @@
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
 #endregion(2026)
+***&underdot(#feedc9,3px){&space()2027年&space()}
+#region(開く,open)
+#table_filter(){エピソード・備考=show}
+#table_style(head=#feedc9)
+|~日付|~出来事|~エピソード・備考|h
+
+//|mm/dd|出来事|エピソード・備考|
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#endregion(2027年)
 
 #right(){&link_up(🔝ページTOPへ)}

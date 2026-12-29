@@ -31,10 +31,10 @@
 ***&underdot(#C0C0C0,3px){&space()スタッフ一覧&space()}
 #region(開く,open)
 #table_style(head=#696969:#F9FCFF)
-#table_filter(){就職日=hide,役職=show,備考=show,兼任=hide,配信=show}
-|~名前|~就職日|~役職|~備考|~兼任|~配信|h
-|[[日々]]|yyyy/mm/dd|オーナー||[[玖雲]]／[[Lanima>>ラニマ]]&br()[[渡戸林業]]／[[素材屋連盟]]|&font(#DA1725){&icon_fa(fa fa-youtube-play)}[[&font(#DA1725){YouTube}>>https://www.youtube.com/channel/UC4wkAf2pIPIoO-SmikQHN2A]]&br()&font(#6441A4){&icon_fa(fa fa-twitch)} [[&font(#6441A4){Twitch}>>https://www.twitch.tv/daily009]]|
-//|[[トウ　ユン]]|yyyy/mm/dd|　||[[玖雲]]／[[Lanima>>ラニマ]]|&font(#DA1725){&icon_fa(fa-brands fa-youtube)}[[&font(#DA1725){YouTube}>>https://www.youtube.com/@touyukann]]&br()&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[&font(#6441A4){Twitch} >>https://twitch.tv/touyukan]]|
+#table_filter(){就職日=hide,役職=show,兼任=hide,備考=show,配信=show}
+|~名前|~就職日|~役職|~兼任|~備考|~配信|h
+|[[日々]]|yyyy/mm/dd|オーナー|[[玖雲]]／[[Lanima>>ラニマ]]&br()[[渡戸林業]]／[[素材屋連盟]]||&font(#DA1725){&icon_fa(fa fa-youtube-play)}[[&font(#DA1725){YouTube}>>https://www.youtube.com/channel/UC4wkAf2pIPIoO-SmikQHN2A]]&br()&font(#6441A4){&icon_fa(fa fa-twitch)} [[&font(#6441A4){Twitch}>>https://www.twitch.tv/daily009]]|
+//|[[トウ　ユン]]|yyyy/mm/dd|　|[[玖雲]]／[[Lanima>>ラニマ]]||&font(#DA1725){&icon_fa(fa-brands fa-youtube)}[[&font(#DA1725){YouTube}>>https://www.youtube.com/@touyukann]]&br()&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[&font(#6441A4){Twitch} >>https://twitch.tv/touyukan]]|
 //|[[名前]]|yyyy/mm/dd|役職|備考|配信|
 //|[[名前]]|yyyy/mm/dd|役職|備考|配信|
 //|[[名前]]|yyyy/mm/dd|役職|備考|配信|
@@ -206,24 +206,33 @@
 
 *&font(25px,#fff){&icon_fa(fa fa-calendar-week)} 年表
 ***&underdot(#C0C0C0,3px){&space()&font(18px){2026年}&space()}
-#region(開く,open)
+#region(開く)
 #table_style(head=#696969:#F9FCFF)
 #table_filter(){関係者=hide,備考=hide}
 |~日付|~出来事|~関係者|~備考|h
 |12/11|[[不動産>>Wizardry Works]]の[[パン　チャン]]と[[閃光寺　亜夢]]に店舗内装の建築を依頼|[[日々]]、[[閃光寺　亜夢]]、[[パン　チャン]]|打ち合わせ用に[[日々]]がイメージ図を作成した|
 |12/17|内装のお披露目に立ち会う|　|　|
-
 //|mm/dd|出来事|関係者|備考|
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion(2026年)
+***&underdot(#C0C0C0,3px){&space()&font(18px){2027年}&space()}
+#region(開く,open)
+#table_style(head=#696969:#F9FCFF)
+#table_filter(){関係者=hide,備考=hide}
+|~日付|~出来事|~関係者|~備考|h
+
+//|mm/dd|出来事|関係者|備考|
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#endregion(2027年)
 
 *&font(25px,#fff){&icon_fa(fa fa-youtube)} 関連動画
 #region(一覧,open)
-#size(90%){{{#table_style(head=center:#696969:#FFF){日付=right,#=center}
-|~日付|~動画タイトル|~備考|h
-|2026/12/12|[[&font(#DA1725){&icon_fa(fa fa-youtube-play)} 【過去最難】ラニマ飲食店「AMINAL」が過去１難しい建築確定【閃光寺亜夢】>>https://youtu.be/TDb5ZFUT8uM?si=wFxrMOwr4lcw_5WW]]||
-|2026/12/14|[[&font(#DA1725){&icon_fa(fa fa-youtube-play)} 【快挙】無理だと思われた2階の円形客席を成し遂げた【閃光寺亜夢】>>https://youtu.be/mS6jLQbxdVA?si=UEQFWa6Mo11lrC70]]||
-|2026/12/18|[[&font(#DA1725){&icon_fa(fa fa-youtube-play)} 【大絶賛】円形VIP席を見せたAMINAL一同のリアクションが最高すぎた【閃光寺亜夢】>>https://youtu.be/Gn4-erQif20?si=0imGg82EeiBTC5xR]]||
+#size(90%){{{#table_filter(){視点=show,備考=hide}
+#table_style(head=center:#696969:#FFF){日付=right,#=center}
+|~日付|~視点|~動画タイトル|~備考|h
+|2026/12/12|[[閃光寺　亜夢]]|[[&font(#DA1725){&icon_fa(fa fa-youtube-play)} 【過去最難】ラニマ飲食店「AMINAL」が過去１難しい建築確定【閃光寺亜夢】>>https://youtu.be/TDb5ZFUT8uM?si=wFxrMOwr4lcw_5WW]]||
+|2026/12/14|[[閃光寺　亜夢]]|[[&font(#DA1725){&icon_fa(fa fa-youtube-play)} 【快挙】無理だと思われた2階の円形客席を成し遂げた【閃光寺亜夢】>>https://youtu.be/mS6jLQbxdVA?si=UEQFWa6Mo11lrC70]]||
+|2026/12/18|[[閃光寺　亜夢]]|[[&font(#DA1725){&icon_fa(fa fa-youtube-play)} 【大絶賛】円形VIP席を見せたAMINAL一同のリアクションが最高すぎた【閃光寺亜夢】>>https://youtu.be/Gn4-erQif20?si=0imGg82EeiBTC5xR]]||
 #table_sorter{even=#f7f7f7,odd=fff}}}}
 #endregion
 

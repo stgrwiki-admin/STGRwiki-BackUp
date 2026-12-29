@@ -74,9 +74,11 @@
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 
 **&font(30px,#D8BEBD){出}&font(25px){演 &icon_fa(fa-solid fa-calendar-days)}
+***2025年〜2026年
+#region(開く)
 #table_style(head=#D8BEBD:#FFFFFF:center:b){イベント名称=bold}
-#table_filter(){開催日=show,イベント名称=show,主催=show,内容=hide,場所=hide}
-|~開催日|~イベント名称|~主催|~内容|~場所|h
+#table_filter(){開催日時=show,イベント名称=show,主催=show,内容=hide,場所=hide}
+|~開催日時|~イベント名称|~主催|~内容|~場所|h
 |2025/08/16(土) 21:00～|SUMMER FESTIVAL 2025|[[シャンクズプロモーション]]|デビューライブを行った。|7006番地|
 |2026/01/25(日) 22:00〜|ちいさな水辺のコンサート|[[モンスターハウスプロダクション]]||8210番地|
 |2026/02/25(水) 21:00〜|住民参加型イベント -Not Lost Time-|[[アイドゥラー　ヨシャパテ]]||8054番地 レギオン公園|
@@ -84,6 +86,15 @@
 |2026/11/08(日) 23:00～|LOSSANTOS IDOL FESTIVAL|[[モンスターハウスプロダクション]]||3032番地上 ALAMO ISLAND|
 //|||||
 #table_sorter{even=#f9f4f4,odd=#FFFFFF}
+#endregion()
+***2027年〜
+#region(開く,open)
+#table_style(head=#D8BEBD:#FFFFFF:center:b){イベント名称=bold}
+#table_filter(){開催日時=show,イベント名称=show,主催=show,内容=hide,場所=hide}
+|~開催日時|~イベント名称|~主催|~内容|~場所|h
+
+#table_sorter{even=#f9f4f4,odd=#FFFFFF}
+#endregion()
 
 //
 //

@@ -43,6 +43,36 @@
 |~&size(11){チンロルチョコ}|~&size(11){クリスマスケーキ}|~&size(10){天羽よつはお弁当(蓋)}|~&size(11){天羽よつはお弁当}|
 |~&size(8){[[ToY]]の商品 オレンジ味&br()[[加賀イズミ>加賀　イズミ]] 作}|~&size(8){[[ToY]]の商品('24)&br()[[ももみ>ももみ　マルフォイ]] プロデュース}|~&size(8){[[ToY]]の商品('24)&br()ももみ プロデュース}|~&size(8){[[ToY]]の商品('24)&br()ももみ プロデュース}|
 #endregion(コラボ商品)
+//
+//
+***&underdot(#a7cc99,2px){ 所有車両 }
+#region(開く)✖️閉じる
+//┏━━━━━━━━━━━━━━━━━━━━━━━━┓
+//
+//　　　　　所有車両 Season１
+//
+//┗━━━━━━━━━━━━━━━━━━━━━━━━┛
+#size(90%){{{#table_style(head=#f39800:#FFFFFF){車種=center}
+|~車種|~写真|~名前|~車両ナンバー|~入手日|~備考|H
+|MIDDLE:&icon_fa(fa fa-motorcycle)|MIDDLE:CENTER:BGCOLOR(#ffcc97):&size(29){&color(white){&icon_fa(fa fa-motorcycle)}}|Ubermacht Kampfer|-|yyyy/mm/dd||
+|MIDDLE:&icon_fa(fa fa-motorcycle)|MIDDLE:CENTER:BGCOLOR(#ffcc97):&size(29){&color(white){&icon_fa(fa fa-motorcycle)}}|&ruby(モトコンポ){Motocompo}|-|yyyy/mm/dd||
+|MIDDLE:&icon_fa(fa fa-motorcycle)|MIDDLE:CENTER:BGCOLOR(#ffcc97):&size(29){&color(white){&icon_fa(fa fa-motorcycle)}}|&ruby(シノビ){Shinobi}|-|yyyy/mm/dd||
+|MIDDLE:&icon_fa(fa fa-car-side)|MIDDLE:CENTER:BGCOLOR(#ffcc97):&size(29){&color(white){&icon_fa(fa fa-car-side)}}|&ruby(テザラクト){Tezeract}|-|yyyy/mm/dd||
+|MIDDLE:&icon_fa(fa fa-car-side)|&blankimg(車両_Rapid GT.jpeg,x=55,y=55)|&ruby(ラピッド){Rapid} GT|-|yyyy/mm/dd|愛車のオープンカー|
+|MIDDLE:&icon_fa(fa fa-car-side)|MIDDLE:CENTER:BGCOLOR(#ffcc97):&size(29){&color(white){&icon_fa(fa fa-car-side)}}|&ruby(ピーナッツ){Peanut}|-|yyyy/mm/dd||
+|MIDDLE:&icon_fa(fa fa-car-side)|&blankimg(車両_Hotring Weevil.jpeg,x=55,y=55)|&ruby(ホットリング){Hotring} &ruby(ウィーヴィル){Weevil}|OSAMU117|2025/1/16|猫耳カー|
+|MIDDLE:&icon_fa(fa fa-motorcycle)|MIDDLE:CENTER:BGCOLOR(#ffcc97):&size(29){&color(white){&icon_fa(fa fa-motorcycle)}}|&ruby(バティー){Bati} 801|-|yyyy/mm/dd||
+|MIDDLE:&icon_fa(fa fa-motorcycle)|MIDDLE:CENTER:BGCOLOR(#ffcc97):&size(29){&color(white){&icon_fa(fa fa-motorcycle)}}|&ruby(ファギオ){Faggio} &ruby(スポーツ){Sport}|-|yyyy/mm/dd||
+|MIDDLE:&icon_fa(fa fa-sleigh)|MIDDLE:CENTER:BGCOLOR(#ffcc97):&size(29){&color(white){&icon_fa(fa fa-sleigh)}}|&ruby(スノーモービル){Snowmobile}|-|yyyy/mm/dd||
+|MIDDLE:&icon_fa(fa fa-helicopter)|MIDDLE:CENTER:BGCOLOR(#ffcc97):&size(29){&color(white){&icon_fa(fa fa-helicopter)}}|&ruby(フロガー){Frogger}|-|yyyy/mm/dd||
+//|MIDDLE:&icon_fa(fa fa-car-side)|MIDDLE:CENTER:BGCOLOR(#ffcc97):&size(29){&color(white){&icon_fa(fa fa-car-side)}}|&ruby(なまえ){名前}|-|yyyy/mm/dd||
+}}}
+#endregion(所有車両)
+#co{
+|&icon_fa(fa fa-種類)|&blankimg(画像,x=55,y=55)|&ruby(ナマエ){名前}|ナンバー|yyyy/mm/dd|&small(){説明}|
+}
+//
+//
 ***&underdot(#a7cc99,2px){ その他 }
 #region(開く)✖️閉じる
 //┏━━━━━━━━━━━━━━━━━━━━━━━━┓
@@ -71,9 +101,10 @@
 |~車種|~写真|~名前|~車両ナンバー|~入手日|~備考|H
 |MIDDLE:CENTER:&icon_fa(fa fa-motorcycle fa-fw)|&blankimg(車両S2_Faggio Sport.jpeg,x=55,y=55)|&ruby(ファギオ){Faggio} &ruby(スポーツ){Sport}|TSGM6695|2025/12/25|オレンジ&br()二人乗りができるスクーター|
 |MIDDLE:CENTER:&icon_fa(fa fa-motorcycle fa-fw)|&blankimg(車両S2_Thrust.jpeg,x=55,y=55)|&ruby(スラスト){Thrust}|EJ72H154|2026/4/15|&small(){ホワイト 鳥野から譲渡された単車}|
+|MIDDLE:CENTER:&icon_fa(fa fa-car-side)|&blankimg(車両S2_Sentinel GTS.jpeg,x=55,y=55)|&ruby(センチネル){Sentinel} GTS|-|2026/12/25|&small(){よつはからのクリスマスプレゼント}|
 
 #co{
-|&icon_fa(fa fa-種類)|&blankimg(画像,x=55,y=55)|&ruby(ナマエ){名前}|ナンバー|yyyy/mm/dd|&small(){説明}|
+|MIDDLE:CENTER:&icon_fa(fa fa-種類)|&blankimg(画像,x=55,y=55)|&ruby(ナマエ){名前}|ナンバー|yyyy/mm/dd|&small(){説明}|
 }
 }}}
 #endregion(所有車両)
@@ -90,6 +121,20 @@
 |&blankimg(Whiteday26_ﾊﾋﾟﾊﾋﾟ金平糖.jpeg,x=94,y=96)|&blankimg(S2_Virtual治.jpeg,x=94,y=96)|
 |~&size(9){ホワイトデー('26)}|~&size(9){𝑽𝒊𝒓𝒕𝒖𝒂𝒍 𝑶𝒔𝒂𝒎𝒖}|
 |~&size(8){ホワイトデー&br()&infobox(title=メッセージ💬,trigger=click,gravity=west){キラキラの金平糖をひとつの瓶に詰めました🍬ホワイトデーのお返しだよ(^_-)-☆いつもありがとう🥰}}|~&size(8){よつはの誕生日&br()&infobox(title=メッセージ💬,trigger=click,gravity=west){いつもキミのことを見守ってるよ！沢山話しかけて抱きしめてあげてね(^_-)-☆}}|
+#endregion(監修アイテム)
+//
+//
+***&underdot(#a7cc99,2px){ コラボ商品 }
+#region(開く)✖️閉じる
+//┏━━━━━━━━━━━━━━━━━━━━━━━━┓
+//
+//　　　　　コラボ商品
+//
+//┗━━━━━━━━━━━━━━━━━━━━━━━━┛
+#table_style(head=#f39800:#FFFFFF)
+|&blankimg(コラボ商品_グリントアカデミー.jpeg,x=94,y=96)|&blankimg(コラボ商品_グリントアカデミー2.jpeg,x=94,y=96)|
+|~&size(9){ウィンガーディアム&br()レヴィオサーム}|~&size(9){ヨチュピファイ}|
+|~&size(8){魔法学校&br()グリントアカデミー}|~&size(8){魔法学校&br()グリントアカデミー}|
 #endregion(監修アイテム)
 //
 //
