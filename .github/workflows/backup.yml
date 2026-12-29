@@ -1,5 +1,10 @@
 name: STGR Wiki Backup
 
+concurrency:
+  group: stgr-wiki-backup
+  cancel-in-progress: false
+
+
 on:
   workflow_dispatch:
 
