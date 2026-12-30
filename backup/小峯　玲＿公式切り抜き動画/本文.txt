@@ -156,7 +156,7 @@
 #areaedit(end)
 #endregion
 //
-#region(11月〜12月,open)11月〜12月
+#region(11月〜12月)11月〜12月
 #areaedit
 #table_style(head=center:#7BBFEA:#FFF){投稿日=right,備考=12px}
 |~投稿日|~動画タイトル|~備考|h
@@ -181,6 +181,16 @@
 |12/25|[[【ストグラ】傷心した鴨葱吸葉の話を聞く小峯れい>>https://youtu.be/fAUcCl28W8g?is=5gopPXlyaccXZgoZ]]| |
 //|12/DD|[[タイトル>>URL]]| |
 //|12/DD|[[タイトル>>URL]]| |
+#areaedit(end)
+#endregion
+
+&space()&font(b,#7BBFEA,120%){2027年}&br()
+#region(1月〜2月,open)
+#areaedit
+#table_style(head=center:#7BBFEA:#FFF){投稿日=right,備考=12px}
+|~投稿日|~動画タイトル|~備考|h
+//|01/DD|[[タイトル>>URL]]| |
+//|01/DD|[[タイトル>>URL]]| |
 #areaedit(end)
 #endregion
 
@@ -245,7 +255,7 @@
 #areaedit(end)
 #endregion
 //
-#region(10月〜,open)10月～
+#region(10月〜12月)10月～12月
 #areaedit
 #table_style(head=center:#7BBFEA:#FFF){投稿日=right,備考=12px}
 |~投稿日|~Short タイトル|~備考|h
@@ -274,5 +284,17 @@
 |12/29| &font(#003F8E){&icon_fa(fa-solid fa-mobile-screen)} [[【ストグラ】謎の女性リカちゃんに声をかける小峯れい>>https://www.youtube.com/shorts/dv7J4Yie_Jw]]| |
 //|12/DD| &font(#003F8E){&icon_fa(fa-solid fa-mobile-screen)} [[タイトル>>URL]]| |
 //|12/DD| &font(#003F8E){&icon_fa(fa-solid fa-mobile-screen)} [[タイトル>>URL]]| |
+#areaedit(end)
+#endregion
+
+&font(b,#7BBFEA,120%){2027年}
+#region(1月〜,open)
+#areaedit
+#table_style(head=center:#7BBFEA:#FFF){投稿日=right,備考=12px}
+|~投稿日|~Short タイトル|~備考|h
+//|01/DD| &font(#003F8E){&icon_fa(fa-solid fa-mobile-screen)} [[タイトル>>URL]]| |
+//|01/DD| &font(#003F8E){&icon_fa(fa-solid fa-mobile-screen)} [[タイトル>>URL]]| |
+//|01/DD| &font(#003F8E){&icon_fa(fa-solid fa-mobile-screen)} [[タイトル>>URL]]| |
+//|01/DD| &font(#003F8E){&icon_fa(fa-solid fa-mobile-screen)} [[タイトル>>URL]]| |
 #areaedit(end)
 #endregion

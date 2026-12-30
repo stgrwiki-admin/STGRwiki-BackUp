@@ -435,7 +435,7 @@
 #endregion(9月〜12月)
 #endregion(2025年)
 ***&color(#b9d08b){●} 2026年
-#region(開く,open)
+#region(開く)
 #region(1月〜4月)
 #areaedit()
 #size(90%){{{#table_style(head=center:#f19ca7:#fff,hover=#fdfdea:bold){配信日=left}
@@ -506,7 +506,7 @@
 }}}
 #areaedit(end)
 #endregion(5月〜8月)
-#region(9月〜12月,open)
+#region(9月〜12月)
 #areaedit()
 #size(90%){{{#table_style(head=center:#f19ca7:#fff,hover=#fdfdea:bold){配信日=left}
 #table_filter(){配信日=show,ゲーム名=show,配信タイトル=show,メンバー=hide,関連切り抜き動画=show}
