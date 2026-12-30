@@ -1012,7 +1012,7 @@
 #endregion(2025年 - Season2)
 //
 ****&font(16px,#ED7E15){2}&font(16px){026年}
-#region(開く,open)
+#region(開く)
 #table_filter(){日付=show,出来事=show,関係者=hide,エピソード・備考=hide}
 #table_style(head=center:#E0E0E0)
 #table_color(head=#ED7E15:#fffffe)
@@ -1025,6 +1025,15 @@
 |11/18|7246番地に2軒目の社宅を購入|||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion(2026年 - Season2)
+****&font(16px,#ED7E15){2}&font(16px){027年}
+#region(開く,open)
+#table_filter(){日付=show,出来事=show,関係者=hide,エピソード・備考=hide}
+#table_style(head=center:#E0E0E0)
+#table_color(head=#ED7E15:#fffffe)
+|~日付|~出来事|~関係者|~エピソード・備考|h
+
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#endregion(2027年 - Season2)
 #endregion(Season2)
 //
 //|予定|北支店の敷地を[[多良里　ずぅ]]に売却予定（[[多良里視点>>https://www.twitch.tv/videos/2017793768?t=24673s]]）。|||

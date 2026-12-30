@@ -183,7 +183,6 @@
 //
 ****Set
 #region(開く,open)&icon_fa(fa-solid fa-burger)=food、&icon_fa(fa-solid fa-droplet)=drink、&icon_fa(fa-solid fa-brain)=Joint、&icon_fa(fa-solid fa-beer-mug-empty)=Alcohol、&icon_fa(fa-solid fa-ribbon)=others
-
 #table_filter(){種類=show,価格=show,提供開始日=hide,備考=show}
 #table_style(head=#444444:#FFFFFF:center){種類=bold,商品名=bold,画像=center,価格=right}
 |~種類|~商品名|~価格|~提供開始日|~備考|h
@@ -252,7 +251,7 @@
 
 &underdot(#aaaaaa,3px){&space()&font(b,#444,16px){Season2&space()}}
 ***2026年
-#region(開く,open)
+#region(開く)
 #table_style(head=center:#444444:#FFFFFF)
 |~日付|~出来事|~エピソード|h
 |2026/02/04|復刻コラボ|[[acqua ovest]]にて復刻コラボ商品を販売|
