@@ -138,6 +138,41 @@
 #table_sorter{even=#f7f9ff,odd=#FFFFFF}
 #endregion(拠点)
 
+*&font(25,#6495ED){販}売商品 &font(25,#6495ED){&icon_fa(fa fa-gifts)}
+//------------------------------------------------------
+//
+//　　　　　　　　　　　　販売商品
+//
+//------------------------------------------------------
+#region(開く,open)&icon_fa(fa-solid fa-utensils)&space()= food / &icon_fa(fa-solid fa-glass-water)&space()= drink / &icon_fa(fa-solid fa-leaf)&space()= relax / &icon_fa(fa-solid fa-ribbon)&space()= otners / &icon_fa(fa-solid fa-gift)&space()= random
+#size(90%){{{#table_style(head=center:#6495ED:#fff){No.=center,価格=right,種類=center}
+#table_filter(){種類=show,画像=show,価格=show,提供開始日=hide,商品説明=show,備考=show}
+|~種類|~商品名|~画像|~価格|~提供開始日|~商品説明|~備考|h
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-gift)|御結びおみくじ|　|1,000,000|2027/01/01|　|制作：[[ボクジュール　すずり]] 初詣出店|
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-ribbon)|御朱印|　|1,000,000|2027/01/01|　|制作：[[ボクジュール　すずり]] 初詣出店|
+
+#table_autoincrement(){label=#,start=1}
+#table_sorter{even=#fbfcff,odd=#FFFFFF}}}}
+//
+//
+#co{
+▼画像
+&blankimg(画像名,x=80,y=80)
+▼ 食事
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-utensils)|商品名|　|00,000|yyyy/mm/dd|　||
+▼ 飲み物
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-glass-water)|商品名|　|00,000|yyyy/mm/dd|　||
+▼ リラックス
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-leaf)|商品名|　|00,000|yyyy/mm/dd|　||
+▼ その他
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-ribbon)|商品名|　|00,000|yyyy/mm/dd|　||
+▼ ガチャ関連
+|MIDDLE:CENTER:&icon_fa(fa-solid fa-gift)|商品名|　|00,000|yyyy/mm/dd|　||
+
+&icon_fa(fa-solid fa-award)&space()= Special
+}
+#endregion(販売商品)
+
 *&font(25,#6495ED){企}画情報 &font(25,#6495ED){&icon_fa(fa fa-list-check)}
 //------------------------------------------------------
 //
@@ -217,6 +252,7 @@
 #size(90%){{{#table_style(head=#6495ED:#fff)
 #table_filter(){関係者=hide,エピソード・備考=show}
 |~日付|~出来事|~関係者|~エピソード・備考|h
+|01/01|初詣出店|[[飯田　けんつ]]、[[ボクジュール　すずり]]、[[帆立　ほたる]]|8085番地の神社にて[[ボクジュール　すずり]]直筆 御結びおみくじ・御朱印を販売|
 
 //|mm/dd|出来事|関係者|エピソード・備考|
 #table_sorter{even=#f7f9ff,odd=#FFFFFF}}}}
