@@ -555,7 +555,7 @@
 #endregion
 ----
 ***2026年
-#region(開く,open)
+#region(開く)
 #table_style(head=center){日付=right}
 #table_filter(){備考=show}
 |~日付|~出来事|~備考|h
@@ -566,6 +566,18 @@
 |10/31|イベント出店|「ハロウィン飲食物産展」にて飲食販売を行う|
 #table_sorter{head=#EEEEEE,odd=#FFFFFF,even=#F8F8F8}
 #endregion
+//
+//
+***2027年
+#region(開く,open)
+#table_style(head=center){日付=right}
+#table_filter(){備考=show}
+|~日付|~出来事|~備考|h
+
+#table_sorter{head=#EEEEEE,odd=#FFFFFF,even=#F8F8F8}
+#endregion
+//
+//
 
 ----
 #right(){&link_up(△ページTOPへ)}
