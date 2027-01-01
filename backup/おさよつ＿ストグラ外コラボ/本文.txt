@@ -36,21 +36,22 @@
 #region(開く)
 #areaedit()
 #size(90%){{{#table_style(head=#b9d08b:#FFFFFF:center)
-#table_filter(){日付=show,天羽よつは視点🍀=show,おらんじ〜な視点🍊=show,備考=show,関連切り抜き動画=show}
-|~日付|~天羽よつは視点🍀|~おらんじ〜な視点🍊|~備考|~関連切り抜き動画|h
-|'22/03/07|[[今日もゴマﾁｬﾝを沢山狩るッ>>https://www.youtube.com/live/AqKAzkaR_jo?si=Hc120S4s9NbNJ2Ne]]|視点なし|#しょぼっとハンガー||
-|'22/04/10|[[今日もせっせと働くよ>>https://www.youtube.com/live/ToAYiyU9u3U?si=RUOXNH61h1ieKv8T]]|視点なし|#しょぼっとハンガー| 【切り抜き🍊】&font(#c53d43){&icon_fa(fa fa-youtube-play)} [[【超神回】フィジカル最強タッグが船内で大暴れ！立ち回りで差を付けろ！！！>>https://youtu.be/VB675HBXDv8?si=bEvLlLTGovzqTpjS]]&br() 【切り抜き🍀】&font(#c53d43){&icon_fa(fa fa-youtube-play)} [[フィジカルで圧倒！最強の罠の使い方！>>https://youtu.be/8Yf5IOHgBS8?si=0tg2iY627U3MII6_]]|
-|'22/04/26|[[久しぶりなので満喫しまくるゾ！>>https://www.youtube.com/live/RzU4crK-y9A?si=0-SnB5Od5-NCYolm]]|視点なし|#サクッとハンガー||
-|'22/05/02|[[おなかいっぱいシチューがたべたい！>>https://www.youtube.com/live/K6jfkKlwdig?si=x_206K7IEwTdhRN-]]|[[このメンツで傀儡は胃袋に穴が空く>>https://www.youtube.com/live/4YBFbo6qZ5M?si=NJDDKpcPIfgQbEXm]]|#しょぼっとハンガー||
-|'22/05/09|[[久しぶりの海兵だーーーッ！ﾊﾞﾝﾊﾞﾝｯ>> https://www.youtube.com/live/PVQp-EgVKTo?si=wR8cmypFblkCYI5f]]|視点なし|#しょぼっとハンガー||
-|'22/05/12|[[今日もせっせと労働するよ>>https://www.youtube.com/live/f1IcZrZrO_Q?si=W_AQUohU8Dcj8oLF]]|視点なし|#しょぼっとハンガー||
-|'22/06/02|[[6月最初の航海人狼！>>https://www.youtube.com/live/lN9TRhKwoyQ?si=jcnxWV4FVBOZCsGe]]|視点なし|#しょぼっとハンガー||
-|'22/08/10|[[コソ練しましたがんばります>>https://www.youtube.com/live/8NbuRVgnLIU?si=qH3qNlS0etLQrRkU]]|視点なし|#それいけちんぱん船||
-|'22/08/17|[[夢にまで見るようになったらオワタオワタです>>https://www.youtube.com/live/X4upMt00RL8?si=3Q7vNsF4GYJw1dwq]]|視点なし|#それいけちんぱん船||
-|'22/09/14|[[おいしい石炭をつくるのだ！>>https://www.youtube.com/live/hqqcQ7ixSC4?si=gf8_UMmyyeYqQpC9]]|視点なし|#それいけちんぱん船||
-|'22/10/21|[[隅から隅まで新マップ！>>https://www.youtube.com/live/9g4i-WXWip0?si=t51p4hm89K5nlcFL]]|視点なし|#かきっとはんがー||
-|'22/12/24|[[イブにドレハンだよ＾〜＾🎄✨>>https://www.youtube.com/live/MtynAn753zk?si=5hrB04hM4OggV4Qy]]|視点なし|#あべっとはんがー||
-|'23/12/30|[[北極出張よ(^_−)−☆>>https://www.youtube.com/live/eMb3tSiITeQ?si=uGXp6l1057yre6m2]]|[[救急隊ドレハンッ！！ #ストグラドレハン>>https://www.twitch.tv/videos/2017742663]]| ストグラコラボ／RPあり| 【Shorts】&font(#c53d43){&icon_fa(fa fa-youtube-play)} [[仲直りの>>https://youtube.com/shorts/96c6sTRyQnA?si=bLqHYgHo0W3nv5lM]]|
+#table_filter(){日付=show,天羽よつは視点🍀=show,おらんじ〜な視点🍊=show,備考=show,関連切り抜き動画=hide}
+|~年|~日付|~天羽よつは視点🍀|~おらんじ〜な視点🍊|~備考|~関連切り抜き動画|h
+|22|03/07|[[今日もゴマﾁｬﾝを沢山狩るッ>>https://www.youtube.com/live/AqKAzkaR_jo?si=Hc120S4s9NbNJ2Ne]]|視点なし|#しょぼっとハンガー||
+|~|04/10|[[今日もせっせと働くよ>>https://www.youtube.com/live/ToAYiyU9u3U?si=RUOXNH61h1ieKv8T]]|視点なし|#しょぼっとハンガー| 【切り抜き🍊】&font(#c53d43){&icon_fa(fa fa-youtube-play)} [[【超神回】フィジカル最強タッグが船内で大暴れ！立ち回りで差を付けろ！！！>>https://youtu.be/VB675HBXDv8?si=bEvLlLTGovzqTpjS]]&br() 【切り抜き🍀】&font(#c53d43){&icon_fa(fa fa-youtube-play)} [[フィジカルで圧倒！最強の罠の使い方！>>https://youtu.be/8Yf5IOHgBS8?si=0tg2iY627U3MII6_]]|
+|~|04/26|[[久しぶりなので満喫しまくるゾ！>>https://www.youtube.com/live/RzU4crK-y9A?si=0-SnB5Od5-NCYolm]]|視点なし|#サクッとハンガー||
+|~|05/02|[[おなかいっぱいシチューがたべたい！>>https://www.youtube.com/live/K6jfkKlwdig?si=x_206K7IEwTdhRN-]]|[[このメンツで傀儡は胃袋に穴が空く>>https://www.youtube.com/live/4YBFbo6qZ5M?si=NJDDKpcPIfgQbEXm]]|#しょぼっとハンガー||
+|~|05/09|[[久しぶりの海兵だーーーッ！ﾊﾞﾝﾊﾞﾝｯ>> https://www.youtube.com/live/PVQp-EgVKTo?si=wR8cmypFblkCYI5f]]|視点なし|#しょぼっとハンガー||
+|~|05/12|[[今日もせっせと労働するよ>>https://www.youtube.com/live/f1IcZrZrO_Q?si=W_AQUohU8Dcj8oLF]]|視点なし|#しょぼっとハンガー||
+|~|06/02|[[6月最初の航海人狼！>>https://www.youtube.com/live/lN9TRhKwoyQ?si=jcnxWV4FVBOZCsGe]]|視点なし|#しょぼっとハンガー||
+|~|08/10|[[コソ練しましたがんばります>>https://www.youtube.com/live/8NbuRVgnLIU?si=qH3qNlS0etLQrRkU]]|視点なし|#それいけちんぱん船||
+|~|08/17|[[夢にまで見るようになったらオワタオワタです>>https://www.youtube.com/live/X4upMt00RL8?si=3Q7vNsF4GYJw1dwq]]|視点なし|#それいけちんぱん船||
+|~|09/14|[[おいしい石炭をつくるのだ！>>https://www.youtube.com/live/hqqcQ7ixSC4?si=gf8_UMmyyeYqQpC9]]|視点なし|#それいけちんぱん船||
+|~|10/21|[[隅から隅まで新マップ！>>https://www.youtube.com/live/9g4i-WXWip0?si=t51p4hm89K5nlcFL]]|視点なし|#かきっとはんがー||
+|~|12/24|[[イブにドレハンだよ＾〜＾🎄✨>>https://www.youtube.com/live/MtynAn753zk?si=5hrB04hM4OggV4Qy]]|視点なし|#あべっとはんがー||
+|23|12/30|[[北極出張よ(^_−)−☆>>https://www.youtube.com/live/eMb3tSiITeQ?si=uGXp6l1057yre6m2]]|[[救急隊ドレハンッ！！ #ストグラドレハン>>https://www.twitch.tv/videos/2017742663]]| ストグラコラボ／RPあり| 【Shorts】&font(#c53d43){&icon_fa(fa fa-youtube-play)} [[仲直りの>>https://youtube.com/shorts/96c6sTRyQnA?si=bLqHYgHo0W3nv5lM]]|
+|27|01/01|[[今年最初の幻です【ドレハン／Dread Hunger】>>https://www.youtube.com/live/hrNfNugcQd0]]|[[【DreadHunger】「新年早々北極送りマジ？」>>https://www.youtube.com/live/2qMepC_hMOQ]]|||
 }}}
 #areaedit(end)
 #endregion(Dread Hunger)

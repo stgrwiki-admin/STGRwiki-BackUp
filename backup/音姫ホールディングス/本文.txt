@@ -1,0 +1,188 @@
+//&image(ここに画像のURLを入力,y=300)
+
+//情報量が増えてきたため、ページ化しました
+#table_style(head=#F97D04:#fff){}
+|~企業名|~&icon_fa(fa-solid fa-ranking-star)|&bold(){&ruby(おとひめ){音姫}ホールディングス}|
+|~設立日|~&icon_fa(fa fa-flag)|2026年mm月dd日&space()&small(){（&countup(2026/mm/dd,yd)経過）}|
+|~所在地|~&icon_fa(fa fa-map-marker)|3051番地|
+|~代表|~&icon_fa(fa-solid fa-user-tie)|&bold(){[[音姫　みつお]]}|
+#table_sorter{even=#fffbf9,odd=#FFFFFF}
+
+#region(目次を開く,open)目次
+#contents(fromhere=true,level=2)
+#endregion
+*&font(25,#ff9371){基}本情報 &font(25,#ff9371){&icon_fa(fa fa-list)}
+//------------------------------------------------------
+//
+//　　　　　　　　　　　　基本情報
+//
+//------------------------------------------------------
+-情報を記述
+
+*&font(25,#ff9371){ス}タッフ情報 &font(25,#ff9371){&icon_fa(fa fa-id-card)}
+***&color(#ff9371){&size(33){|}}&space()&underdot(#ffe6dd,3px){&space()&size(20){SABAKU SOFT&space()}}
+//------------------------------------------------------
+//
+//　　　　　　　　　　 SABAKU SOFT
+//
+//------------------------------------------------------
+#region(開く,open)
+#table_filter(){名前=show,役職/担当=show,加入日=show,兼業/所属=hide,備考=show,Channel=show}
+#table_style(head=center:#F97D04:#fff){名前=bold,役職/担当=center}
+|~名前|~役職/担当|~加入日|~兼業/所属|~備考|~Channel|h
+|[[音姫　みつお]]|代表|-|[[サニーケバブ]] / [[渡戸林業]]&br()[[音姫パーラー]] / [[AILES]] / 音姫石油&br()[[宝探し実行委員会]] / [[御結び]]|　|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[&font(#DA1725){YouTube}>>https://www.youtube.com/channel/UC7aEcYde9XWolt52vIUU08w]]&br()&font(#6441A4){&icon_fa(fa fa-twitch)}[[&font(#6441A4){Twitch}>>https://www.twitch.tv/chan32dengana]]|
+|[[ペトロ　アルドベッグ]]||yyyy/mm/dd|[[Wizardry Works]] / [[FOWK]]&br()COMPUSS||&font(#6441A4){&icon_fa(fa fa-twitch)}[[&font(#6441A4){Twitch}>>https://www.twitch.tv/tcatman]]|
+|[[寝言　怠惰]]||yyyy/mm/dd|[[森のぶんぶんメカニック]] / [[Pガールズ]]||&font(#6441A4){&icon_fa(fa fa-twitch)}[[&font(#6441A4){Twitch}>>https://www.twitch.tv/taida_wao]]|
+|[[惑朽　ルーシー]]||yyyy/mm/dd|[[LosVegas]] / [[サニーケバブ]]&br()[[御結び]]||&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[&font(#DA1725){YouTube}>>https://youtube.com/channel/UCO6SV58AFeDPJxFvlM1gLRg]]&br()&font(#6441A4){&icon_fa(fa fa-twitch)}[[&font(#6441A4){Twitch}>>https://www.twitch.tv/mad0re718luffy]]|
+|[[星詠　あう]]||yyyy/mm/dd|[[森のぶんぶんメカニック]] / [[LosVegas]]&br()COMPUSS / [[Pガールズ]]||&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[&font(#DA1725){YouTube}>>https://www.youtube.com/@HoshiyomiAu]]&br()&font(#6441A4){&icon_fa(fa-brands fa-twitch)} [[&font(#6441A4){Twitch}>>https://www.twitch.tv/hoshikagelapis]] |
+|[[浅森　水瞳]]||yyyy/mm/dd|[[飯田書店]] / [[LUNA Garage]]&br()音姫石油 / [[LOSTIMES>わくわくハピネス隊#LOSTIMES-ロスタイムズ-]] / [[御結び]]||&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[&font(#DA1725){YouTube}>>https://www.youtube.com/@%E5%A4%A7%E7%AB%A5%E6%BE%84%E7%9E%B3%E3%82%B2%E3%83%BC%E3%83%A0channel/streams]]|
+|[[閃光寺　亜夢]]||yyyy/mm/dd|[[Wizardry Works]] / [[Vertex]]&br()謎解き制作||&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[&font(#DA1725){YouTube}>>https://www.youtube.com/c/anaumeCH]]|
+#table_autoincrement(){label=#,start=1}
+#table_sorter{even=#fffbf9,odd=#FFFFFF}
+//
+//
+//従業員の変更があれば「参加者一覧」への反映もお願いします
+//ランク：(4)Manager/(3)Advanced/(2)Experienced/(1)Novice/(0)Recruit
+#endregion(SABAKU SOFT)
+
+#co{
+//***&color(#3b71d3){&size(33){|}}&space()&underdot(#b7cbef,3px){&space()&size(20){体験者一覧&space()}}
+//------------------------------------------------------
+//
+//　　　　　　　　　　　体験者一覧
+//
+//------------------------------------------------------
+#region(開く)
+#size(90%){{{#table_style(head=#F97D04:#fff)
+|~名前|~体験開始日|~備考|h
+|[[名　前]]|yyyy/mm/dd||
+//|[[名　前]]|yyyy/mm/dd||
+#table_autoincrement(){label=#,start=1}
+#table_sorter{even=#fffbf9,odd=#FFFFFF}}}}
+#endregion(職業体験者)
+}
+#co{
+//***&color(#3b71d3){&size(33){|}}&space()&underdot(#b7cbef,3px){&space()&size(20){退職者&space()}}
+//------------------------------------------------------
+//
+//　　　　　　　　　　　　　退職者
+//
+//------------------------------------------------------
+#region(開く)
+#size(90%){{{#table_style(head=#E0E0E0)
+|~名前|~就職日|~最終出勤日|~備考|h
+|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
+//|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
+#table_autoincrement(){label=#,start=1}
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}}}}
+#endregion(退職者)
+}
+
+*&font(25,#ff9371){拠}点／所有物件 &font(25,#ff9371){&icon_fa(fa fa-map-location-dot)}
+//------------------------------------------------------
+//
+//　　　　　　　　　　　　　拠点
+//
+//------------------------------------------------------
+#region(開く,open)
+#table_style(head=center:#F97D04:#fff){}
+#table_filter(){No.=show,番地=show,場所=show,通称=show,管理者=show,備考=hide}
+|~番地|~場所|~通称|~管理者|~備考|h
+|3051番地|　|　|[[音姫　みつお]]||
+#table_autoincrement(){label=#,start=1}
+#table_sorter{even=#fffbf9,odd=#FFFFFF}
+#endregion(拠点)
+
+*&font(25,#ff9371){商}品情報 &font(25,#ff9371){&icon_fa(fa fa-icons)}
+//------------------------------------------------------
+//
+//　　　　　　　　　　　　商品情報
+//
+//------------------------------------------------------
+***&color(#ff9371){&size(33){|}}&space()&underdot(#ffe6dd,3px){&space()&size(20){SABAKU POCKET / SOFT&space()}}
+****ソフトラインナップ
+#region(一覧,open)
+#size(90%){{{#table_style(head=#F97D04:#fff){タイトル=bold}
+|~タイトル|~ジャンル|~発売日|~価格|~備考|h
+|秒速バトルパーティ|　|2026/12/25|3,000,000||
+|鉱山王|　|2026/12/25|4,500,000||
+|砂嵐サバイバー|　|2026/12/25|5,000,000||
+|のっとりキャラバン|　|2026/12/31|　||
+|最後の給油所|　||||
+|LOS FIGHTER|　||||
+#table_sorter{even=#fffbf9,odd=#FFFFFF}}}}
+#endregion
+//
+//
+****商品画像&space(2)&font(#aaa,11px){TwiXより}
+#region(2026/12/25 SABAKU POCKET,open)
+#table_style(head=center:#ffede2)
+|>|2026/12/25 SABAKU POCKET|h
+|&blankimg(SABAKU POCKET_261225.jpeg,x=200,y=250)|&blankimg(SABAKU POCKET_261225_2.jpeg,x=200,y=250)|
+#endregion(2026/12/25 SABAKU POCKET)
+#size(50%){　}
+#region(2026/12/31 のっとりキャラバン,open)
+#table_style(head=center:#ffede2)
+|2026/12/31 のっとりキャラバン|h
+|&blankimg(SABAKU SOFT_新商品261231.jpeg,x=200,y=250)|
+#endregion(2026/12/31 のっとりキャラバン)
+#size(50%){　}
+#region(2027/01/01 SABAKU POCKET 新商品,open)
+#table_style(head=center:#ffede2)
+|2027/01/01&br()SABAKU POCKET 新商品|h
+|&blankimg(SABAKU POCKET_270101.jpeg,x=200,y=200)|
+#endregion(2027/01/01 SABAKU POCKET 新商品)
+//
+//
+#co{
+#size(50%){　}
+#region(日付 タイトル,open)
+#table_style(head=center:#ffede2)
+|日付 タイトル|h
+|&blankimg(画像,x=300,y=180)|
+#endregion(日付 タイトル)
+}
+****告知関連画像&space(2)&font(#aaa,11px){TwiXより}
+#region(2026/12/30 年末年始のプレイ可能時間,open)
+#table_style(head=center:#ffede2)
+|2026/12/30 年末年始のプレイ可能時間|h
+|&blankimg(SABAKU SOFT_告知270101.jpeg,x=300,y=180)|
+#endregion(2026/12/30 年末年始のプレイ可能時間)
+//
+//
+#co{
+#size(50%){　}
+#region(日付 タイトル,open)
+#table_style(head=center:#ffede2)
+|日付 タイトル|h
+|&blankimg(画像,x=300,y=180)|
+#endregion(日付 タイトル)
+}
+
+*&font(25,#ff9371){沿}革 &font(25,#ff9371){&icon_fa(fa fa-calendar-week)}
+//------------------------------------------------------
+//
+//　　　　　　　　　　　 　沿革
+//
+//------------------------------------------------------
+**&font(20,#fc754b){2}026年
+#region(開く,open)
+#size(90%){{{#table_style(head=#F97D04:#fff)
+#table_filter(){関係者=hide,エピソード・備考=show}
+|~日付|~出来事|~関係者|~エピソード・備考|h
+|12/31|新商品発売|-|　|
+//|mm/dd|出来事|関係者|エピソード・備考|
+#table_sorter{even=#fffbf9,odd=#FFFFFF}}}}
+#endregion(2026年)
+**&font(20,#fc754b){2}027年
+#region(開く,open)
+#size(90%){{{#table_style(head=#F97D04:#fff)
+#table_filter(){関係者=hide,エピソード・備考=show}
+|~日付|~出来事|~関係者|~エピソード・備考|h
+|12/31|新商品発売|-|　|
+
+//|mm/dd|出来事|関係者|エピソード・備考|
+#table_sorter{even=#fffbf9,odd=#FFFFFF}}}}
+#endregion(2027年)
+
+#right(){&link_up(🔝ページTOPへ)}
