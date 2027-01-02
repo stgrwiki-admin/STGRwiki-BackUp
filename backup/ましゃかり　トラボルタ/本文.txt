@@ -1,3 +1,4 @@
+*プロフィール
 //一行からでも編集にご協力お願いします！！
 ----
 &spanclass(fa-stack){&color(#3B4EF0){&icon_fa(fa fa-dove fa-stack-1x fa-lg)}&color(#F54738){&icon_fa(fa fa-ban fa-stack-2x)}}&bold(){観測前に&font(15pt,u,#1F79E0){[[観測者の心得]]}をご確認ください。}
@@ -8,22 +9,25 @@
 &bold(){「特殊刑事課 On duty!」}
 &bold(){「素晴らしい100点だ」}
 
+#table_filter(){SEASON1=hide,SEASON2=show}
 #table_color(#99FFFF)
-|~名前|~&icon_fa(fa fa-user)|&ruby(ましゃかり　とらぼるた){ましゃかり　卜ラボルタ}|
-|~通称|~&icon_fa(fa fa-user-tag)|キャップ　アメリカ、赤ちゃん　キャップ、赤ちゃんマン　キャップ|
-|~出身地|~&icon_fa(fa fa-location-dot)|日本［ marugame ］|
-|~誕生日|~&icon_fa(fa fa-cake-candle)|1991年6月1日(&countup(1991/06/01,y)歳)|
-|~転入日|~&icon_fa(fa fa-plane-arrival)|2022年08月29日 (&countup(2022/08/29,yd)経過)|
-|~職業|~&icon_fa(fa-solid fa-shield-halved)&br()&icon_fa(fa-solid fa-user-tag)&br()&br()&br()&icon_fa(fa fa-wrench fa-fw)&br()&icon_fa(fa-brands fa-redhat)|[[警察官>ロスサントス警察]]&space()&small(){&s(){副署長} &s(){保安官}}&br()&space(3)(4)Police_Inspector/警部&br()&bold(){　特殊刑事課課長 兼 東署署長}&br()&space()&small(){　麻薬取締局/Lv100武器商人対策本部/闇メカ捜査本部}&br()[[Bear Moon Custom]] &small(){メカニック (3)Advanced}&br()[[シャンクズプロモーション]] &small(){俳優部門 所属タレント兼社員}|
-|~|~&icon_fa(fa fa-solid fa-person-circle-minus)|&s(){[[市議会議員>市議会]](第一期)}&size(12){2023/7/5～2023/10/11}|
-|~所属|~&icon_fa(fa fa-users)|[[レギオン戦隊ヤベンジャーズ]](赤ちゃんマン)&br()冷やかし集団【SEVEN（セブン）】（C トレイン/きゃー ぷ）&br()[[ママみ同好会]]&small(){(現在は休会中)}|
-|~TwiX|~&icon_fa(fa fa-crow)|@ましゃかりトラボルタ|
-|~チャンク|~&icon_fa(fa fa-exclamation-triangle)|やりすぎるな(2024年8月7日)|
-|BGCOLOR(#00ABFF):COLOR(#666):CENTER:~プレイヤー|BGCOLOR(#00ABFF):&icon_fa(fa fa-address-card-o)|ましゃかりさん|
-|BGCOLOR(#00ABFF):COLOR(#666):CENTER:~告知等|BGCOLOR(#00ABFF):&icon_fa(fa fa-bullhorn)|&font(#000000){&icon_fa(fa-brands fa-square-x-twitter fa-fw)} [[&font(#000000){X (旧&font(#1da1f2){Twitter}) @masakari0601071}>>https://twitter.com/masakari0601071?s=21&t=-8YIYpZ2PXN8UP4X9hk8Zw]]|
-|BGCOLOR(#00ABFF):COLOR(#666):CENTER:~配信場所|BGCOLOR(#00ABFF):&icon_fa(fa fa-gamepad)|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[&font(#DA1725){YouTube (@mashakari)}>>https://youtube.com/channel/UCEOWxJCx_wPq-LsJB_QXL9A]]/&font(#6441A4){&icon_fa(fa fa-twitch)} [[&font(#6441A4){Twitch (masakari913)}>>https://www.twitch.tv/masakari913]]|
-|BGCOLOR(#00ABFF):COLOR(#666):CENTER:~動画投稿|BGCOLOR(#00ABFF):&icon_fa(fa fa-video-camera)|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[&font(#DA1725){YouTube (@mashakari)}>>https://youtube.com/channel/UCEOWxJCx_wPq-LsJB_QXL9A]]|
-|BGCOLOR(#00ABFF):COLOR(#666):CENTER:~別キャラ|BGCOLOR(#00ABFF):&icon_fa(fa fa-user-plus)|[[Dr　マシャルク]]|
+|~世界線|~&icon_fa(fa fa-earth-asia)|~SEASON1|~SEASON2|
+|~名前|~&icon_fa(fa fa-user)|>|&ruby(ましゃかり　とらぼるた){ましゃかり　卜ラボルタ}|
+|~通称|~&icon_fa(fa fa-user-tag)|>|キャップ アメリカ&br()赤ちゃんキャップ&br()赤ちゃんマンキャップ|
+|~出身地|~&icon_fa(fa fa-location-dot)|>|日本［ marugame ］|
+|~誕生日|~&icon_fa(fa fa-cake-candle)|>|1991年6月1日(&countup(1991/06/01,y)歳)|
+|~転入日|~&icon_fa(fa fa-plane-arrival)|2022年08月29日 (&countup(2022/08/29,yd)経過)|2025年12月19日 (&countup(2025/12/19,yd)経過)|
+|~職業|~&icon_fa(fa fa-university fa-fw)|&icon_fa(fa-solid fa-shield-halved)&space()[[警察官>ロスサントス警察]]&space()&small(){&s(){副署長} &s(){保安官}}&br()&space(3)(4)Police_Inspector/警部&br()&bold(){　特殊刑事課課長 兼 東署署長}&br()&space()&small(){　麻薬取締局/Lv100武器商人対策本部/闇メカ捜査本部}&br()&icon_fa(fa fa-wrench fa-fw)&space()[[Bear Moon Custom]] &small(){メカニック (3)Advanced}&br()&icon_fa(fa-brands fa-redhat)&space()[[シャンクズプロモーション]] &small(){俳優部門 所属タレント兼社員}|&icon_fa(fa-solid fa-shield-halved)&space()[[警察官>ロスサントス警察]]&br()&space(3)(6)Chief / 警視正&br()&bold(){　特殊刑事課課長 兼 東署署長}&br()|
+|~|~&icon_fa(fa fa-solid fa-person-circle-minus)|&s(){[[市議会議員>市議会]](第一期)}&size(12){2023/7/5～2023/10/11}||
+|~副業|~&icon_fa(fa fa-gas-pump)|　|8140番地 [[ガソリンスタンド>>ガソリンスタンド#8140]] オーナー|
+|~所属|~&icon_fa(fa fa-users)|[[レギオン戦隊ヤベンジャーズ]](赤ちゃんマン)&br()冷やかし集団【SEVEN（セブン）】（C トレイン/きゃー ぷ）&br()[[ママみ同好会]]&small(){(現在は休会中)}|　|
+|~TwiX|~&icon_fa(fa fa-crow)|@ましゃかりトラボルタ|　|
+|~チャンク|~&icon_fa(fa fa-exclamation-triangle)|やりすぎるな(2024年8月7日)|　|
+|BGCOLOR(#00ABFF):COLOR(#666):CENTER:~プレイヤー|BGCOLOR(#00ABFF):&icon_fa(fa fa-address-card-o)|>|ましゃかりさん|
+|BGCOLOR(#00ABFF):COLOR(#666):CENTER:~告知等|BGCOLOR(#00ABFF):&icon_fa(fa fa-bullhorn)|>|&font(#000000){&icon_fa(fa-brands fa-square-x-twitter fa-fw)} [[&font(#000000){X (旧&font(#1da1f2){Twitter}) @masakari0601071}>>https://twitter.com/masakari0601071?s=21&t=-8YIYpZ2PXN8UP4X9hk8Zw]]|
+|BGCOLOR(#00ABFF):COLOR(#666):CENTER:~配信場所|BGCOLOR(#00ABFF):&icon_fa(fa fa-gamepad)|>|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[&font(#DA1725){YouTube (@mashakari)}>>https://youtube.com/channel/UCEOWxJCx_wPq-LsJB_QXL9A]]&br()&font(#6441A4){&icon_fa(fa fa-twitch)} [[&font(#6441A4){Twitch (masakari913)}>>https://www.twitch.tv/masakari913]]|
+|BGCOLOR(#00ABFF):COLOR(#666):CENTER:~動画投稿|BGCOLOR(#00ABFF):&icon_fa(fa fa-video-camera)|>|&font(#DA1725){&icon_fa(fa-brands fa-youtube)} [[&font(#DA1725){YouTube (@mashakari)}>>https://youtube.com/channel/UCEOWxJCx_wPq-LsJB_QXL9A]]|
+|BGCOLOR(#00ABFF):COLOR(#666):CENTER:~別キャラ|BGCOLOR(#00ABFF):&icon_fa(fa fa-user-plus)|>|[[Dr　マシャルク]]|
 
 &bold(){・[[配信についての注意喚起>>https://m.youtube.com/watch?v=GwtfJ5JCR7k]]}
 

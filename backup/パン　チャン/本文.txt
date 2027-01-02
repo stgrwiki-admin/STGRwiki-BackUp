@@ -333,7 +333,7 @@
 #endregion(12月)
 #endregion(2025年)
 //-------------2026アーカイブ-------------2026アーカイブ-------------2026アーカイブ------------
-#region(2026年,open)2026年
+#region(2026年)2026年
 #region(1月)1月
 #table_style(head=center:#e6e6fa){配信日=right,day=right}
 |配信日|day|配信タイトル|h
@@ -628,9 +628,7 @@
 #table_sorter(){even=#F7F7F7,odd=#FFFFFF}
 #endregion(11月)
 //
-#areaedit()
-//↑部分編集起点は次の月へ移動させる
-#region(12月,open)12月
+#region(12月)12月
 #table_style(head=center:#e6e6fa){配信日=right,day=right}
 |配信日|day|配信タイトル|h
 |12/02|231|[[高鍋国道10号線から帰ってきた。>>https://www.youtube.com/watch?v=84IOeLXn_R8]]|
@@ -652,9 +650,24 @@
 |12/24|248|[[流石に街に戻るか。>>https://www.youtube.com/watch?v=0Fl81aNhSeA]]|
 |12/25|249|[[クリスマススイッチ2応募者全員サービス配信>>https://www.youtube.com/watch?v=O0uRjJksOiY]]|
 |12/27|250|[[おはよう！>>https://www.youtube.com/watch?v=qhD-BPERzOY]]|
+|12/28|251|[[おはよう！>>https://www.youtube.com/watch?v=qhD-BPERzOY]]|
+|12/31|252|[[今年ももう少しで終わるよ。>>https://www.youtube.com/watch?v=36P3_bvO85M]]|
 #table_sorter(){even=#F7F7F7,odd=#FFFFFF}
 #endregion(12月)
 #endregion(2026年)
+//------------------------------------------------------------
+#region(2027年,open)2027年
+#areaedit()
+//↑部分編集起点は次の月へ移動させる
+#region(1月,open)1月
+#table_style(head=center:#e6e6fa){配信日=right,day=right}
+|配信日|day|配信タイトル|h
+|01/02|253|[[新年のあいさつのふり。>>https://www.youtube.com/watch?v=2FHxUi2Xcf0]]|
+|01/02|254|[[新入社員増員計画1月編！>>https://www.youtube.com/watch?v=aJPp9hg_HWg]]|
+
+#table_sorter(){even=#F7F7F7,odd=#FFFFFF}
+#endregion(1月)
+#endregion(2027年)#areaedit(end)
 //
 #Co{
 #areaedit()
@@ -1453,7 +1466,7 @@
 #endregion(12月)
 #endregion(2025)
 //
-#region(2026,open)2026
+#region(2026)2026
 #region(1月)1月
 #table_style(head=center:#e6e6fa){投稿日=right}
 |投稿日|動画タイトル|h
@@ -1865,9 +1878,7 @@
 #table_autoincrement(){label=#, start=312}
 #endregion(11月)
 //
-#areaedit()
-//↑部分編集を次の月に移動させる
-#region(12月,open)12月
+#region(12月)12月
 #table_style(head=center:#e6e6fa){投稿日=right}
 |投稿日|動画タイトル|h
 |12/01|[[不働めいに誘われて完全実力バトル「漢字書き取りクイズ」で恥を書けないパンチャン>>https://www.youtube.com/watch?v=WO3chWkrmNQ]]|
@@ -1899,11 +1910,26 @@
 |12/27|[[ぱちおさんの鉱山手伝いを”闇バイト”と疑い難癖を付けまくるパンチャ>>https://www.youtube.com/watch?v=7_R2mnblRWY]]|
 |12/28|[[ノーリミットと不動産の物件購入トラブルまとめ【年末総集編】>>https://www.youtube.com/watch?v=C5KM5r89PZE]]|
 |12/29|[[車両調整によってロケットになった軽トラでレース！>>https://www.youtube.com/watch?v=Eae-TbDYfjI]]|
-
+|12/30|[[ルナガレ社員全員が餡ブレラに沈められた凄惨な事件まとめ>>https://www.youtube.com/watch?v=LcfK_gaj07M]]|
+|12/31|[[闇医者を詮索して意識不明の重体になったたいたい事件まとめ>>https://www.youtube.com/watch?v=KVI3lJxc1zE]]|
 #table_sorter(){even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=#, start=343}
-#endregion(11月)
-#endregion(2026)#areaedit(end)
+#endregion(12月)
+#endregion(2026)
+//---------------------------------------------
+#region(2027,open)2027
+#areaedit()
+//↑部分編集を次の月に移動させる
+#region(1月,open)1月
+#table_style(head=center:#e6e6fa){投稿日=right}
+|投稿日|動画タイトル|h
+|01/01|[[お世話になった住民に挨拶回りに行くルナガレ/来年の会社のヤバすぎる目標が決まるｗｗｗ>>https://www.youtube.com/watch?v=zkdrPUa9Zho]]|
+|01/02|[[多額のお年玉を送り合う地獄の遊びに誘われるパンチャン>>https://www.youtube.com/watch?v=_UyqPTSzdF4]]|
+
+#table_sorter(){even=#F7F7F7,odd=#FFFFFF}
+#table_autoincrement(){label=#, start=374}
+#endregion(1月)
+#endregion(2027)#areaedit(end)
 //
 #CO{テンプレ
 #areaedit()

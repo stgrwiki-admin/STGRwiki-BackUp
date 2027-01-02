@@ -84,14 +84,41 @@
 //　　　　　所有車両
 //
 //┗━━━━━━━━━━━━━━━━━━━━━━━━┛
-#size(90%){{{#table_style(head=center:#f19ca7:#fff,hover=#fdfdea:bold)
+#size(90%){{{#table_style(head=center:#f19ca7:#fff,hover=#fdfdea:bold){車種=center}
 |~車種|~写真|~名前|~車両ナンバー|~入手日|~備考|H
-|&icon_fa(fa fa-motorcycle)|&blankimg(Faggio Mod.jpeg,x=55,y=55)|Faggio MOD|YOTHA428|2025/12/25|ピンク|
-|&icon_fa(fa fa-car-side)|&blankimg(Lampadati Cinquemila.jpeg,x=55,y=55)|&ruby(ランパダーティ){Lampadati} &ruby(チンクエミーラ){Cinquemila}|　|2026/6/20|水色 4人乗り|
+|MIDDLE:&icon_fa(fa fa-motorcycle)|&blankimg(Faggio Mod.jpeg,x=55,y=55)|Faggio MOD|YOTHA428|2025/12/25|ピンク|
+|MIDDLE:&icon_fa(fa fa-car-side)|&blankimg(Lampadati Cinquemila.jpeg,x=55,y=55)|&ruby(ランパダーティ){Lampadati} &ruby(チンクエミーラ){Cinquemila}|　|2026/6/20|水色 4人乗り|
 
 #co{
 |&icon_fa(fa fa-car-side)|&blankimg(画像.jpeg,x=55,y=55)|&ruby(なまえ){名前}|ナンバー|20yy/mm/dd|説明|
 }
 }}}
+****&color(#b9d08b){●}救急個人車両
+//┏━━━━━━━━━━━━━━━━━━━━━━━━┓
+//
+//　　　　　救急隊　個人車両
+//
+//┗━━━━━━━━━━━━━━━━━━━━━━━━┛
+#size(90%){{{#table_style(head=center:#f19ca7:#fff){車種=center}
+|~車種|~名前|~支給日|~備考|H
+|MIDDLE:&icon_fa(fa fa-truck-medical)|Ambulance|　||
+|MIDDLE:&icon_fa(fa fa-truck-medical)|VAPID Dominator GTC RR|2026/12/19||
+}}}
+
+#size(90%){{{#table_style(head=center:#f19ca7:#fff,hover=#fdfdea)
+|yyyy/mm/dd|MIDDLE:CENTER:&font(b,#f19ca7,35px){&icon_fa(fa fa-truck-medical)}|車体：赤|
+|2027/1/2|MIDDLE:CENTER:&font(b,#f19ca7,35px){&icon_fa(fa fa-truck-medical)}|[[月乃　えるな]]カスタム|
+
+//&blankimg(画像,x=75,y=75)
+}}}
+//
+#co{
+#size(90%){{{#table_style(head=center:#f19ca7:#fff)
+|~車種|~名前|~購入日|~備考|H
+|&icon_fa(fa fa-truck-medical)|名前|日付|備考|}}}
+
+#size(90%){{{#table_style(head=center:#f19ca7:#fff,hover=#fdfdea)
+|日付〜|&blankimg(画像,x=75,y=75)|車体：カラー&br()|}}}
+}
 
 #endregion(Season２)

@@ -11,7 +11,7 @@
 #region(目次を開く,open)目次
 #contents(fromhere=true,level=2)
 #endregion
-*&font(25,#ff9371){基}本情報 &font(25,#ff9371){&icon_fa(fa fa-list)}
+*&font(27,#ff9371){基}本情報 &font(25,#ff9371){&icon_fa(fa fa-list)}
 //------------------------------------------------------
 //
 //　　　　　　　　　　　　基本情報
@@ -19,8 +19,8 @@
 //------------------------------------------------------
 -情報を記述
 
-*&font(25,#ff9371){ス}タッフ情報 &font(25,#ff9371){&icon_fa(fa fa-id-card)}
-***&color(#ff9371){&size(33){|}}&space()&underdot(#ffe6dd,3px){&space()&size(20){SABAKU SOFT&space()}}
+*&font(27,#ff9371){ス}タッフ情報 &font(25,#ff9371){&icon_fa(fa fa-id-card)}
+**&size(23){&color(#fc754b){S}ABAKU SOFT}
 //------------------------------------------------------
 //
 //　　　　　　　　　　 SABAKU SOFT
@@ -78,7 +78,7 @@
 #endregion(退職者)
 }
 
-*&font(25,#ff9371){拠}点／所有物件 &font(25,#ff9371){&icon_fa(fa fa-map-location-dot)}
+*&font(27,#ff9371){拠}点／所有物件 &font(25,#ff9371){&icon_fa(fa fa-map-location-dot)}
 //------------------------------------------------------
 //
 //　　　　　　　　　　　　　拠点
@@ -93,14 +93,18 @@
 #table_sorter{even=#fffbf9,odd=#FFFFFF}
 #endregion(拠点)
 
-*&font(25,#ff9371){商}品情報 &font(25,#ff9371){&icon_fa(fa fa-icons)}
+*&font(27,#ff9371){商}品情報 &font(25,#ff9371){&icon_fa(fa fa-icons)}
 //------------------------------------------------------
 //
 //　　　　　　　　　　　　商品情報
 //
 //------------------------------------------------------
-***&color(#ff9371){&size(33){|}}&space()&underdot(#ffe6dd,3px){&space()&size(20){SABAKU POCKET / SOFT&space()}}
-****ソフトラインナップ
+//
+**&size(23){&color(#fc754b){S}ABAKU SOFT}
+//------------------------------------------------------
+//　　　　　　　　　　 SABAKU SOFT
+//------------------------------------------------------
+***&color(#ff9371){&size(33){|}}&space()&underdot(#ffe6dd,3px){&space()&size(20){ソフトラインナップ&space()}}
 #region(一覧,open)
 #size(90%){{{#table_style(head=#F97D04:#fff){タイトル=bold}
 |~タイトル|~ジャンル|~発売日|~価格|~備考|h
@@ -114,14 +118,14 @@
 #endregion
 //
 //
-****商品画像&space(2)&font(#aaa,11px){TwiXより}
-#region(2026/12/25 SABAKU POCKET,open)
+***&color(#ff9371){&size(33){|}}&space()&underdot(#ffe6dd,3px){&space()&size(20){商品画像&space(2)&font(#aaa,11px){TwiXより}&space()}}
+#region(2026/12/25 SABAKU POCKET)
 #table_style(head=center:#ffede2)
 |>|2026/12/25 SABAKU POCKET|h
 |&blankimg(SABAKU POCKET_261225.jpeg,x=200,y=250)|&blankimg(SABAKU POCKET_261225_2.jpeg,x=200,y=250)|
 #endregion(2026/12/25 SABAKU POCKET)
 #size(50%){　}
-#region(2026/12/31 のっとりキャラバン,open)
+#region(2026/12/31 のっとりキャラバン)
 #table_style(head=center:#ffede2)
 |2026/12/31 のっとりキャラバン|h
 |&blankimg(SABAKU SOFT_新商品261231.jpeg,x=200,y=250)|
@@ -142,8 +146,8 @@
 |&blankimg(画像,x=300,y=180)|
 #endregion(日付 タイトル)
 }
-****告知関連画像&space(2)&font(#aaa,11px){TwiXより}
-#region(2026/12/30 年末年始のプレイ可能時間,open)
+***&color(#ff9371){&size(33){|}}&space()&underdot(#ffe6dd,3px){&space()&size(20){告知関連画像&space(2)&font(#aaa,11px){TwiXより}&space()}}
+#region(2026/12/30 年末年始のプレイ可能時間)
 #table_style(head=center:#ffede2)
 |2026/12/30 年末年始のプレイ可能時間|h
 |&blankimg(SABAKU SOFT_告知270101.jpeg,x=300,y=180)|
@@ -159,13 +163,13 @@
 #endregion(日付 タイトル)
 }
 
-*&font(25,#ff9371){沿}革 &font(25,#ff9371){&icon_fa(fa fa-calendar-week)}
+*&font(27,#ff9371){沿}革 &font(25,#ff9371){&icon_fa(fa fa-calendar-week)}
 //------------------------------------------------------
 //
 //　　　　　　　　　　　 　沿革
 //
 //------------------------------------------------------
-**&font(20,#fc754b){2}026年
+**&font(23){&color(#fc754b){2}026年}
 #region(開く,open)
 #size(90%){{{#table_style(head=#F97D04:#fff)
 #table_filter(){関係者=hide,エピソード・備考=show}
@@ -174,7 +178,7 @@
 //|mm/dd|出来事|関係者|エピソード・備考|
 #table_sorter{even=#fffbf9,odd=#FFFFFF}}}}
 #endregion(2026年)
-**&font(20,#fc754b){2}027年
+**&font(23){&color(#fc754b){2}027年}
 #region(開く,open)
 #size(90%){{{#table_style(head=#F97D04:#fff)
 #table_filter(){関係者=hide,エピソード・備考=show}

@@ -345,14 +345,18 @@
 #include(月渚　雪人/エピソード2)
 
 #div(width=330px,bgcolor=#DA4650){&font(16px,b,#fff){&space()Season2}}
+&font(16px,b,u,black){2025-2026年}
+#region(開く)
 #include(月渚　雪人/エピソード3)
 #include(月渚　雪人/エピソード4)
+#endregion(2025年)
+#include(月渚　雪人/エピソード5)
 
 ※1行からでもOKです。エピソードの編集や追記をお願いいたします。
 //
-エピソードページリンク｜[[EP1>>月渚　雪人/エピソード1]],[[EP2>>月渚　雪人/エピソード2]],[[EP3>>月渚　雪人/エピソード3]],[[EP4>>月渚　雪人/エピソード4]]
+エピソードページリンク｜[[EP1>>月渚　雪人/エピソード1]],[[EP2>>月渚　雪人/エピソード2]],[[EP3>>月渚　雪人/エピソード3]],[[EP4>>月渚　雪人/エピソード4]],[[EP5>>月渚　雪人/エピソード5]]
 //エピソードのサイトを分けたため、編集する際はエピソードページリンクから飛んでください。
-//S1：2023~2024年→EP1、2025年→EP2、S2：2025年12月～2026年6月 →EP3、2026年7月～→EP4
+//S1：2023~2024年→EP1、2025年→EP2、S2：2025年12月～2026年6月 →EP3、2026年7月～→EP4、2027年1月～→EP5
 //
 //
 *&font(25px,#FFF){&font(30px,#DA4650){ア}ーカイブ &icon_fa(fa fa-youtube)}
@@ -492,6 +496,7 @@
 #table_sorter{even=#f7f7f7,odd=fff}}
 #endregion(2025年)
 &font(16px,b,u,black){2026年}
+#region(開く)閉じる
 ***1月～4月
 #region(開く)閉じる
 #size(90%){#table_style(head=center:#DA4650:#f9f1f2){配信日=right,#=center}
@@ -531,7 +536,7 @@
 #table_sorter{even=#f7f7f7,odd=fff}}
 #endregion(1月～4月)
 ***5月～12月
-#region(開く,open)閉じる
+#region(開く)閉じる
 #size(90%){#table_style(head=center:#DA4650:#f9f1f2){配信日=right,#=center}
 |~配信日|~#|~配信タイトル|~備考|h
 |05/09|33|[[&font(#6441A4){&icon_fa(fa fa-twitch)}>>https://www.twitch.tv/videos/2767776778]]￤[[GWでちゃんと風邪ひきました ルナホークアイ33日目>>https://www.youtube.com/live/yZZDnVhNtQE]]|ソロ起床|
@@ -573,7 +578,16 @@
 |12/31|64|[[&font(#6441A4){&icon_fa(fa fa-twitch)}>>https://www.twitch.tv/videos/2974083446]]￤[[良いお年をからのあけましておめでとう ルナホークアイ65日目>>https://www.youtube.com/watch?v=L5i8xKjqNSI]]|本当は64日目￤ソロ起床、神社で年越し、警察ヘリ重窃盗、「取り立て凶」|
 #table_sorter{even=#f7f7f7,odd=fff}}
 #endregion(5月～)
+#endregion(2026年)
 //
+***&font(16px,b,u,black){2027年}
+****1月～
+#region(開く,open)閉じる
+#size(90%){#table_style(head=center:#DA4650:#f9f1f2){配信日=right,#=center}
+|~配信日|~#|~配信タイトル|~備考|h
+||65||本当は65日目￤|
+#table_sorter{even=#f7f7f7,odd=fff}}
+#endregion(1月～)
 #co{
 #size(90%){#table_style(head=center:#DA4650:#f9f1f2){配信日=right,#=center}
 |~配信日|~#|~配信タイトル|~備考|h

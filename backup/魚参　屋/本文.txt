@@ -397,16 +397,21 @@
 #endregion
 
 #div(width=330px,bgcolor=#cccccc){&font(16px,b,#fff){&space()Season2}}
+***&u(){2025-2026年}
+#region(開く)閉じる
 #include(魚参　屋/エピソード8)
 #include(魚参　屋/エピソード9)
+#endregion(2025-2026年)
+***&u(){2027年}
+#include(魚参　屋/エピソード10)
 //
 //&color(#F54738){&bold(){※エピソード募集中。ご本人が見る可能性があるため、本人視点以外の情報は載せないようにしてください}}
 ----
-&size(12){エピソードページリンク｜[[EP1>>魚参　屋/エピソード1]],[[EP2>>魚参　屋/エピソード2]],[[EP3>>魚参　屋/エピソード3]],[[EP4>>魚参　屋/エピソード4]],[[EP5>>魚参　屋/エピソード5]],[[EP6>>魚参　屋/エピソード6]],[[EP7>>魚参　屋/エピソード7]],[[EP8>>魚参　屋/エピソード8]],[[EP9>>魚参　屋/エピソード9]]}
+&size(12){エピソードページリンク｜[[EP1>>魚参　屋/エピソード1]],[[EP2>>魚参　屋/エピソード2]],[[EP3>>魚参　屋/エピソード3]],[[EP4>>魚参　屋/エピソード4]],[[EP5>>魚参　屋/エピソード5]],[[EP6>>魚参　屋/エピソード6]],[[EP7>>魚参　屋/エピソード7]],[[EP8>>魚参　屋/エピソード8]],[[EP9>>魚参　屋/エピソード9]],[[EP10>>魚参　屋/エピソード10]]}
 //
 //エピソードのサイトを分けたため、編集する際はエピソードページリンクから飛んでください。
-//2024年9~10月→EP1、11月→EP2、12月→EP3、2025年1月→EP4、2月→EP5、3月~7月→EP6、8月~9月→EP7、S2 12月~→EP8
-*&size(25){&color(#ffffff){&size(30){ア}－カイブ &icon_fa(fa fa-youtube-play)}}
+//2024年9~10月→EP1、11月→EP2、12月→EP3、2025年1月→EP4、2月→EP5、3月~7月→EP6、8月~9月→EP7、S2 2025年12月~2026年5月→EP8、6月~→EP9、2027年1月→EP10
+*&size(25){&color(#ffffff){&size(30){ア}ーカイブ &icon_fa(fa fa-youtube-play)}}
 &bold(){&icon_fa(fa fa-twitch)&space()Twitchアーカイブはサブスク限定、60日後に視聴できなくなります。&br()&icon_fa(fa fa-youtube-play)&space()アーカイブはYoutubeの[[あじゃアーカイブ>>https://youtube.com/channel/UCAXNcOwfmDmIk-Ac0ePv7aQ?si=t8uiumrpGQUE0DEP]]に移行され、メンバーのみ視聴可能です。🐟は公開待ち。[[再生リスト&font(#DA1725){&icon_fa(fa fa-youtube-play)}>>https://youtube.com/playlist?list=PLchp7vca88H48m5ne27jsdPEZMSIb7WVQ&si=mP0mnupcJDPh2ECR]]}
 &bold(){&icon_fa(fa-brands fa-discord)&space()サブスク限定公開URLはTwitchのサブスク連携のDiscordのファンサーバーにて通知されます。}こちらに記載はしません。
 ※アーカイブ移行後はYoutubeのリンクに差し替えています。Twitchのリンクはエピソード項目に残してあります。
@@ -568,20 +573,13 @@
 #endregion(2025年)
 
 #div(width=330px,bgcolor=#cccccc){&font(16px,b,#fff){&space()Season2}}
-&font(16px,b,u,black){2025年}
-***12月
+***&font(16px,b,u,black){2025-2026年}
 #region(開く)閉じる
 #table_style(head=center:#E6E6FA){配信日=right,#=center}
 |~配信日|~#|~配信タイトル|~備考&出来事|h
-|12/24|1|[[ストグラs2 1日目 Part1>>https://youtu.be/aN89sMQtpm8]], [[Part2>>https://youtu.be/hEXHo7QN_gY]]|(ｷｬﾗｸﾘ)【Season2開始】転送完了、ケイン, ばーど, ゆきと合流、二部ファーム|
-|12/27|2|[[ストグラs2 2日目>>https://youtu.be/sA1_QDAZjhE]]|ケインとバイト、音鳴&ジョシュアと合流、S2初犯罪見学|
-#table_sorter{even=#F7F7F7,odd=fff}
-#endregion(12月)
-&font(16px,b,u,black){2026年}
-***1月～6月
-#region(開く)閉じる
-#table_style(head=center:#E6E6FA){配信日=right,#=center}
-|~配信日|~#|~配信タイトル|~備考&出来事|h
+|25/12/24|1|[[ストグラs2 1日目 Part1>>https://youtu.be/aN89sMQtpm8]], [[Part2>>https://youtu.be/hEXHo7QN_gY]]|(ｷｬﾗｸﾘ)【Season2開始】転送完了、ケイン, ばーど, ゆきと合流、二部ファーム|
+|25/12/27|2|[[ストグラs2 2日目>>https://youtu.be/sA1_QDAZjhE]]|ケインとバイト、音鳴&ジョシュアと合流、S2初犯罪見学|
+|>|>|>||
 |01/11|3|[[s2ストグラ 3日目>>https://youtu.be/7TLPrubere8]]|バイト、鉱山、バイク購入、強盗見学|
 |01/22|4|[[s2 ストグラ4日目>>https://youtu.be/vlg6rO9NC0s]]|タラさんと話、クスリ関係の情報共有|
 |01/29|5|[[ストグラ5日目 体調BADなので少し>>https://www.twitch.tv/videos/2734680872]]🐟ﾀﾞｲｼﾞｪｽﾄ|コンビニ強盗、銀行強盗|
@@ -607,12 +605,7 @@
 |06/25|21|[[ストグラ20日目>>https://www.twitch.tv/videos/2804968208]]🐟&space(18)￤本当は21日目|2か月ぶりのﾛﾎﾞｯﾄさんに説教、ユキの教育、ﾎｯﾄﾄﾞｯｸﾞ屋開業会議|
 |06/26|22|&font(8pt){[[ストグラ2１日目 寝不足なので少しだけ。>>https://www.twitch.tv/videos/2805733212]]🐟}&small(){￤本当は22日目}|ジョシュアにユキについて報告、置き配窃盗、カジノ|
 |06/28|23|[[ストグラ21日目 sukosi>>https://www.twitch.tv/videos/2807382995]]🐟&space(8)￤本当は23日目|置き配窃盗、カジノ|
-#table_sorter{even=#F7F7F7,odd=fff}
-#endregion(1月～)
-***7月～
-#region(開く,open)閉じる
-#table_style(head=center:#E6E6FA){配信日=right,#=center}
-|~配信日|~#|~配信タイトル|~備考&出来事|h
+|>|>|>||
 |07/05|24|[[ストグラ22日目>>https://www.twitch.tv/videos/2812730382]]🐟&space(18)￤本当は24日目|麻陀羅体験|
 |07/08|25|[[ストグラ23日目>>https://www.twitch.tv/videos/2814943552]]🐟&space(18)￤本当は25日目|置き配、ゲーセン相談、カジノ|
 |07/15|26|[[ストグラ24日目>>https://www.twitch.tv/videos/2820528755]]🐟&space(18)￤本当は26日目|麻陀羅体験、ばーど起床、情報共有|
@@ -626,10 +619,16 @@
 |11/15|-|ガチチルバイト&space(25)￤ｻﾌﾞｽｸ限定|ガソスタバイト|
 |11/19|-|ガチチルバイト&space(25)￤ｻﾌﾞｽｸ限定|ガソスタバイト|
 |11/21|31|[[ストグラ まじでみなくていいバイト編>>https://www.twitch.tv/videos/2936104397]]🐟|ガソスタバイト、ここなとスロット|
-
 #table_sorter{even=#F7F7F7,odd=fff}
-#endregion(7月～)
-
+#endregion(2026年)
+//
+***&font(16px,b,u,black){2027年}
+#region(開く,open)閉じる
+#table_style(head=center:#E6E6FA){配信日=right,#=center}
+|~配信日|~#|~配信タイトル|~備考&出来事|h
+||32|||
+#table_sorter{even=#F7F7F7,odd=fff}
+#endregion(2027年)
 *&font(25px,#FFF){&font(30px){動}画 &icon_fa(fa fa-youtube-play)}
 [[&bold(){『ストグラ』再生リスト【ギャング加入編】&font(#DA1725){&icon_fa(fa fa-youtube-play)}はこちら}>>https://www.youtube.com/playlist?list=PLT5-j8A17MXu2VCFHTysEBwVcqjWl7I_i]]
 [[&bold(){『ストグラ』再生リスト 切り抜き&font(#DA1725){&icon_fa(fa fa-youtube-play)}はこちら}>>https://www.youtube.com/playlist?list=PLT5-j8A17MXuVGUIks2m_9qVtY7Z0tAaV]]
@@ -864,7 +863,7 @@
 #table_sorter{even=#F7F7F7,odd=fff}}
 #endregion()
 ***&size(20){&color(#999){●}} &font(15px){&bold(){2026年}}
-#region(開く,open)
+#region(開く)閉じる
 #size(80%){#table_style(head=center:#dcdcdc){配信日=right,#=center}
 |~配信日|~配信タイトル|~コラボ相手(敬称略)|~ゲームタイトル等|~備考|h
 |01/07|[[ホラゲ ととしすこきるまあじゃ>>https://www.twitch.tv/videos/2710824756]]|[[ととみっくす>音鳴　ミックス]]/[[ふらんしすこ>紫水　コウ]]/[[切嘛>ジョシュア・マーキル]]|DON'T SCREAM TOGETHER|ﾀﾞｲｼﾞｪｽﾄあり|
@@ -922,11 +921,19 @@
 |12/01|[[おんまっぷいってひだりうえいってぷりずん>>https://www.twitch.tv/videos/2946075568]],[[2>>https://www.twitch.tv/videos/2946178073]]|切嘛/とっぴー|ROB RUN|1枠目抹消|
 |12/03|[[のどおわ>>https://www.twitch.tv/videos/2947990879]]|切嘛/とっぴー|ROB RUN||
 |12/05|[[ちょっとだけ雑>>https://www.twitch.tv/videos/2949791391]][[→ROBRUN>>https://www.twitch.tv/videos/2949852836]]|切嘛/とっぴー|ROB RUN||
-|12/06|[[卒業式。>>https://www.twitch.tv/videos/2951001125]]|切嘛/とっぴー|ROB RUN→Machine Party||
+|12/06|[[卒業式。>>https://www.twitch.tv/videos/2951001125]],[[Part2>>https://www.twitch.tv/videos/2951025996]]|切嘛/とっぴー|ROB RUN→Machine Party||
 
 //#table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=fff}}
 #endregion()
+***&size(20){&color(#999){●}} &font(15px){&bold(){2027年}}
+#region(開く,open)
+#size(80%){#table_style(head=center:#dcdcdc){配信日=right,#=center}
+|~配信日|~配信タイトル|~コラボ相手(敬称略)|~ゲームタイトル等|~備考|h
+
+//#table_autoincrement(){label=No.}
+#table_sorter{even=#F7F7F7,odd=fff}}
+#endregion(2027)
 //
 //
 ****&size(110%){&bgcolor(#cccccc){&nbsp()&font(#ffffff,90%){　&icon_fa(fas fa-icons)&space()イベント・グッズ}&nbsp(4)}}

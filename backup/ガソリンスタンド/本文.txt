@@ -156,6 +156,9 @@
 ***救急救命隊
 9094番地のガソリンスタンドを経営
 
+***ロスサントス警察
+8140番地のガソリンスタンドを経営
+
 **ガソリンスタンド一覧
 #region(一覧,open)
 ※番地からページ内の拠点詳細にリンクで飛べるよう調整済み
@@ -179,7 +182,7 @@
 |&link_anchor(7166){7166}|[[BJローン]]・墓場|[[わおん　ちょき]]|[[BJローン]]|2026/07/22|　|
 |&link_anchor(7302){7302}|　|[[ボクジュール　すずり]]||2026/07/29|新規住民のみ購入可能|
 |&link_anchor(7355){7355}|　|[[--]]|　|2026/mm/dd|　|
-|&link_anchor(8140){8140}|東警察署|市営|　|MIDDLE:2026/07/22|[[葛城　司]]（経理担当）|
+|&link_anchor(8140){8140}|東警察署|[[赤ちゃんキャップ>>ましゃかり　トラボルタ]]|[[ロスサントス警察]]|MIDDLE:2026/07/22|[[葛城　司]]（経理担当）|
 |&link_anchor(8194){8194}|[[UGM]]|[[山田　パルコ]]|[[UGM]]|2026/07/22|　|
 |&link_anchor(8189){8189}|　|[[--]]||2026/mm/dd|　|
 |&link_anchor(8254){8254}|船着き場|[[星詠　あう]]||2026/07/22|　|
@@ -189,7 +192,7 @@
 |&link_anchor(9094){9094}|　|[[橘　かげまる]]|[[救急救命隊>ロスサントス救急救命隊]]|2026/07/29|　|
 |&link_anchor(9139){9139}|旧南署インパウンド場|[[牧田　ここな]]|[[わんも〜Cafe]]|2026/07/22|通称：[[わんも〜GAS STATION>>わんも〜Cafe/わんも〜GAS STATION]]|
 |&link_anchor(9330){9330}|　|[[レイジー　ルードマン]]||2026/08/23|　|
-#table_autoincrement(label=No.)
+#table_autoincrement{label=No.}
 #table_sorter{even=#F7F7F7,odd=fff}
 #co{
   #table_sorter(){head=#e6e6fa,even=white,repeathead=15}
@@ -201,6 +204,9 @@
 
 
 **ガソリンスタンド拠点詳細
+//
+//更新のない箇所を一時非表示にしております、情報を追加する際に表示をお願いいたします。
+//
 //------------------------------------------------------------------------------------------
 #areaedit()
 ***&aname(1000,option=nolink){1000}
@@ -222,14 +228,16 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -239,6 +247,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 //***退職者
 #co{
 //***商品情報
@@ -286,14 +295,16 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -303,6 +314,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 //***退職者
 #co{
 //***商品情報
@@ -349,14 +361,16 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -366,6 +380,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 //***退職者
 #co{
 //***商品情報
@@ -410,14 +425,16 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -427,6 +444,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 //***退職者
 #co{
 //***商品情報
@@ -471,14 +489,15 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
+}
 
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
@@ -537,14 +556,16 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -554,6 +575,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 //***退職者
 #co{
 //***商品情報
@@ -601,14 +623,16 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -618,6 +642,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 //***退職者
 #co{
 //***商品情報
@@ -663,14 +688,16 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -680,6 +707,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 //***退職者
 #co{
 //***商品情報
@@ -725,14 +753,16 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -742,6 +772,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 //***退職者
 #co{
 //***商品情報
@@ -789,14 +820,16 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -806,6 +839,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 //***退職者
 #co{
 //***商品情報
@@ -853,14 +887,16 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -870,6 +906,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 //***退職者
 #co{
 //***商品情報
@@ -914,14 +951,16 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -931,6 +970,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 //***退職者
 #co{
 //***商品情報
@@ -987,6 +1027,7 @@
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
 }
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -996,6 +1037,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 ***退職者
 #region(開く)閉じる
 #table_filter(){就職日=hide,最終出勤日=hide,備考=show}
@@ -1059,14 +1101,16 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -1076,6 +1120,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 //***退職者
 #co{
 //***商品情報
@@ -1124,14 +1169,16 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -1141,6 +1188,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 //***退職者
 #co{
 //***商品情報
@@ -1185,14 +1233,16 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -1202,6 +1252,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 //***退職者
 #co{
 //***商品情報
@@ -1246,14 +1297,16 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -1263,6 +1316,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 //***退職者
 #co{
 //***商品情報
@@ -1295,6 +1349,66 @@
 #table_filter(){オーナー=show,グループ経営=show,購入方法=hide,経営権購入日=hide,経営権失効日=hide,備考=hide}
 #table_style(#E6E6FA){}
 |~番地|~最寄り|~オーナー|~グループ経営|~購入方法|~経営権購入日|~経営権失効日|~備考|h
+|8140|東警察署|[[赤ちゃんキャップ>>ましゃかり　トラボルタ]]|[[ロスサントス警察]]|現地購入|2027/01/02|||
+#table_autoincrement{label=No.}
+#table_sorter{even=#F7F7F7,odd=fff,repeathead=20}
+
+***従業員
+#table_filter(){就職日=hide,最終出勤日=hide,備考=show}
+#table_style(head=#E0E0E0)
+|~名前|~就職日|~最終出勤日|~備考|h
+|[[豆　やん]]|2027/01/02|||
+|[[花沢　まるん]]|2027/01/02|||
+|[[味野　環九郎]]|2027/01/02|||
+|[[土根　ジョー]]|2027/01/02|||
+|[[伊勢　えびす]]|2027/01/02|||
+//|[[名前]]|yyyy/mm/dd|yyyy/mm/dd||
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#table_autoincrement{label=No.}
+#co{▼▼▼ ここから非表示 ▼▼▼
+//***その他（協力者）
+#table_style(head=#E0E0E0)
+|~名前|~就職日|~最終出勤日|~備考|h
+|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
+//|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#table_autoincrement{label=No.}
+
+#region(関連動画,close)
+#table_style(head=#696969:#F9FCFF){投稿日付=center}
+#table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
+|~投稿日付|~視点|~タイトル|~備考|h
+|mm/dd|視点|[[タイトル>>ＵＲＬ]]||
+//|mm/dd|視点|[[タイトル>>ＵＲＬ]]|備考|
+#table_autoincrement{label=No.}
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#endregion
+//***退職者
+//***商品情報
+//****商品一覧
+#region(,open)
+#table_filter(){No.=show,種類=show,価格=show,提供開始日=hide,商品説明=show}
+#table_style(head=#E0E0E0){No.=center,価格=right}
+|~種類|~商品名|~価格|~提供開始日|~商品説明|h
+|種類|商品名|価格|提供開始日|説明|
+//|種類|商品名|価格|提供開始日|説明|
+#table_sorter{even=#F7F7F7,odd=#FFFFFF}
+#table_autoincrement{label=No.}
+//レギュラー商品＝店舗に始めから用意されていた商品
+//種類＝food,drink,relax,others など
+#endregion
+//
+//***メニュー画像
+#region(,open)
+//&image(ここに画像のURLを入力,y=400)
+#endregion(メニュー画像)
+▲▲▲ ここまで非表示 ▲▲▲}
+#endregion(8140　ロスサントス警察)
+
+#region(旧所有者情報)
+#table_filter(){オーナー=show,グループ経営=show,購入方法=hide,経営権購入日=hide,経営権失効日=hide,備考=hide}
+#table_style(#E6E6FA){}
+|~番地|~最寄り|~オーナー|~グループ経営|~購入方法|~経営権購入日|~経営権失効日|~備考|h
 |8140|東警察署|[[命田　守]]|　|オークション（）|2026/07/22|yyyy/mm/dd|[[葛城　司]]（経理担当）|
 #table_autoincrement(label=No.)
 #table_sorter{even=#F7F7F7,odd=fff,repeathead=20}
@@ -1307,7 +1421,8 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{▼▼▼ 非表示 ▼▼▼
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
@@ -1324,27 +1439,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
-//***退職者
-#co{
-//***商品情報
-//****商品一覧
-#region(,open)
-#table_filter(){No.=show,種類=show,価格=show,提供開始日=hide,商品説明=show}
-#table_style(head=#E0E0E0){No.=center,価格=right}
-|~種類|~商品名|~価格|~提供開始日|~商品説明|h
-|種類|商品名|価格|提供開始日|説明|
-//|種類|商品名|価格|提供開始日|説明|
-#table_sorter{even=#F7F7F7,odd=#FFFFFF}
-#table_autoincrement(){label=No.}
-//レギュラー商品＝店舗に始めから用意されていた商品
-//種類＝food,drink,relax,others など
-#endregion
-//
-//***メニュー画像
-#region(,open)
-//&image(ここに画像のURLを入力,y=400)
-#endregion(メニュー画像)
-}
+▲▲▲ ここまで非表示 ▲▲▲}
 #endregion(8140)
 #areaedit(end)
 #right(){&link_up(🔝ページTOPへ)}
@@ -1372,11 +1467,11 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
-#co{
 
 |[[さとう]]|2026/08/14|2026/08/14||
 |[[大坂ボスナ>大阪　ボスナ]]|2026/08/14|2026/08/14||
@@ -1385,9 +1480,10 @@
 
 「協力者」はバイトも記載した方がいいのでしょうか？
 ↑気が付くのが遅くなり申し訳ありません。記載有無どちらでも問題ありません！書式（枠組み）は作りましたが、自由に記載して大丈夫です。住民と経営の特色溢れる世界を反映していいと考えています。編集ありがとうございます。smith（8/17_11:40）
-}
+
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
+}
 
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
@@ -1399,7 +1495,6 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
-
 //***退職者
 #co{
 //***商品情報
@@ -1444,14 +1539,16 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -1461,6 +1558,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 //***退職者
 #co{
 //***商品情報
@@ -1505,14 +1603,16 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -1522,6 +1622,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 //***退職者
 #co{
 //***商品情報
@@ -1566,14 +1667,16 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -1583,6 +1686,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 //***退職者
 #co{
 //***商品情報
@@ -1631,14 +1735,16 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -1648,6 +1754,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 //***退職者
 #co{
 //***商品情報
@@ -1698,14 +1805,16 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -1715,6 +1824,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 //***退職者
 #co{
 //***商品情報
@@ -1748,7 +1858,7 @@
 #table_style(#E6E6FA){}
 |~番地|~最寄り|~オーナー|~グループ経営|~購入方法|~経営権購入日|~経営権失効日|~備考|h
 |9094|　|[[橘　かげまる]]|[[救急救命隊>ロスサントス救急救命隊]]|抽選|2026/07/29|yyyy/mm/dd|　|
-#table_autoincrement(label=No.)
+#table_autoincrement{label=No.}
 #table_sorter{even=#F7F7F7,odd=fff,repeathead=20}
 ***従業員情報
 ****従業員
@@ -1764,15 +1874,17 @@
 |[[ブラック　ジャックス]]|2026/08/09|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
-#table_autoincrement(){label=No.}
-***その他（協力者）
+#table_autoincrement{label=No.}
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -1782,6 +1894,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 //***退職者
 #co{
 //***商品情報
@@ -1826,14 +1939,16 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -1843,6 +1958,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 //***退職者
 #co{
 //***商品情報
@@ -1887,14 +2003,16 @@
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-***その他（協力者）
+#co{
+//***その他（協力者）
 #table_style(head=#E0E0E0)
 |~名前|~就職日|~最終出勤日|~備考|h
 |[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 //|[[名　前]]|yyyy/mm/dd|yyyy/mm/dd||
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #table_autoincrement(){label=No.}
-
+}
+#co{
 #region(関連動画,close)
 #table_style(head=#696969:#F9FCFF){投稿日付=center}
 #table_filter(){投稿日付=hide,視点=show,タイトル=show,備考=hide}
@@ -1904,6 +2022,7 @@
 #table_autoincrement(){label=No.}
 #table_sorter{even=#F7F7F7,odd=#FFFFFF}
 #endregion
+}
 //***退職者
 #co{
 //***商品情報
